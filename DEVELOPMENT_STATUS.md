@@ -53,11 +53,15 @@ labelled. No bank or card credentials are ever requested.
 
 ## Publishing status
 
-- GitHub: create_repository via connector returned 403 Resource not accessible
-  by integration on 26 December 2026. Repository personal-finance does not
-  exist yet under infothetahirabbas-gith (search verified 0). Next step:
-  create the public repo in the signed-in browser, select it for the Muse
-  GitHub App, then push all files and verify contents on main.
+- GitHub: public repo infothetahirabbas-gith/personal-finance, main branch.
+  Initial 14/14 files pushed and verified (commit 699374df). Vercel project
+  is Git-linked to this repo, production branch main, auto-deploy on push.
+- Premium blog overhaul 26 December 2026: 49 blog articles (49/85 target)
+  across 17 categories at clean /blog/<slug>/ URLs, blog index, 17 category
+  pages, 68 HTML pages total, homepage 62 images, 52 unique image sources
+  site-wide (131 candidate photo URLs verified HTTP 200 before deploy),
+  alt missing 0, broken internal links 0, unique titles 68/68, em dash 0,
+  calculator tests 46/46. Regenerate with python3 scripts/build_blog.py.
 - Vercel: LIVE at https://personal-finance-sand-sigma.vercel.app (project
   personal-finance, team infothetahirabbas-2598s-projects, inline deployment
   of all 14 files). Team alias is SSO protected as normal; the sand-sigma

@@ -19,7 +19,7 @@ A premium, genuinely functional personal finance web app built as static files w
 - Countries: 18 country cards naming official resources to verify local tax, pension, credit and deposit protection rules. No invented rates or rules.
 - Financial Academy: 5 levels, 20 lessons with saved progress, a scored 5-question quiz with explanations, and a printable worksheet.
 - Glossary: 24 searchable plain-English terms with examples and related terms.
-- Guides: 12 educational guides with search and bookmarks.
+- Guides: 49 blog articles (49/85 planning target) plus 12 in-app guides with search and bookmarks.
 - Search across guides, hubs, calculators, glossary terms and countries, from the hero box or the header Search overlay.
 - Currency selector: PKR, USD, GBP and EUR formatting via Intl.NumberFormat. Changing currency only changes symbol and formatting; amounts are not converted.
 - Sample data is clearly labelled, seeded only when storage is empty, with clear and restore controls.

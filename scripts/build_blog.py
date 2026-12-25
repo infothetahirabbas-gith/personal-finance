@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+import json, os, re, html, shutil, math
+ROOT=os.path.expanduser("~/workspace/personal-finance")
+STAGE=os.path.join(ROOT,"data") if os.path.exists(os.path.join(ROOT,"data","articles-a.json")) else os.path.expanduser("~/workspace/personal-finance-overhaul-staging")
+BASE="https://personal-finance-sand-sigma.vercel.app"
+DATE="26 December 2026"; ISO="2026-12-26"
+articles=[]
+for f in ["articles-a.json","articles-b.json","articles-c.json"]:
+    articles+=json.load(open(os.path.join(STAGE,f)))
+images=json.load(open(os.path.join(STAGE,"images-verified.json")))
+assert len(articles)>=40, len(articles)
+assert len(images)>=40, len(images)
+# assign images: topic keyword match else rotate
+def pick(a,i):
+    q=(a.get("image_query","")+" "+a["category"]+" "+a["title"]).lower()
+    best=None;score=-1
+    for im in images:
+        s=sum(1 for w in re.split(r"\W+",(im.get("topic","")+" "+im.get("alt","")).lower()) if len(w)>3 and w in q)
+        if s>score: score=s;best=im
+    return best if score>0 else images[i%len(images)]
+used={}
+for i,a in enumerate(articles):
+    # unique image per article, topic-matched among unused first
+    q=(a.get("image_query","")+" "+a["category"]+" "+a["title"]).lower()
+    unused=[im for im in images if im["url"] not in used]
+    def sc(im): return sum(1 for w in re.split(r"\W+",(im.get("topic","")+" "+im.get("alt","")).lower()) if len(w)>3 and w in q)
+    im=max(unused,key=sc) if unused and max(sc(x) for x in unused)>0 else (unused[i%len(unused)] if unused else pick(a,i))
+    used[im["url"]]=used.get(im["url"],0)+1
+    a["image"]=im["url"]; a["credit"]=im.get("credit","Photo via Unsplash")
+    if not a.get("image_alt"): a["image_alt"]=im.get("alt",a["title"])
+    words=len(re.findall(r"\S+",a["intro"]+" "+" ".join(s["body"] for s in a["sections"])+" "+a["example"]["body"]))
+    a["words"]=words; a["read"]=max(3,round(words/200)); a["order"]=i
+cats=[]
+for a in articles:
+    if a["category"] not in cats: cats.append(a["category"])
+def slug(s): return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
+def esc(s): return html.escape(s,quote=True)
+CALC={"budget":("Budget Calculator","/#calculators"),"savings":("Savings Calculator","/#calculators"),"compound":("Compound Interest Calculator","/#calculators"),"debt":("Debt Payoff Calculator","/#calculators"),"loan":("Loan Calculator","/#calculators"),"mortgage":("Mortgage Calculator","/#calculators"),"networth":("Net Worth Calculator","/#calculators"),"retirement":("Retirement Calculator","/#calculators"),"emergency":("Emergency Fund Calculator","/#calculators"),"dti":("Debt-to-Income Calculator","/#calculators"),"roi":("ROI and CAGR Calculator","/#calculators"),"inflation":("Inflation Calculator","/#calculators"),"salary":("Salary Calculator","/#calculators")}
+HEADER='''<header class="site-header"><div class="header-inner">
+<a class="brand" href="/"><img src="/favicon.svg" alt="Personal Finance logo" width="44" height="44"><span><strong>Personal Finance</strong><small>Build a smarter relationship with money</small></span></a>
+<nav class="main-nav" aria-label="Main navigation" style="display:flex">
+<a href="/">Home</a><a href="/blog/">Blog</a><a href="/#calculators">Calculators</a><a href="/#budget">Budgeting</a><a href="/#goals">Saving</a><a href="/#guides">Investing</a><a href="/#academy">Academy</a><a href="/#countries">Countries</a><a href="/#glossary">Glossary</a><a href="/#dashboard">Dashboard</a>
+</nav></div></header>'''
+FOOTER='''<footer class="site-footer"><div class="footer-inner footer-cols">
+<div><h3>Personal Finance</h3><p>Understand Money. Make Better Decisions. Build Your Financial Future.</p><p><a href="/blog/">Read the blog</a></p></div>
+<nav aria-label="Explore"><h3>Explore</h3><a href="/blog/">Blog</a><a href="/#hubs">Personal Finance</a><a href="/#budget">Budgeting</a><a href="/#goals">Saving Money</a><a href="/#guides">Investing</a><a href="/#calculators">Retirement</a></nav>
+<nav aria-label="Planning"><h3>Financial Planning</h3><a href="/category/taxes/">Taxes</a><a href="/category/insurance/">Insurance</a><a href="/category/banking/">Banking</a><a href="/category/family-finance/">Family Finance</a><a href="/category/freelancer-finance/">Freelancer Finance</a><a href="/category/property-finance/">Property Finance</a></nav>
+<nav aria-label="Tools"><h3>Tools and Resources</h3><a href="/#calculators">Financial Calculators</a><a href="/#budget">Budget Planner</a><a href="/#goals">Savings Planner</a><a href="/#academy">Financial Academy</a><a href="/#countries">Country Finance Guides</a><a href="/#glossary">Glossary</a></nav>
+<nav aria-label="Company"><h3>Company</h3><a href="/#legal">About and Editorial Policy</a><a href="/#legal">Fact-Checking Policy</a><a href="/#legal">Corrections Policy</a><a href="/sitemap.xml">Sitemap</a></nav>
+<nav aria-label="Legal"><h3>Legal and Trust</h3><a href="/#legal">Privacy Policy</a><a href="/#legal">Terms of Use</a><a href="/#legal">Financial Disclaimer</a><a href="/#legal">Affiliate Disclosure</a><a href="/#legal">Accessibility</a></nav>
+</div><p class="disclaimer">Educational information only, not personalised financial, investment, tax or legal advice. Investments involve risk, including possible loss. Tax, pension, credit and insurance rules vary by country and change over time: verify important decisions with official sources and qualified professionals. Copyright 2026 Personal Finance.</p></footer>
+<button id="backTop" type="button" aria-label="Back to top">Top</button>
+<script src="/blog.js" defer></script>'''
+def head(title,desc,url,img,typ="website",extra=""):
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="{typ}"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{esc(img)}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/blog.css">{extra}</head><body>'''
+def card(a,cls="post-card"):
+    return f'''<a class="{cls} reveal" href="/blog/{a["slug"]}/" data-category="{esc(a["category"])}" data-title="{esc(a["title"].lower())}" data-read="{a["read"]}" data-order="{a["order"]}" data-search="{esc((a["title"]+" "+a["category"]+" "+a["summary"]+" "+a.get("keyword","")).lower())}">
+<span class="thumb"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="800" height="500"></span>
+<span class="post-body"><span class="chip">{esc(a["category"])}</span><h3>{esc(a["title"])}</h3><p>{esc(a["summary"])}</p>
+<span class="meta">Personal Finance Editorial Team · {DATE} · {a["read"]} min read</span></span></a>'''
+def mini(a):
+    return f'''<a class="mini-card reveal" href="/blog/{a["slug"]}/"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="400" height="300"><div><span class="chip green">{esc(a["category"])}</span><h3>{esc(a["title"])}</h3><span class="meta">{a["read"]} min read</span></div></a>'''
+# article pages
+for a in articles:
+    url=f"{BASE}/blog/{a['slug']}/"
+    related=[x for x in articles if x["category"]==a["category"] and x["slug"]!=a["slug"]][:3]
+    if len(related)<3: related+= [x for x in articles if x not in related and x["slug"]!=a["slug"]][:3-len(related)]
+    toc="".join(f'<a href="#s{i+1}">{esc(s["h2"])}</a>' for i,s in enumerate(a["sections"]))
+    secs=""
+    for i,s in enumerate(a["sections"]):
+        paras="".join(f"<p>{esc(p)}</p>" for p in s["body"].split("\n\n") if p.strip())
+        secs+=f'<h2 id="s{i+1}">{esc(s["h2"])}</h2>{paras}'
+    intro="".join(f"<p>{esc(p)}</p>" for p in a["intro"].split("\n\n") if p.strip())
+    faqs="".join(f"<details><summary>{esc(f['q'])}</summary><p>{esc(f['a'])}</p></details>" for f in a["faqs"])
+    calc_name,calc_url=CALC.get(a.get("calculator","budget"),CALC["budget"])
+    schema=json.dumps({"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["summary"],"image":a["image"],"datePublished":ISO,"dateModified":ISO,"author":{"@type":"Organization","name":"Personal Finance Editorial Team"},"publisher":{"@type":"Organization","name":"Personal Finance"},"mainEntityOfPage":url})
+    crumb=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":BASE+"/blog/"},{"@type":"ListItem","position":3,"name":a["category"],"item":f"{BASE}/category/{slug(a['category'])}/"},{"@type":"ListItem","position":4,"name":a["title"],"item":url}]})
+    page=head(f'{a["title"]} | Personal Finance',a["summary"],url,a["image"],"article",
+        f'<script type="application/ld+json">{schema}</script><script type="application/ld+json">{crumb}</script>')
+    page+=f'''<div class="progress-bar" id="readProgress"></div>{HEADER}<main class="article-wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <a href="/category/{slug(a["category"])}/">{esc(a["category"])}</a> / {esc(a["title"])}</nav>
+<div class="article-hero"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" width="1600" height="900">
+<div class="article-hero-body"><span class="chip gold">{esc(a["category"])}</span><h1>{esc(a["title"])}</h1><p>{esc(a["summary"])}</p>
+<p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {DATE} · Updated {DATE} · {a["read"]} min read</p></div></div>
+<p class="credit">{esc(a["credit"])}. Image for illustration.</p>
+<div class="article-layout"><aside class="toc"><strong>On this page</strong>{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#faqs">FAQs</a></aside>
+<article class="article-body">{intro}{secs}
+<div class="example-box" id="example"><h2>{esc(a["example"]["title"])}</h2>{''.join(f"<p>{esc(p)}</p>" for p in a["example"]["body"].split(chr(10)+chr(10)) if p.strip())}</div>
+<h2 id="mistakes">Common mistakes to avoid</h2><ul>{''.join(f"<li>{esc(m)}</li>" for m in a["mistakes"])}</ul>
+<div class="takeaways"><h2>Key takeaways</h2><ul>{''.join(f"<li>{esc(t)}</li>" for t in a["takeaways"])}</ul></div>
+<h2 id="faqs">Frequently asked questions</h2><div class="faq">{faqs}</div>
+<h2>Sources and further reading</h2><p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
+<p class="muted small">Editorial note: written and reviewed by the Personal Finance Editorial Team for plain language and correct arithmetic. We do not invent statistics, rates or testimonials.</p>
+</article>
+<aside><div class="side-box"><h3>Try the calculator</h3><p>Run your own numbers with the free {esc(calc_name)}.</p><a class="btn btn-gold" href="{calc_url}">Open calculator</a></div>
+<div class="side-box"><h3>Editor picks</h3>{''.join(mini(x) for x in related[:2])}</div>
+<div class="side-box"><h3>Keep learning</h3><p><a href="/#academy">Financial Academy</a><br><a href="/#glossary">Money glossary</a><br><a href="/blog/">All blog articles</a></p></div></aside></div>
+<section class="mag"><div class="mag-head"><div><span class="kicker">Related reading</span><h2>More on {esc(a["category"])}</h2></div><a class="btn btn-dark" href="/category/{slug(a["category"])}/">View category</a></div>
+<div class="card-grid">{''.join(card(x) for x in related)}</div></section>
+</main>{FOOTER}</body></html>'''
+    d=os.path.join(ROOT,"blog",a["slug"]); os.makedirs(d,exist_ok=True)
+    open(os.path.join(d,"index.html"),"w").write(page)
+# blog index
+hero_img=images[0]
+chips='<button type="button" class="active" data-filter="All">All</button>'+"".join(f'<button type="button" data-filter="{esc(c)}">{esc(c)}</button>' for c in cats)
+blog=head("Personal Finance Blog: Budgeting, Saving, Debt, Investing and Money Guides",f"{len(articles)} practical personal finance articles across budgeting, saving, debt, credit, investing, retirement and more, with free calculators.",BASE+"/blog/",hero_img["url"])
+blog+=f'''{HEADER}<main class="article-wrap">
+<div class="page-hero"><img src="{esc(hero_img["url"])}" alt="{esc(hero_img.get("alt","Personal finance planning"))}" width="1600" height="800">
+<span class="chip gold">The Personal Finance Blog</span><h1>Money guides that make sense</h1>
+<p>{len(articles)} practical articles across {len(cats)} topics. Plain language, worked examples, honest limits, and a free calculator with every guide.</p></div>
+<div class="blog-tools"><input id="blogSearch" type="search" placeholder="Search articles, for example emergency fund" aria-label="Search blog articles">
+<select id="blogSort" aria-label="Sort articles"><option value="new">Sort: newest first</option><option value="title">Sort: title A to Z</option><option value="read">Sort: shortest read</option></select></div>
+<div class="filter-chips" aria-label="Filter by category">{chips}</div>
+<p class="meta" id="blogCount"></p>
+<div class="card-grid" id="blogGrid">{''.join(card(a) for a in articles)}</div>
+</main>{FOOTER}</body></html>'''
+os.makedirs(os.path.join(ROOT,"blog"),exist_ok=True)
+open(os.path.join(ROOT,"blog","index.html"),"w").write(blog)
+# category pages
+cat_desc={c:f"Practical {c.lower()} guides with worked examples, common mistakes, FAQs and free calculators. Educational information only, with country rules clearly labelled where they differ." for c in cats}
+for ci,c in enumerate(cats):
+    arts=[a for a in articles if a["category"]==c]
+    im=arts[0]["image"] if arts else images[ci%len(images)]["url"]
+    others=[x for x in cats if x!=c][:8]
+    page=head(f"{c} Guides and Articles | Personal Finance",cat_desc[c],f"{BASE}/category/{slug(c)}/",im)
+    page+=f'''{HEADER}<main class="article-wrap">
+<nav class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {esc(c)}</nav>
+<div class="page-hero"><img src="{esc(im)}" alt="{esc(c)} guides" width="1600" height="800"><span class="chip gold">{esc(c)}</span>
+<h1>{esc(c)} guides</h1><p>{esc(cat_desc[c])}</p></div>
+<div class="card-grid">{''.join(card(a) for a in arts)}</div>
+<section class="mag"><div class="mag-head"><div><span class="kicker">Keep exploring</span><h2>More money topics</h2></div></div>
+<div class="filter-chips">{''.join(f'<a class="btn btn-ghost btn-small" href="/category/{slug(o)}/">{esc(o)}</a>' for o in others)}</div></section>
+</main>{FOOTER}</body></html>'''
+    d=os.path.join(ROOT,"category",slug(c)); os.makedirs(d,exist_ok=True)
+    open(os.path.join(d,"index.html"),"w").write(page)
+# homepage magazine injection
+idx=open(os.path.join(ROOT,"index.html")).read()
+# strip previous injection
+idx=re.sub(r"<!--MAG-START-->.*?<!--MAG-END-->","",idx,flags=re.S)
+featured=articles[0]; side=articles[1:5]
+latest=articles[5:14]; picks=[articles[i] for i in (10,18,24,31,38,44) if i<len(articles)]
+rail_arts=articles[14:26]
+cat_cards=""
+for ci,c in enumerate(cats[:12]):
+    a=[x for x in articles if x["category"]==c][0]
+    n=len([x for x in articles if x["category"]==c])
+    cat_cards+=f'<a class="cat-card reveal" href="/category/{slug(c)}/"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="700" height="450"><div><strong>{esc(c)}</strong><span>{n} article{"s" if n!=1 else ""} · read the guides</span></div></a>'
+ticker_items=["Budgeting","Saving Money","Debt Payoff","Credit Scores","Investing Basics","Retirement","Emergency Funds","Mortgages","Tax Basics","Insurance","Freelancer Finance","Money Psychology","Financial Security","Net Worth"]
+ticker="".join(f"<span>{t}</span>" for t in ticker_items*2)
+calc_tiles=""
+calc_defs=[("Budget Calculator","Plan needs, wants and savings from your income."),("Compound Interest","See how growth builds over time, hypothetically."),("Debt Payoff","Snowball vs avalanche, side by side."),("Mortgage Calculator","Monthly payment from price, deposit and rate.")]
+for i,(t,d) in enumerate(calc_defs):
+    im=images[(i*9+3)%len(images)]
+    calc_tiles+=f'<a class="calc-tile reveal" href="#calculators"><img src="{esc(im["url"])}" alt="{esc(im.get("alt",t))}" loading="lazy" width="700" height="400"><strong>{t}</strong><p>{d}</p></a>'
+country_imgs=images[20:28]
+country_names=["United States","United Kingdom","Canada","Australia","Pakistan","UAE","Germany","India"]
+country_cards="".join(f'<a class="cat-card reveal" href="#countries"><img src="{esc(country_imgs[i]["url"])}" alt="{esc(country_imgs[i].get("alt",n))}" loading="lazy" width="700" height="450"><div><strong>{n}</strong><span>Country finance guide</span></div></a>' for i,n in enumerate(country_names))
+academy_img=images[30%len(images)]; cta_img=images[40%len(images)]
+mag=f'''<!--MAG-START-->
+<div class="ticker" aria-label="Popular money topics"><div class="ticker-track">{ticker}</div></div>
+<section class="mag" aria-labelledby="featuredTitle">
+<div class="mag-head"><div><span class="kicker">Featured story</span><h2 id="featuredTitle">Start here: money, explained properly</h2>
+<p>Our editors pick the guides that answer the questions people ask most, with worked examples and honest limits.</p></div>
+<a class="btn btn-dark" href="/blog/">Read the blog</a></div>
+<div class="featured">
+<a class="feature-card reveal" href="/blog/{featured["slug"]}/"><img src="{esc(featured["image"])}" alt="{esc(featured["image_alt"])}" width="1400" height="900">
+<div class="feature-body"><span class="chip gold">Featured · {esc(featured["category"])}</span><h3>{esc(featured["title"])}</h3><p>{esc(featured["summary"])}</p>
+<span class="meta">Personal Finance Editorial Team · {featured["read"]} min read</span></div></a>
+<div class="side-stack">{''.join(mini(a) for a in side)}</div></div></section>
+<section class="mag" aria-label="Site in numbers"><div class="counters reveal">
+<div><strong data-count="{len(articles)}">0</strong><span>blog articles published</span></div>
+<div><strong data-count="13">0</strong><span>working calculators</span></div>
+<div><strong data-count="20">0</strong><span>finance hubs</span></div>
+<div><strong data-count="18">0</strong><span>country guides</span></div></div></section>
+<section class="mag" aria-labelledby="latestTitle"><div class="mag-head"><div><span class="kicker">Latest articles</span>
+<h2 id="latestTitle">Fresh from the blog</h2><p>Different money topics, published as complete guides you can act on today.</p></div>
+<a class="btn btn-ghost" href="/blog/">All {len(articles)} articles</a></div>
+<div class="card-grid">{''.join(card(a) for a in latest)}</div></section>
+<section class="mag" aria-labelledby="catsTitle"><div class="mag-head"><div><span class="kicker">Browse by topic</span>
+<h2 id="catsTitle">Explore money categories</h2></div></div><div class="cat-grid">{cat_cards}</div></section>
+<section class="mag" aria-labelledby="picksTitle"><div class="mag-head"><div><span class="kicker">Editor picks</span>
+<h2 id="picksTitle">Guides worth your time</h2><p>Selected by our editorial team. We label picks honestly and never invent view counts.</p></div></div>
+<div class="rail">{''.join(card(a) for a in picks)}</div></section>
+<section class="mag" aria-labelledby="railTitle"><div class="mag-head"><div><span class="kicker">Keep reading</span>
+<h2 id="railTitle">More money stories</h2></div></div><div class="rail">{''.join(card(a) for a in rail_arts)}</div></section>
+<section class="mag" aria-labelledby="calcShowTitle"><div class="mag-head"><div><span class="kicker">Free tools</span>
+<h2 id="calcShowTitle">Calculators that show their working</h2><p>Formula, assumptions and disclaimer with every result. Estimates, never promises.</p></div>
+<a class="btn btn-dark" href="#calculators">All calculators</a></div><div class="calc-show">{calc_tiles}</div></section>
+<section class="mag" aria-labelledby="countryTitle"><div class="mag-head"><div><span class="kicker">Finance by country</span>
+<h2 id="countryTitle">Money rules differ by country</h2><p>Tax, pension, credit and deposit rules are never mixed between countries.</p></div>
+<a class="btn btn-ghost" href="#countries">All 18 countries</a></div><div class="cat-grid">{country_cards}</div></section>
+<section class="mag"><div class="featured">
+<a class="feature-card reveal" href="#academy" style="min-height:340px"><img src="{esc(academy_img["url"])}" alt="{esc(academy_img.get("alt","Learning personal finance"))}" loading="lazy" width="1200" height="800">
+<div class="feature-body"><span class="chip green">Financial Academy</span><h3>Learn money in five levels</h3><p>Basics, managing money, financial products, building wealth and advanced planning, with lessons and a scored quiz.</p></div></a>
+<div class="side-stack">{''.join(mini(a) for a in articles[26:29])}</div></div></section>
+<section class="mag"><div class="cta-band reveal"><img src="{esc(cta_img["url"])}" alt="{esc(cta_img.get("alt","Planning a financial future"))}" loading="lazy" width="1600" height="800">
+<span class="chip gold">Your next step</span><h2>Your financial future starts with better decisions</h2>
+<p>Read one guide, run one calculator, make one better money decision today.</p>
+<p><a class="btn btn-gold" href="/blog/">Start reading</a> <a class="btn btn-outline-light" href="#calculators">Try a calculator</a></p></div></section>
+<!--MAG-END-->'''
+anchor='<div id="sampleBanner"'
+assert anchor in idx
+idx=idx.replace(anchor,mag+"\n    "+anchor,1)
+# hero image + blog nav + css/js links
+if 'class="hero-img"' not in idx:
+    idx=idx.replace('<div class="hero">',f'<div class="hero"><img class="hero-img" src="{esc(images[1]["url"])}" alt="{esc(images[1].get("alt","Planning personal finances at a desk"))}" width="1600" height="1000">',1)
+if 'href="/blog/"' not in idx.split("</nav>")[0]:
+    idx=idx.replace('<a href="#hubs" data-nav="hubs">Personal Finance</a>','<a href="/blog/">Blog</a>\n      <a href="#hubs" data-nav="hubs">Personal Finance</a>',1)
+if 'blog.css' not in idx:
+    idx=idx.replace('<link rel="stylesheet" href="styles.css">','<link rel="stylesheet" href="styles.css">\n<link rel="stylesheet" href="blog.css">',1)
+if 'blog.js' not in idx:
+    idx=idx.replace('</body>','<button id="backTop" type="button" aria-label="Back to top">Top</button>\n<script src="blog.js" defer></script>\n</body>',1)
+idx=idx.replace("12 guides",f"{len(articles)} blog articles")
+open(os.path.join(ROOT,"index.html"),"w").write(idx)
+shutil.copy(os.path.join(STAGE,"blog.css"),os.path.join(ROOT,"blog.css")) if os.path.exists(os.path.join(STAGE,"blog.css")) else None
+shutil.copy(os.path.join(STAGE,"blog.js"),os.path.join(ROOT,"blog.js")) if os.path.exists(os.path.join(STAGE,"blog.js")) else None
+# sitemap
+urls=[BASE+"/",BASE+"/blog/"]+[f"{BASE}/blog/{a['slug']}/" for a in articles]+[f"{BASE}/category/{slug(c)}/" for c in cats]
+sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+for u in urls: sm+=f"<url><loc>{u}</loc><lastmod>{ISO}</lastmod></url>\n"
+sm+="</urlset>\n"
+open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
+json.dump({"articles":len(articles),"categories":cats,"images_unique_used":len(used),"words_min":min(a["words"] for a in articles),"words_max":max(a["words"] for a in articles),"sitemap_urls":len(urls)},open(os.path.join(STAGE,"build-report.json"),"w"),indent=1)
+print(json.dumps({"articles":len(articles),"categories":len(cats),"images_used":len(used),"words_min":min(a["words"] for a in articles),"sitemap":len(urls)}))
