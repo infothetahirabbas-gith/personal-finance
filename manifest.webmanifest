@@ -1,0 +1,12 @@
+{
+  "name": "Personal Finance",
+  "short_name": "Personal Finance",
+  "description": "Build a smarter relationship with money. Budget planner, expense tracker, savings goals and money calculators.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6f7f4",
+  "theme_color": "#0a1f3d",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Finance | Take Control of Your Money: Budgeting, Saving, Debt and Investing Guides and Calculators</title>
+<meta name="description" content="Build a smarter relationship with money. Budgeting, saving, debt, investing and retirement guides plus free calculators. Understand Money. Make Better Decisions. Build Your Financial Future.">
+<link rel="canonical" href="https://personal-finance-sand-sigma.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Personal Finance | Take Control of Your Money: Budgeting, Saving, Debt and Investing Guides and Calculators">
+<meta property="og:description" content="A private, browser-based personal finance toolkit: dashboard, transactions, budgets, savings goals, calculators and plain-language money guides.">
+<meta property="og:url" content="https://personal-finance-sand-sigma.vercel.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Personal Finance | Take Control of Your Money: Budgeting, Saving, Debt and Investing Guides and Calculators">
+<meta name="twitter:description" content="Track spending, plan a budget, grow savings goals and run money calculators. Data stays in your browser localStorage.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Personal Finance","url":"https://personal-finance-sand-sigma.vercel.app/","slogan":"Build a smarter relationship with money."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Personal Finance","url":"https://personal-finance-sand-sigma.vercel.app/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Personal Finance","url":"https://personal-finance-sand-sigma.vercel.app/","applicationCategory":"FinanceApplication","operatingSystem":"Any modern web browser","description":"Budget planner, expense tracker, savings goals and money calculators that run in the browser with localStorage.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is my financial data stored?","acceptedAnswer":{"@type":"Answer","text":"Your transactions, budgets and goals are stored only in your browser localStorage on this device. Nothing is sent to a server by this app."}},{"@type":"Question","name":"Does changing currency convert my amounts?","acceptedAnswer":{"@type":"Answer","text":"No. Changing currency only changes the symbol and number formatting. Amounts are not converted between currencies."}},{"@type":"Question","name":"Is this financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. This app and its guides are educational information only and are not financial advice. Calculator results are maths based on the numbers you enter."}},{"@type":"Question","name":"What calculators are included?","acceptedAnswer":{"@type":"Answer","text":"Compound interest and savings growth, loan EMI, emergency fund target, and a retirement estimate calculator."}}]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#dashboard" aria-label="Personal Finance home">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Personal Finance logo"><rect width="48" height="48" rx="12" fill="#0b3d35"/><path d="M12 32c6-1 8-12 12-12s4 8 12 7" fill="none" stroke="#d9a441" stroke-width="3.5" stroke-linecap="round"/><circle cx="36" cy="15" r="4" fill="#f4ead5"/><path d="M12 38h24" stroke="#7fc8b5" stroke-width="3" stroke-linecap="round"/></svg>
+      <span><strong>Personal Finance</strong><small>Build a smarter relationship with money.</small></span>
+    </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation menu">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#dashboard" data-nav="dashboard">Home</a>
+      <a href="#hubs" data-nav="hubs">Personal Finance</a>
+      <a href="#budget" data-nav="budget">Budgeting</a>
+      <a href="#goals" data-nav="goals">Saving</a>
+      <a href="#calculators" data-nav="calculators">Debt &amp; Credit</a>
+      <a href="#guides" data-nav="guides">Investing</a>
+      <a href="#calculators" data-nav="calculators">Retirement</a>
+      <span class="nav-drop"><button type="button" class="nav-drop-btn" aria-haspopup="true" aria-expanded="false">Tools</button>
+        <span class="nav-menu" role="menu">
+          <a href="#calculators" role="menuitem">All calculators</a><a href="#budget" role="menuitem">Budget planner</a>
+          <a href="#goals" role="menuitem">Savings goals</a><a href="#transactions" role="menuitem">Expense tracker</a>
+          <a href="#glossary" role="menuitem">Glossary</a><a href="#academy" role="menuitem">Financial Academy</a>
+        </span></span>
+      <span class="nav-drop"><button type="button" class="nav-drop-btn" aria-haspopup="true" aria-expanded="false">Countries</button>
+        <span class="nav-menu" role="menu">
+          <a href="#countries" role="menuitem">All countries</a><a href="#countries" role="menuitem">United States</a>
+          <a href="#countries" role="menuitem">United Kingdom</a><a href="#countries" role="menuitem">Pakistan</a>
+          <a href="#countries" role="menuitem">Canada</a><a href="#countries" role="menuitem">Australia</a>
+        </span></span>
+      <button type="button" class="nav-search-btn" id="searchOpenBtn">Search</button>
+      <a href="#dashboard" data-nav="dashboard" title="Local dashboard in this browser. No login and no account." aria-label="Account: local dashboard in this browser, no login">Account</a>
+    </nav>
+    <div class="currency-box">
+      <label for="currencySelect">Currency</label>
+      <select id="currencySelect" aria-label="Select currency">
+        <option value="PKR">PKR (Rs)</option>
+        <option value="USD">USD ($)</option>
+        <option value="GBP">GBP (£)</option>
+        <option value="EUR">EUR (€)</option>
+      </select>
+    </div>
+  </div>
+  <p class="currency-note">Changing currency only changes the symbol and formatting. Amounts are not converted.</p>
+</header>
+
+
+<div class="search-overlay" id="searchOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+  <div class="search-panel">
+    <div class="card-head"><h2 id="searchTitle">Search Personal Finance</h2>
+    <button type="button" class="btn btn-ghost btn-small" id="searchCloseBtn">Close</button></div>
+    <label class="search-box" style="max-width:none">Search guides, hubs, calculators, glossary and countries
+      <input id="globalSearch" type="search" placeholder="Start typing, for example mortgage or APR" autocomplete="off"></label>
+    <div id="globalSearchResults" aria-live="polite"><p class="muted">Start typing to see suggestions.</p></div>
+  </div>
+</div>
+<main id="main">
+  <!-- DASHBOARD -->
+  <section id="section-dashboard" class="page-section" aria-labelledby="pageTitle">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Understand Money. Make Better Decisions. Build Your Financial Future.</p>
+        <h1 id="pageTitle">Take Control of Your Money. Build a Better Financial Future.</h1>
+        <p class="hero-text">Build a smarter relationship with money. Guides, calculators and a private local dashboard for budgeting, saving, debt, investing and retirement. No account, no bank credentials, your data stays in this browser.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#hubs">Explore Personal Finance</a>
+          <a class="btn btn-outline-light" href="#calculators">Try Financial Calculators</a>
+        </div>
+        <label class="hero-search">Search guides and tools
+          <input id="heroSearch" type="search" placeholder="Try: mortgage, emergency fund, credit score, budget" aria-label="Search guides and tools">
+        </label>
+        <div id="heroSearchResults" aria-live="polite"></div>
+      </div>
+      <div class="hero-card" aria-label="Balance summary">
+        <span>Total balance (all time)</span>
+        <strong id="totalBalance">-</strong>
+        <small id="monthSummary">Loading your month summary.</small>
+      </div>
+    </div>
+
+
+    <nav class="quick-cards" aria-label="Popular topics">
+      <a href="#budget"><strong>Budgeting</strong><span>Plan every month with confidence</span></a>
+      <a href="#goals"><strong>Saving Money</strong><span>Goals and emergency funds</span></a>
+      <a href="#calculators"><strong>Debt Management</strong><span>Payoff plans that add up</span></a>
+      <a href="#guides"><strong>Investing</strong><span>Basics before you begin</span></a>
+      <a href="#guides"><strong>Credit Scores</strong><span>How scores work, plainly</span></a>
+      <a href="#calculators"><strong>Retirement</strong><span>Estimate your future pot</span></a>
+    </nav>
+    <div id="sampleBanner" class="sample-banner" hidden>
+      <span class="badge">Sample data</span>
+      <p>You are viewing sample data so you can explore the app. Clear it to start with your own numbers, or restore it any time.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn btn-dark" id="clearSampleBtn">Clear sample data / Start with my data</button>
+        <button type="button" class="btn btn-ghost" id="restoreSampleBtn">Restore sample data</button>
+      </div>
+    </div>
+    <div id="ownDataBar" class="sample-banner own" hidden>
+      <p>Using your own data, saved in this browser.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn btn-ghost" id="restoreSampleBtn2">Restore sample data</button>
+        <button type="button" class="btn btn-ghost danger-text" id="clearAllBtn">Clear all my data</button>
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <article class="stat-card"><span>This month income</span><strong id="monthIncome" class="positive">-</strong><small id="monthLabelIncome"></small></article>
+      <article class="stat-card"><span>This month expenses</span><strong id="monthExpenses" class="negative">-</strong><small id="monthLabelExpenses"></small></article>
+      <article class="stat-card"><span>Savings rate this month</span><strong id="savingsRate">-</strong><small>Share of income kept after expenses</small></article>
+      <article class="stat-card"><span>Net this month</span><strong id="monthNet">-</strong><small>Income minus expenses</small></article>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <div class="card-head"><h2>Spending by category</h2><span class="muted" id="chartMonth"></span></div>
+        <div id="categoryChart" aria-live="polite"></div>
+      </article>
+      <article class="card">
+        <div class="card-head"><h2>Quick stats</h2></div>
+        <ul class="quick-stats" id="quickStats"></ul>
+        <h3 class="subhead">Recent transactions</h3>
+        <ul class="recent-list" id="recentList"></ul>
+        <a class="text-link" href="#transactions">View all transactions</a>
+      </article>
+    </div>
+
+    <div class="grid-2 align-start">
+      <article class="card">
+        <h2>Net worth snapshot</h2>
+        <p class="muted">Manual inputs only. No bank credentials, ever. Saved in this browser.</p>
+        <label class="inline-label">Total assets<input id="nwAssets" type="number" min="0" step="0.01" placeholder="Cash, savings, investments, property"></label>
+        <label class="inline-label">Total liabilities<input id="nwLiabilities" type="number" min="0" step="0.01" placeholder="Loans, cards, other debts"></label>
+        <p class="calc-result" id="nwSnapshotResult" aria-live="polite"></p>
+      </article>
+      <article class="card">
+        <h2>Debt overview</h2>
+        <form id="debtForm">
+          <div class="filter-grid">
+            <label>Debt name<input id="debtName" type="text" maxlength="60" placeholder="e.g. Credit card" required></label>
+            <label>Balance<input id="debtBalance" type="number" min="0.01" step="0.01" required></label>
+            <label>APR %<input id="debtApr" type="number" min="0" step="0.01" placeholder="e.g. 24"></label>
+            <label>Minimum payment<input id="debtMin" type="number" min="0" step="0.01"></label>
+          </div>
+          <button class="btn btn-dark" type="submit">Add debt</button>
+        </form>
+        <div id="debtList"></div>
+      </article>
+    </div>
+    <div class="grid-2 align-start">
+      <article class="card"><h2>Saved guides</h2><div id="savedGuides"><p class="muted">Bookmark a guide and it will appear here.</p></div>
+      <h3 class="subhead">Learning progress</h3><p id="learningSummary" class="muted">Academy progress will appear here.</p></article>
+      <article class="card"><h2>Your data controls</h2>
+        <p class="muted">Privacy note: manual inputs only, no bank credentials, and data stays in this browser localStorage. Export a copy or delete everything at any time.</p>
+        <div class="form-actions">
+          <button type="button" class="btn btn-gold" id="exportJsonBtn">Export my data (JSON)</button>
+          <button type="button" class="btn btn-ghost danger-text" id="deleteAllDataBtn">Delete all my data</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- TRANSACTIONS -->
+  <section id="section-transactions" class="page-section" aria-labelledby="txnTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Transactions</p><h2 id="txnTitle">Income and expenses</h2><p>Add, edit, search and filter every entry. Export a CSV whenever you need a copy.</p></div>
+    <div class="grid-2 align-start">
+      <form class="card form-card" id="txnForm" novalidate>
+        <h3 id="txnFormTitle">Add transaction</h3>
+        <input type="hidden" id="txnEditId">
+        <label>Type
+          <select id="txnType" required><option value="expense">Expense</option><option value="income">Income</option></select>
+        </label>
+        <label>Amount
+          <input id="txnAmount" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="e.g. 5000" required>
+        </label>
+        <label>Category
+          <select id="txnCategory" required></select>
+        </label>
+        <label>Date
+          <input id="txnDate" type="date" required>
+        </label>
+        <label>Note
+          <input id="txnNote" type="text" maxlength="120" placeholder="e.g. Weekly groceries">
+        </label>
+        <p class="form-error" id="txnError" role="alert"></p>
+        <div class="form-actions">
+          <button class="btn btn-dark" type="submit" id="txnSubmit">Add transaction</button>
+          <button class="btn btn-ghost" type="button" id="txnCancel" hidden>Cancel edit</button>
+        </div>
+      </form>
+
+      <article class="card">
+        <h3>Find and export</h3>
+        <div class="filter-grid">
+          <label>Search<input id="txnSearch" type="search" placeholder="Search note or category"></label>
+          <label>Type<select id="filterType"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expense</option></select></label>
+          <label>Category<select id="filterCategory"><option value="all">All categories</option></select></label>
+          <label>Month<input id="filterMonth" type="month"></label>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-gold" type="button" id="exportCsvBtn">Export CSV</button>
+          <button class="btn btn-ghost" type="button" id="clearFiltersBtn">Clear filters</button>
+        </div>
+        <p class="muted" id="txnTotals" aria-live="polite"></p>
+      </article>
+    </div>
+    <article class="card">
+      <div class="card-head"><h3>All transactions</h3><span class="muted" id="txnCount"></span></div>
+      <div id="txnList"></div>
+    </article>
+  </section>
+
+  <!-- BUDGET -->
+  <section id="section-budget" class="page-section" aria-labelledby="budgetTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Budget planner</p><h2 id="budgetTitle">Monthly budget by category</h2><p>Set a monthly limit for each expense category. Bars compare what you have spent this month with your budget.</p></div>
+    <div class="stat-grid">
+      <article class="stat-card"><span>Total monthly budget</span><strong id="budgetTotal">-</strong></article>
+      <article class="stat-card"><span>Spent this month</span><strong id="budgetSpent">-</strong></article>
+      <article class="stat-card"><span>Remaining</span><strong id="budgetRemaining">-</strong></article>
+      <article class="stat-card"><span>Categories over budget</span><strong id="budgetOverCount">0</strong></article>
+    </div>
+    <article class="card"><div id="budgetList"></div></article>
+
+    <article class="card">
+      <h3>The 50/30/20 guide calculator</h3>
+      <p class="muted">A simple starting split: 50% needs, 30% wants, 20% savings and extra debt payments. Adjust it to fit your life; it is a guide, not a rule.</p>
+      <label class="inline-label">Monthly take-home income
+        <input id="ruleIncome" type="number" min="0" step="0.01" inputmode="decimal" placeholder="e.g. 150000">
+      </label>
+      <div class="stat-grid three" id="ruleResults" aria-live="polite"></div>
+    </article>
+  </section>
+
+  <!-- GOALS -->
+  <section id="section-goals" class="page-section" aria-labelledby="goalsTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Savings goals</p><h2 id="goalsTitle">Save for what matters</h2><p>Create a goal, add contributions as you save, and see how long it will take.</p></div>
+    <form class="card form-card wide-form" id="goalForm" novalidate>
+      <h3>Create a goal</h3>
+      <div class="filter-grid">
+        <label>Goal name<input id="goalName" type="text" maxlength="80" placeholder="e.g. Emergency fund" required></label>
+        <label>Target amount<input id="goalTarget" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="e.g. 300000" required></label>
+        <label>Saved so far<input id="goalSaved" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0"></label>
+        <label>Target date (optional)<input id="goalDate" type="date"></label>
+      </div>
+      <p class="form-error" id="goalError" role="alert"></p>
+      <button class="btn btn-dark" type="submit">Create goal</button>
+    </form>
+    <div id="goalList" class="goal-grid"></div>
+  </section>
+
+  <!-- CALCULATORS -->
+  <section id="section-calculators" class="page-section" aria-labelledby="calcTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Calculators</p><h2 id="calcTitle">Money calculators</h2><p>Results are maths based only on the numbers you enter. They are estimates, not promises or financial advice.</p></div>
+    <div class="calc-grid">
+      <article class="card calc-card">
+        <h3>Compound interest / savings growth</h3>
+        <label>Starting amount (principal)<input id="ciPrincipal" type="number" min="0" step="0.01" value="10000"></label>
+        <label>Monthly contribution<input id="ciMonthly" type="number" min="0" step="0.01" value="5000"></label>
+        <label>Annual interest rate %<input id="ciRate" type="number" min="0" step="0.01" value="8"></label>
+        <label>Years<input id="ciYears" type="number" min="0" step="0.5" value="10"></label>
+        <div class="calc-result" id="ciResult" aria-live="polite"></div>
+        <p class="small muted"><strong>Formula:</strong> Monthly compounding: future value = principal x (1+r)^n plus monthly contribution x ((1+r)^n - 1) / r, where r is the monthly rate and n is months.</p>
+        <p class="small muted"><strong>Assumptions:</strong> Fixed rate, contributions at each month end, no tax or fees.</p>
+        <button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button>
+        <p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p>
+      </article>
+
+      <article class="card calc-card">
+        <h3>Loan EMI calculator</h3>
+        <label>Loan amount (principal)<input id="emiPrincipal" type="number" min="0" step="0.01" value="100000"></label>
+        <label>Annual interest rate %<input id="emiRate" type="number" min="0" step="0.01" value="12"></label>
+        <label>Term in years<input id="emiYears" type="number" min="0" step="0.5" value="1"></label>
+        <div class="calc-result" id="emiResult" aria-live="polite"></div>
+        <p class="small muted"><strong>Formula:</strong> EMI = P x r x (1+r)^n / ((1+r)^n - 1), where P is principal, r the monthly rate and n the number of payments. At 0% the EMI is principal divided by months.</p>
+        <p class="small muted"><strong>Assumptions:</strong> Fixed rate, monthly payments, no fees or insurance.</p>
+        <button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button>
+        <p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p>
+      </article>
+
+      <article class="card calc-card">
+        <h3>Emergency fund calculator</h3>
+        <label>Monthly essential expenses<input id="efExpenses" type="number" min="0" step="0.01" value="80000"></label>
+        <label>Months of cover: <output id="efMonthsOut">6</output>
+          <input id="efMonths" type="range" min="3" max="12" step="1" value="6">
+        </label>
+        <label>You can save per month<input id="efMonthly" type="number" min="0" step="0.01" value="20000"></label>
+        <div class="calc-result" id="efResult" aria-live="polite"></div>
+        <p class="small muted"><strong>Formula:</strong> Target = monthly essential expenses x months of cover. Months to save = target divided by monthly saving, rounded up.</p>
+        <p class="small muted"><strong>Assumptions:</strong> Essentials only, not full lifestyle spending.</p>
+        <button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button>
+        <p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p>
+      </article>
+
+      <article class="card calc-card">
+        <h3>Retirement estimate</h3>
+        <p class="muted small">An estimate only, not a guarantee. Returns vary and are not assured.</p>
+        <label>Current age<input id="retAge" type="number" min="0" max="100" step="1" value="30"></label>
+        <label>Retirement age<input id="retRetireAge" type="number" min="0" max="110" step="1" value="60"></label>
+        <label>Current savings<input id="retSavings" type="number" min="0" step="0.01" value="200000"></label>
+        <label>Monthly contribution<input id="retMonthly" type="number" min="0" step="0.01" value="20000"></label>
+        <label>Expected annual return %<input id="retRate" type="number" min="0" step="0.01" value="8"></label>
+        <div class="calc-result" id="retResult" aria-live="polite"></div>
+        <p class="small muted"><strong>Formula:</strong> Monthly compounding of current savings plus monthly contributions over the years to retirement, using your expected return.</p>
+        <p class="small muted"><strong>Assumptions:</strong> Hypothetical projection only. Returns vary and are not guaranteed; tax and fees are not included.</p>
+        <button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button>
+        <p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p>
+      </article>
+    </div>
+<h3 class="subhead" style="margin-top:2rem">More calculators</h3><div class="calc-grid"><article class="card calc-card" data-calc><h3>Mortgage calculator</h3><label>Home price<input id="mgPrice" type="number" step="0.01" value="375000"></label><label>Deposit / down payment<input id="mgDeposit" type="number" step="0.01" value="75000"></label><label>Annual interest rate %<input id="mgRate" type="number" step="0.01" value="6"></label><label>Term in years<input id="mgYears" type="number" step="0.01" value="30"></label><div class="calc-result" id="mgResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> Loan = price minus deposit. Monthly payment uses the standard amortisation formula.</p><p class="small muted"><strong>Assumptions:</strong> Fixed rate for the whole term, monthly payments, no fees, taxes or insurance included.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>Net worth calculator</h3><label>Cash and savings<input id="nwCalcCash" type="number" step="0.01" value="50000"></label><label>Investments<input id="nwCalcInvest" type="number" step="0.01" value="120000"></label><label>Property and other assets<input id="nwCalcProperty" type="number" step="0.01" value="300000"></label><label>Total debts and liabilities<input id="nwCalcDebts" type="number" step="0.01" value="180000"></label><div class="calc-result" id="nwCalcResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> Net worth = total assets minus total liabilities.</p><p class="small muted"><strong>Assumptions:</strong> Values are your own estimates at today's date.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>Debt-to-income (DTI) ratio</h3><label>Monthly debt payments<input id="dtiDebt" type="number" step="0.01" value="500"></label><label>Gross monthly income<input id="dtiIncome" type="number" step="0.01" value="5000"></label><div class="calc-result" id="dtiResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> DTI = monthly debt payments divided by gross monthly income, times 100.</p><p class="small muted"><strong>Assumptions:</strong> Gross means before tax. Lenders define included payments differently, so check their rules.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>ROI and CAGR calculator</h3><label>Initial amount<input id="roiInitial" type="number" step="0.01" value="10000"></label><label>Final amount<input id="roiFinal" type="number" step="0.01" value="20000"></label><label>Years<input id="roiYears" type="number" step="0.01" value="5"></label><div class="calc-result" id="roiResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> ROI = (final minus initial) divided by initial. CAGR = (final/initial) to the power 1/years, minus 1.</p><p class="small muted"><strong>Assumptions:</strong> Hypothetical illustration. Past or assumed growth does not guarantee future returns.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>Simple interest calculator</h3><label>Principal<input id="siPrincipal" type="number" step="0.01" value="10000"></label><label>Annual rate %<input id="siRate" type="number" step="0.01" value="5"></label><label>Years<input id="siYears" type="number" step="0.01" value="3"></label><div class="calc-result" id="siResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> Interest = principal x rate x years. Total = principal plus interest.</p><p class="small muted"><strong>Assumptions:</strong> Interest is not compounded and no payments are made during the term.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>Inflation calculator</h3><label>Amount today<input id="infAmount" type="number" step="0.01" value="10000"></label><label>Annual inflation %<input id="infRate" type="number" step="0.01" value="3"></label><label>Years<input id="infYears" type="number" step="0.01" value="10"></label><div class="calc-result" id="infResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> Future cost = amount x (1 + inflation) to the power years. Purchasing power = amount divided by the same factor.</p><p class="small muted"><strong>Assumptions:</strong> Uses a constant inflation rate you choose. Real inflation varies year to year.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>Salary: hourly and annual</h3><label>Hourly rate<input id="salHourly" type="number" step="0.01" value="25"></label><label>Hours per week<input id="salHours" type="number" step="0.01" value="40"></label><label>Annual salary<input id="salAnnual" type="number" step="0.01" value="52000"></label><div class="calc-result" id="salResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> Annual pay = hourly rate x hours per week x 52. Hourly rate = annual salary divided by (hours per week x 52).</p><p class="small muted"><strong>Assumptions:</strong> Before tax and deductions, 52 paid weeks, no overtime or bonuses.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article><article class="card calc-card" data-calc><h3>Debt payoff: snowball vs avalanche</h3><fieldset class="debt-row"><legend>Debt 1</legend><label>Balance<input id="dpBal1" type="number" min="0" step="0.01" value="3000"></label><label>APR %<input id="dpApr1" type="number" min="0" step="0.01" value="8"></label><label>Minimum payment<input id="dpMin1" type="number" min="0" step="0.01" value="75"></label></fieldset><fieldset class="debt-row"><legend>Debt 2</legend><label>Balance<input id="dpBal2" type="number" min="0" step="0.01" value="8000"></label><label>APR %<input id="dpApr2" type="number" min="0" step="0.01" value="24"></label><label>Minimum payment<input id="dpMin2" type="number" min="0" step="0.01" value="160"></label></fieldset><fieldset class="debt-row"><legend>Debt 3</legend><label>Balance<input id="dpBal3" type="number" min="0" step="0.01" value="15000"></label><label>APR %<input id="dpApr3" type="number" min="0" step="0.01" value="12"></label><label>Minimum payment<input id="dpMin3" type="number" min="0" step="0.01" value="300"></label></fieldset><label>Extra amount per month<input id="dpExtra" type="number" min="0" step="0.01" value="200"></label><div class="calc-result" id="dpResult" aria-live="polite"></div><p class="small muted"><strong>Formula:</strong> Monthly simulation. Interest each month = balance x APR / 12. Minimums are paid on all debts, extra money targets the smallest balance (snowball) or highest APR (avalanche), and freed minimums roll into the extra amount.</p><p class="small muted"><strong>Assumptions:</strong> No new borrowing, no fees, APRs stay fixed, payments made monthly.</p><button type="button" class="btn btn-ghost btn-small" data-reset>Reset</button><p class="small muted">Estimate from your inputs only. Not financial advice and not a guarantee.</p></article></div>
+  </section>
+
+  <!-- GUIDES -->
+  <section id="section-guides" class="page-section" aria-labelledby="guidesTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Guides</p><h2 id="guidesTitle">Plain-language money guides</h2><p>Educational information only, not financial advice. Read, search and apply what fits your situation.</p></div>
+    <label class="search-box">Search guides<input id="guideSearch" type="search" placeholder="Try: budget, debt, emergency, investing"></label>
+    <p class="muted" id="guideCount" aria-live="polite"></p>
+    <div id="guideList" class="guide-grid">
+      <article class="card guide-card" data-guide>
+        <h3>How to Build a Monthly Budget</h3>
+        <p class="muted">Start with real numbers, give every rupee or dollar a job, and review once a week.</p>
+        <details><summary>Read guide</summary>
+          <p>List your take-home income first, using the amount that actually arrives, not a headline salary. Then list fixed costs such as housing, utilities, transport, minimum debt payments and subscriptions. Next, estimate flexible spending like food, shopping and entertainment using last month as a reality check.</p>
+          <p>Subtract expenses from income. If the result is negative, reduce flexible categories first, then look for fixed costs you can renegotiate or pause. If it is positive, assign the surplus on purpose: emergency savings, extra debt payments, then goals.</p>
+          <p>Use the Budget tab in this app to set a limit per category, then check progress weekly rather than waiting until month end. A budget that is slightly imperfect but reviewed often beats a perfect plan you never open.</p>
+        </details>
+      </article>
+      <article class="card guide-card" data-guide>
+        <h3>Emergency Fund Basics</h3>
+        <p class="muted">A cash buffer for job loss, repairs and surprises, kept separate from daily spending.</p>
+        <details><summary>Read guide</summary>
+          <p>An emergency fund covers essential expenses when income stops or an unexpected bill arrives. Essentials usually mean housing, basic food, utilities, transport, insurance and minimum payments, not your full lifestyle.</p>
+          <p>Many people start with a small first target, such as one month of essentials, then build towards three to six months. People with variable income or dependants often aim higher. The right number depends on your job security, household and support network.</p>
+          <p>Keep it accessible but separate, for example in a different savings account, and refill it after you use it. Try the emergency fund calculator in this app to turn a target into a monthly saving amount.</p>
+        </details>
+      </article>
+      <article class="card guide-card" data-guide>
+        <h3>Debt Payoff: Snowball vs Avalanche</h3>
+        <p class="muted">Two honest ways to clear multiple debts. The best one is the one you will stick with.</p>
+        <details><summary>Read guide</summary>
+          <p>With both methods you pay the minimum on every debt, then put any extra money towards one target debt at a time.</p>
+          <p>The snowball method targets the smallest balance first. Clearing a debt quickly can build momentum and simplify your list. The avalanche method targets the highest interest rate first, which usually costs less in total interest if you keep going to the end.</p>
+          <p>Choose snowball if motivation is your main risk, and avalanche if total cost matters most and you are confident you will persist. Either way, avoid adding new high-cost debt while you are paying old debt down, and check for fees or penalties before making extra payments.</p>
+        </details>
+      </article>
+      <article class="card guide-card" data-guide>
+        <h3>The 50/30/20 Rule Explained</h3>
+        <p class="muted">Needs, wants and savings in a simple split you can adapt.</p>
+        <details><summary>Read guide</summary>
+          <p>The idea is to aim for about 50% of take-home income on needs, 30% on wants, and 20% on savings and extra debt payments. Needs are costs you must cover to live and work. Wants improve life but can be reduced. Savings includes emergency funds, goals and investing.</p>
+          <p>In expensive cities, needs may take more than half, especially housing. That does not mean you have failed; it means the split needs adjusting, for example by trimming wants for a while or growing income over time.</p>
+          <p>Use the 50/30/20 calculator on the Budget tab as a starting point, then set category budgets that reflect your real costs.</p>
+        </details>
+      </article>
+      <article class="card guide-card" data-guide>
+        <h3>Saving vs Investing Basics</h3>
+        <p class="muted">Saving protects short-term money. Investing is for long-term goals and carries risk.</p>
+        <details><summary>Read guide</summary>
+          <p>Saving usually means keeping money in cash or a bank account for near-term needs and emergencies. It is steadier, but inflation can slowly reduce buying power over long periods.</p>
+          <p>Investing means buying assets such as diversified funds, shares or bonds with the aim of growth over years. Values can fall as well as rise, sometimes for long stretches, so money needed soon is generally not invested.</p>
+          <p>Before investing, many people clear high-cost debt and build a starter emergency fund. Understand fees, tax rules in your country, and your own tolerance for ups and downs. This guide is educational only and does not recommend any product.</p>
+        </details>
+      </article>
+      <article class="card guide-card" data-guide>
+        <h3>Tracking Expenses That Actually Works</h3>
+        <p class="muted">A small daily habit beats a perfect spreadsheet you abandon.</p>
+        <details><summary>Read guide</summary>
+          <p>Pick one place to record spending and keep categories simple. The categories in this app are enough for most households; too many categories makes logging feel like homework.</p>
+          <p>Record expenses the same day, ideally right after paying, and add a short note for anything unusual. Once a week, spend ten minutes reviewing: what surprised you, what can change next week, and are you still inside your category budgets?</p>
+          <p>Look for patterns, not perfection. Small repeated costs, forgotten subscriptions and weekend spending are common places where a calm review finds money without cutting things you truly value.</p>
+        </details>
+      </article>
+    </div>
+<article class="card guide-card" data-guide><h3>Credit Score Basics</h3><p class="muted">What a credit score is, what usually influences it, and how to check yours safely.</p><details><summary>Read guide</summary><p>A credit score is a summary lenders may use alongside other information to judge how likely repayments are to be made on time. Exact scoring models differ by country and bureau, so there is no single universal score.</p><p>Common influences include paying on time, how much of your available credit you use (credit utilization), how long accounts have been open, and recent applications for credit. Missing payments and maxed-out cards generally hurt; steady on-time payments generally help over time.</p><p>Check your report through official or well-known channels in your country and dispute errors with evidence. In the US, the Consumer Financial Protection Bureau (CFPB) explains credit reports; in the UK, the Financial Conduct Authority (FCA) regulates credit reference agencies. Beware anyone promising to fix a score quickly for a fee.</p></details></article><article class="card guide-card" data-guide><h3>Retirement Basics</h3><p class="muted">Start with time, contributions and costs. Small regular amounts have decades to grow.</p><details><summary>Read guide</summary><p>Retirement saving usually combines state or employer pensions, where available, with personal savings or investments. Rules, tax treatment and access ages differ a lot by country, so check official guidance for yours before deciding.</p><p>Three levers matter most: how early you start, how much you contribute, and the fees and risk of what you hold. Starting earlier gives compound growth more time, but growth is never guaranteed and values can fall.</p><p>Use the retirement estimate calculator in this app to test different monthly amounts. Treat the result as a planning illustration, not a promise, and revisit it as income and rules change.</p></details></article><article class="card guide-card" data-guide><h3>Tax Basics: A Generic Starting Point</h3><p class="muted">How tax systems are generally structured, with a clear warning: your country's rules decide.</p><details><summary>Read guide</summary><p>Most tax systems tax income in bands or brackets, meaning higher rates usually apply only to income above each threshold, not to all of your income. Allowances, deductions and credits can reduce the amount taxed or the tax owed.</p><p>Jurisdiction warning: rates, bands, allowances, deadlines and pension or investment tax rules differ by country and change over time. This guide deliberately gives no rates, because a number from the wrong country is worse than no number.</p><p>For decisions, use your official tax authority: for example HMRC in the UK, the IRS in the US, the Canada Revenue Agency in Canada, the Australian Taxation Office in Australia, or the Federal Board of Revenue in Pakistan. Keep records of income, especially if you are self-employed.</p></details></article><article class="card guide-card" data-guide><h3>Insurance Basics</h3><p class="muted">Insurance transfers risks you cannot afford to carry yourself. Know what you are buying.</p><details><summary>Read guide</summary><p>Insurance pools premiums from many people to pay covered claims for the few who need them. The key questions are: what events are covered, what is excluded, what is the excess or deductible you pay first, and what is the maximum payout?</p><p>Common types include health, home, motor, travel, life and income protection. Some cover is legally required in some places, such as motor insurance in many countries. Cheapest is not always best if exclusions leave you exposed.</p><p>Read policy documents before buying, answer application questions honestly, and review cover after big life changes. Regulators such as the FCA in the UK and state insurance regulators in the US publish consumer guidance. This is educational information, not a recommendation of any policy.</p></details></article><article class="card guide-card" data-guide><h3>Student Money Basics</h3><p class="muted">Budget on term-time reality, protect essentials, and be careful with credit.</p><details><summary>Read guide</summary><p>Student income often arrives in lumps: loans, family support or part-time pay. Divide each lump by the weeks it must cover, move rent and bills money aside first, and give yourself a weekly spending amount you can actually see.</p><p>Student discounts, second-hand books, shared cooking and free campus resources can cut costs without cutting your social life to zero. A small emergency buffer, even a modest one, prevents a broken phone becoming expensive debt.</p><p>Treat credit cards and buy-now-pay-later offers with caution: interest and fees can grow fast on a tight budget. If money worries affect your studies, your institution's student support or money advice service is a good first stop.</p></details></article><article class="card guide-card" data-guide><h3>Freelancer Money Basics</h3><p class="muted">Variable income needs a system: separate tax money, smooth your pay, plan for gaps.</p><details><summary>Read guide</summary><p>Open a separate account or pot for tax and set aside a percentage of every payment as it arrives, based on guidance for your country. Money you will owe in tax is not income you can spend.</p><p>Pay yourself a steadier monthly amount from a buffer account rather than spending each invoice as it lands. Track invoices, expenses and receipts from day one; simple records make tax returns and pricing decisions far easier.</p><p>Freelancers usually need a larger emergency fund than salaried workers because income can pause. Also plan for pension contributions, insurance and time off, since no employer provides them. Check official self-employment guidance in your country for registration and deadlines.</p></details></article>    <p class="notice">Educational information only, not financial advice. Consider speaking to a qualified adviser in your country for decisions about debt, tax, investing or retirement.</p>
+  </section>
+
+
+  <section id="section-hubs" class="page-section" aria-labelledby="hubsTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Explore</p><h2 id="hubsTitle">Personal finance hubs</h2>
+    <p>Twenty topic hubs covering the whole money journey. Each card summarises the topic and links to a related guide or tool in this app. Full hub pages are part of a later phase.</p></div>
+    <div id="hubGrid" class="hub-grid"></div>
+  </section>
+
+  <section id="section-countries" class="page-section" aria-labelledby="countriesTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Countries</p><h2 id="countriesTitle">Money rules differ by country</h2>
+    <p>Tax, pensions, credit systems and deposit protection are set locally and change over time. Use these cards to see what to verify and which official bodies publish guidance. No rates or rules are stated here, on purpose: check official sources for your country. An 18-country roadmap is planned; these eight are the starting set.</p></div>
+    <div id="countryGrid" class="hub-grid"></div>
+  </section>
+
+  <section id="section-academy" class="page-section" aria-labelledby="academyTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Financial Academy</p><h2 id="academyTitle">Learn money, step by step</h2>
+    <p>Five levels from basics to advanced planning. Tick lessons as you complete them; progress is saved in this browser.</p></div>
+    <p class="calc-result" id="academyProgress" aria-live="polite"></p>
+    <div id="academyLevels" class="hub-grid"></div>
+    <article class="card"><h3>Quiz: money basics check</h3>
+      <p class="muted">Five questions. Choose an answer for each, then check your score. Explanations appear after scoring.</p>
+      <form id="quizForm"></form>
+      <button type="button" class="btn btn-dark" id="quizCheck">Check my answers</button>
+      <div id="quizResult" aria-live="polite"></div>
+    </article>
+
+    <article class="card worksheet" id="worksheet">
+      <h3>Printable worksheet: my money snapshot</h3>
+      <p>Print this page section and fill it in by hand, or use it as a checklist on screen.</p>
+      <ul class="worksheet-list">
+        <li>My monthly take-home income: __________</li>
+        <li>My essential monthly expenses: __________</li>
+        <li>My emergency fund target and current amount: __________</li>
+        <li>My debts, balances and APRs: __________</li>
+        <li>My top savings goal and monthly contribution: __________</li>
+        <li>One money habit I will start this week: __________</li>
+      </ul>
+      <button type="button" class="btn btn-gold" id="printWorksheetBtn">Print worksheet</button>
+      <p class="muted small">No certificate is issued for academy lessons. Progress is a personal learning record in this browser.</p>
+    </article>
+  </section>
+
+  <section id="section-glossary" class="page-section" aria-labelledby="glossaryTitle" hidden>
+    <div class="section-head"><p class="eyebrow dark">Glossary</p><h2 id="glossaryTitle">Money words, in plain English</h2>
+    <p>Search plain-English definitions with a short example and related terms.</p></div>
+    <label class="search-box">Search the glossary<input id="glossarySearch" type="search" placeholder="Try: APR, inflation, net worth"></label>
+    <p class="muted" id="glossaryCount" aria-live="polite"></p>
+    <div id="glossaryGrid" class="hub-grid"></div>
+  </section>
+
+  <section class="card" id="legal" aria-labelledby="legalTitle">
+    <h2 id="legalTitle">Privacy, terms and editorial policy</h2>
+    <details><summary>Privacy</summary><p>This app stores your transactions, budgets, goals and settings only in your browser localStorage on this device. It does not ask for bank credentials and does not send your financial entries to a server. Clearing your browser site data, or using Delete all my data on the dashboard, removes them. Export a JSON copy first if you want a backup.</p></details>
+    <details><summary>Terms of use</summary><p>Personal Finance is provided as an educational tool. Calculator results are arithmetic based on the numbers you enter and the assumptions shown with each calculator. You are responsible for checking rates, fees, tax rules and product terms with providers and official sources before making decisions.</p></details>
+    <details><summary>Financial disclaimer</summary><p>Educational information only, not financial advice. Nothing here recommends a specific product, investment or course of action for your circumstances. Hypothetical projections are illustrations, not guarantees of future returns. Consider a qualified adviser regulated in your country for personal decisions.</p></details>
+    <details><summary>Editorial policy</summary><p>Guides are written in plain language, avoid invented statistics and testimonials, and name official bodies where readers should verify country-specific rules. Where rules differ by country, content says so rather than mixing jurisdictions. Errors, once found, are corrected in place.</p></details>
+  </section>
+
+
+  <section class="card" aria-labelledby="researchTitle">
+    <h2 id="researchTitle">Research and editorial standards</h2>
+    <p>We publish educational explainers, not news headlines or studies we cannot verify. Our methodology: explain concepts in plain language, show calculator formulas and assumptions, name the official bodies readers should check for country-specific rules, and never invent statistics, rates, returns or testimonials.</p>
+    <p>Sources we point readers to include central banks, tax authorities, financial regulators and consumer protection bodies for each country listed. Corrections policy: when an error is found, the page is corrected in place and the correction is not hidden. Hypothetical projections are labelled as illustrations, never as guaranteed outcomes.</p>
+  </section>
+  <section class="card newsletter" aria-labelledby="newsletterTitle">
+    <h2 id="newsletterTitle">Money notes by email</h2>
+    <p class="muted">Subscriptions are not yet active. If you save your address here, it is stored only in this browser and nothing is sent anywhere. We will never claim an email was delivered when it was not.</p>
+    <form id="newsletterForm" novalidate>
+      <label class="inline-label">Email address<input id="newsletterEmail" type="email" placeholder="you@example.com" autocomplete="email"></label>
+      <label class="check-label"><input id="newsletterConsent" type="checkbox"> I consent to my address being stored in this browser for a future newsletter launch.</label>
+      <p class="form-error" id="newsletterMsg" role="alert"></p>
+      <button class="btn btn-dark" type="submit">Save my interest locally</button>
+    </form>
+  </section>
+
+  <section class="faq card" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+    <details><summary>Where is my financial data stored?</summary><p>Your transactions, budgets and goals are stored only in your browser localStorage on this device. Nothing is sent to a server by this app.</p></details>
+    <details><summary>Does changing currency convert my amounts?</summary><p>No. Changing currency only changes the symbol and number formatting. Amounts are not converted between currencies.</p></details>
+    <details><summary>Is this financial advice?</summary><p>No. This app and its guides are educational information only and are not financial advice. Calculator results are maths based on the numbers you enter.</p></details>
+    <details><summary>What calculators are included?</summary><p>Compound interest and savings growth, loan EMI, emergency fund target, and a retirement estimate calculator.</p></details>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner footer-cols">
+    <div><strong>PERSONAL FINANCE</strong><p>Build a smarter relationship with money.<br>Understand Money. Make Better Decisions. Build Your Financial Future.</p></div>
+    <nav aria-label="Explore"><h3>Explore</h3><a href="#hubs">Personal Finance Hubs</a><a href="#guides">Guides</a><a href="#academy">Financial Academy</a><a href="#glossary">Glossary</a><a href="#countries">Countries</a></nav>
+    <nav aria-label="Financial Planning"><h3>Financial Planning</h3><a href="#budget">Budgeting</a><a href="#goals">Saving Goals</a><a href="#dashboard">My Dashboard</a><a href="#transactions">Transactions</a></nav>
+    <nav aria-label="Tools and Resources"><h3>Tools &amp; Resources</h3><a href="#calculators">Calculators</a><a href="#calculators">Debt Payoff</a><a href="#calculators">Mortgage</a><a href="sitemap.xml">Sitemap</a></nav>
+    <nav aria-label="Company"><h3>Company</h3><a href="#legal">About this project</a><a href="#legal">Editorial Policy</a><a href="#guides">Guides</a></nav>
+    <nav aria-label="Legal and Trust"><h3>Legal &amp; Trust</h3><a href="#legal">Privacy</a><a href="#legal">Terms</a><a href="#legal">Disclaimer</a></nav>
+  </div>
+  <p class="disclaimer">Financial disclaimer: Educational information only, not financial advice. Calculator outputs are estimates from your inputs and stated assumptions, and are not guarantees. Rules differ by country: check official sources, rates, fees and tax rules before making decisions. Your data stays in your browser.</p>
+</footer>
+<script src="calculators.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
