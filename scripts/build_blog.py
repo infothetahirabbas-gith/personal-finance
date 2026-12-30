@@ -93,13 +93,13 @@ for a in articles:
 <div class="article-hero-body"><span class="chip gold">{esc(a["category"])}</span><h1>{esc(a["title"])}</h1><p>{esc(a["summary"])}</p>
 <p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {a["date"]} · Updated {a["date"]} · {a["read"]} min read</p></div></div>
 <p class="credit">{esc(a["credit"])}. Image for illustration.</p>
-<div class="article-layout"><aside class="toc"><strong>On this page</strong>{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#faqs">FAQs</a></aside>
+<div class="article-layout"><aside class="toc"><details class="toc-details"><summary class="toc-summary" aria-label="Toggle Table of Contents"><strong>Table of Contents</strong><span class="toc-arrow" aria-hidden="true">&#9662;</span></summary><nav aria-label="Table of Contents">{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#takeaways">Key takeaways</a><a href="#faqs">FAQs</a><a href="#sources">Sources and further reading</a></nav></details></aside>
 <article class="article-body">{intro}{secs}
 <div class="example-box" id="example"><h2>{esc(a["example"]["title"])}</h2>{''.join(f"<p>{esc(p)}</p>" for p in a["example"]["body"].split(chr(10)+chr(10)) if p.strip())}</div>
 <h2 id="mistakes">Common mistakes to avoid</h2><ul>{''.join(f"<li>{esc(m)}</li>" for m in a["mistakes"])}</ul>
-<div class="takeaways"><h2>Key takeaways</h2><ul>{''.join(f"<li>{esc(t)}</li>" for t in a["takeaways"])}</ul></div>
+<div class="takeaways" id="takeaways"><h2>Key takeaways</h2><ul>{''.join(f"<li>{esc(t)}</li>" for t in a["takeaways"])}</ul></div>
 <h2 id="faqs">Frequently asked questions</h2><div class="faq">{faqs}</div>
-<h2>Sources and further reading</h2><p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
+<h2 id="sources">Sources and further reading</h2><p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
 <p class="muted small">Editorial note: written and reviewed by the Personal Finance Editorial Team for plain language and correct arithmetic. We do not invent statistics, rates or testimonials.</p>
 </article>
 <aside><div class="side-box"><h3>Try the calculator</h3><p>Run your own numbers with the free {esc(calc_name)}.</p><a class="btn btn-gold" href="{calc_url}">Open calculator</a></div>
