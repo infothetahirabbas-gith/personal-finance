@@ -5,7 +5,8 @@ STAGE=os.path.join(ROOT,"data") if os.path.exists(os.path.join(ROOT,"data","arti
 BASE="https://personal-finance-sand-sigma.vercel.app"
 DATE="26 December 2026"; ISO="2026-12-26"
 articles=[]
-for f in ["articles-a.json","articles-b.json","articles-c.json"]:
+for f in ["articles-a.json","articles-b.json","articles-c.json","articles-d.json","articles-e.json","articles-f.json"]:
+    if not os.path.exists(os.path.join(STAGE,f)): continue
     articles+=json.load(open(os.path.join(STAGE,f)))
 images=json.load(open(os.path.join(STAGE,"images-verified.json")))
 assert len(articles)>=40, len(articles)
@@ -24,12 +25,13 @@ for i,a in enumerate(articles):
     q=(a.get("image_query","")+" "+a["category"]+" "+a["title"]).lower()
     unused=[im for im in images if im["url"] not in used]
     def sc(im): return sum(1 for w in re.split(r"\W+",(im.get("topic","")+" "+im.get("alt","")).lower()) if len(w)>3 and w in q)
-    im=max(unused,key=sc) if unused and max(sc(x) for x in unused)>0 else (unused[i%len(unused)] if unused else pick(a,i))
+    pinned=[x for x in images if x["url"]==a.get("image_url")]
+    im=pinned[0] if pinned else (max(unused,key=sc) if unused and max(sc(x) for x in unused)>0 else (unused[i%len(unused)] if unused else pick(a,i)))
     used[im["url"]]=used.get(im["url"],0)+1
     a["image"]=im["url"]; a["credit"]=im.get("credit","Photo via Unsplash")
     if not a.get("image_alt"): a["image_alt"]=im.get("alt",a["title"])
     words=len(re.findall(r"\S+",a["intro"]+" "+" ".join(s["body"] for s in a["sections"])+" "+a["example"]["body"]))
-    a["words"]=words; a["read"]=max(3,round(words/200)); a["order"]=i
+    a["words"]=words; a["read"]=max(3,round(words/200)); a["order"]=i; a.setdefault("date",DATE); a.setdefault("iso",ISO)
 cats=[]
 for a in articles:
     if a["category"] not in cats: cats.append(a["category"])
@@ -65,7 +67,7 @@ def card(a,cls="post-card"):
     return f'''<a class="{cls} reveal" href="/blog/{a["slug"]}/" data-category="{esc(a["category"])}" data-title="{esc(a["title"].lower())}" data-read="{a["read"]}" data-order="{a["order"]}" data-search="{esc((a["title"]+" "+a["category"]+" "+a["summary"]+" "+a.get("keyword","")).lower())}">
 <span class="thumb"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="800" height="500"></span>
 <span class="post-body"><span class="chip">{esc(a["category"])}</span><h3>{esc(a["title"])}</h3><p>{esc(a["summary"])}</p>
-<span class="meta">Personal Finance Editorial Team · {DATE} · {a["read"]} min read</span></span></a>'''
+<span class="meta">Personal Finance Editorial Team · {a["date"]} · {a["read"]} min read</span></span></a>'''
 def mini(a):
     return f'''<a class="mini-card reveal" href="/blog/{a["slug"]}/"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="400" height="300"><div><span class="chip green">{esc(a["category"])}</span><h3>{esc(a["title"])}</h3><span class="meta">{a["read"]} min read</span></div></a>'''
 # article pages
@@ -81,7 +83,7 @@ for a in articles:
     intro="".join(f"<p>{esc(p)}</p>" for p in a["intro"].split("\n\n") if p.strip())
     faqs="".join(f"<details><summary>{esc(f['q'])}</summary><p>{esc(f['a'])}</p></details>" for f in a["faqs"])
     calc_name,calc_url=CALC.get(a.get("calculator","budget"),CALC["budget"])
-    schema=json.dumps({"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["summary"],"image":a["image"],"datePublished":ISO,"dateModified":ISO,"author":{"@type":"Organization","name":"Personal Finance Editorial Team"},"publisher":{"@type":"Organization","name":"Personal Finance"},"mainEntityOfPage":url})
+    schema=json.dumps({"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["summary"],"image":a["image"],"datePublished":a["iso"],"dateModified":a["iso"],"author":{"@type":"Organization","name":"Personal Finance Editorial Team"},"publisher":{"@type":"Organization","name":"Personal Finance"},"mainEntityOfPage":url})
     crumb=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":BASE+"/blog/"},{"@type":"ListItem","position":3,"name":a["category"],"item":f"{BASE}/category/{slug(a['category'])}/"},{"@type":"ListItem","position":4,"name":a["title"],"item":url}]})
     page=head(f'{a["title"]} | Personal Finance',a["summary"],url,a["image"],"article",
         f'<script type="application/ld+json">{schema}</script><script type="application/ld+json">{crumb}</script>')
@@ -89,7 +91,7 @@ for a in articles:
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <a href="/category/{slug(a["category"])}/">{esc(a["category"])}</a> / {esc(a["title"])}</nav>
 <div class="article-hero"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" width="1600" height="900">
 <div class="article-hero-body"><span class="chip gold">{esc(a["category"])}</span><h1>{esc(a["title"])}</h1><p>{esc(a["summary"])}</p>
-<p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {DATE} · Updated {DATE} · {a["read"]} min read</p></div></div>
+<p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {a["date"]} · Updated {a["date"]} · {a["read"]} min read</p></div></div>
 <p class="credit">{esc(a["credit"])}. Image for illustration.</p>
 <div class="article-layout"><aside class="toc"><strong>On this page</strong>{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#faqs">FAQs</a></aside>
 <article class="article-body">{intro}{secs}
@@ -127,7 +129,7 @@ open(os.path.join(ROOT,"blog","index.html"),"w").write(blog)
 # category pages
 cat_desc={c:f"Practical {c.lower()} guides with worked examples, common mistakes, FAQs and free calculators. Educational information only, with country rules clearly labelled where they differ." for c in cats}
 for ci,c in enumerate(cats):
-    arts=[a for a in articles if a["category"]==c]
+    arts=list(reversed([a for a in articles if a["category"]==c]))
     im=arts[0]["image"] if arts else images[ci%len(images)]["url"]
     others=[x for x in cats if x!=c][:8]
     page=head(f"{c} Guides and Articles | Personal Finance",cat_desc[c],f"{BASE}/category/{slug(c)}/",im)
@@ -145,9 +147,9 @@ for ci,c in enumerate(cats):
 idx=open(os.path.join(ROOT,"index.html")).read()
 # strip previous injection
 idx=re.sub(r"<!--MAG-START-->.*?<!--MAG-END-->","",idx,flags=re.S)
-featured=articles[0]; side=articles[1:5]
-latest=articles[5:14]; picks=[articles[i] for i in (10,18,24,31,38,44) if i<len(articles)]
-rail_arts=articles[14:26]
+featured=articles[-1]; side=list(reversed(articles[-5:-1]))
+latest=list(reversed(articles[-9:])); picks=[articles[i] for i in (10,18,24,31,38,44) if i<len(articles)]
+rail_arts=list(reversed(articles[-21:-9])) if len(articles)>21 else articles[14:26]
 cat_cards=""
 for ci,c in enumerate(cats[:12]):
     a=[x for x in articles if x["category"]==c][0]
@@ -223,9 +225,10 @@ open(os.path.join(ROOT,"index.html"),"w").write(idx)
 shutil.copy(os.path.join(STAGE,"blog.css"),os.path.join(ROOT,"blog.css")) if os.path.exists(os.path.join(STAGE,"blog.css")) else None
 shutil.copy(os.path.join(STAGE,"blog.js"),os.path.join(ROOT,"blog.js")) if os.path.exists(os.path.join(STAGE,"blog.js")) else None
 # sitemap
-urls=[BASE+"/",BASE+"/blog/"]+[f"{BASE}/blog/{a['slug']}/" for a in articles]+[f"{BASE}/category/{slug(c)}/" for c in cats]
+maxiso=max(a["iso"] for a in articles)
+urls=[(BASE+"/",maxiso),(BASE+"/blog/",maxiso)]+[(f"{BASE}/blog/{a['slug']}/",a["iso"]) for a in articles]+[(f"{BASE}/category/{slug(c)}/",maxiso) for c in cats]
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-for u in urls: sm+=f"<url><loc>{u}</loc><lastmod>{ISO}</lastmod></url>\n"
+for u,lm in urls: sm+=f"<url><loc>{u}</loc><lastmod>{lm}</lastmod></url>\n"
 sm+="</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
 json.dump({"articles":len(articles),"categories":cats,"images_unique_used":len(used),"words_min":min(a["words"] for a in articles),"words_max":max(a["words"] for a in articles),"sitemap_urls":len(urls)},open(os.path.join(STAGE,"build-report.json"),"w"),indent=1)

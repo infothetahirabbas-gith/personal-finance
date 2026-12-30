@@ -1,6 +1,6 @@
 # Personal Finance: Development Status
 
-Last updated: 26 December 2026 (PKT). Updated as phases ship and verify.
+Last updated: 30 December 2026 (PKT). Updated as phases ship and verify.
 A phase is only marked complete after live plain-URL verification.
 
 ## Stack decision (documented honestly)
@@ -62,6 +62,14 @@ labelled. No bank or card credentials are ever requested.
   site-wide (131 candidate photo URLs verified HTTP 200 before deploy),
   alt missing 0, broken internal links 0, unique titles 68/68, em dash 0,
   calculator tests 46/46. Regenerate with python3 scripts/build_blog.py.
+- Daily 10 articles programme started 30 December 2026 (Tahir order, cron
+  personal-finance-daily-10-articles daily around 17:41 PKT from 31 December).
+  Day 1: 10 new articles (Batch A 9 categories plus Money Psychology
+  spotlight), 15-field research sheet per article, unique verified
+  thumbnails 10/10. Totals after Day 1: 59 blog articles (59/85 target),
+  78 HTML pages, sitemap 78 URLs, unique titles 78/78, alt missing 0,
+  broken internal links 0, em dash 0, calculator tests 46/46. Governing
+  prompt summary in docs/SEO-MASTER-PROMPT.md.
 - Vercel: LIVE at https://personal-finance-sand-sigma.vercel.app (project
   personal-finance, team infothetahirabbas-2598s-projects, inline deployment
   of all 14 files). Team alias is SSO protected as normal; the sand-sigma

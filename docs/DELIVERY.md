@@ -34,7 +34,7 @@ tools, no thin placeholder pages published.
   simple interest, inflation, salary hourly and annual.
 - Calculator unit tests: 46 passed, 0 failed (node tests/calculators.test.js),
   covering normal, zero, large, decimal, invalid, rounding, currency format.
-- Guides: 49 published blog articles at /blog/<slug>/ across 17 categories, blog index with filter/search/sort, 17 category pages, plus 12 in-app guides.
+- Guides: 59 published blog articles at /blog/<slug>/ across 17 categories, blog index with filter/search/sort, 17 category pages, plus 12 in-app guides.
 - Hubs explorer: 20 hubs with descriptions and subtopics.
 - Countries: 18 cards, currency and jurisdiction labels, official resource
   names, no invented tax rates or rules.
@@ -57,7 +57,7 @@ tools, no thin placeholder pages published.
 - Academy: starter lessons and 1 quiz; full lesson library pending.
 - Countries: cards with verification guidance; full 14-section verified
   country hubs pending official-source editorial work.
-- Content: 49 blog articles of 85-article planning target; rest is editorial backlog.
+- Content: 59 blog articles of 85-article planning target (daily 10 programme from 30 December 2026); rest is editorial backlog.
 - Performance and accessibility: labels, focus, contrast, reduced motion in
   place; Lighthouse and Core Web Vitals not measured, no scores claimed.
 
