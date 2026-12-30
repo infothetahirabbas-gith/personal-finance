@@ -44,16 +44,26 @@ HEADER='''<header class="site-header"><div class="header-inner">
 <a href="/">Home</a><a href="/blog/">Blog</a><a href="/#calculators">Calculators</a><a href="/#budget">Budgeting</a><a href="/#goals">Saving</a><a href="/#guides">Investing</a><a href="/#academy">Academy</a><a href="/#countries">Countries</a><a href="/#glossary">Glossary</a><a href="/#dashboard">Dashboard</a>
 </nav></div></header>'''
 FOOTER='''<footer class="site-footer"><div class="footer-inner footer-cols">
-<div><h3>Personal Finance</h3><p>Understand Money. Make Better Decisions. Build Your Financial Future.</p><p><a href="/blog/">Read the blog</a></p></div>
-<nav aria-label="Explore"><h3>Explore</h3><a href="/blog/">Blog</a><a href="/#hubs">Personal Finance</a><a href="/#budget">Budgeting</a><a href="/#goals">Saving Money</a><a href="/#guides">Investing</a><a href="/#calculators">Retirement</a></nav>
-<nav aria-label="Planning"><h3>Financial Planning</h3><a href="/category/taxes/">Taxes</a><a href="/category/insurance/">Insurance</a><a href="/category/banking/">Banking</a><a href="/category/family-finance/">Family Finance</a><a href="/category/freelancer-finance/">Freelancer Finance</a><a href="/category/property-finance/">Property Finance</a></nav>
-<nav aria-label="Tools"><h3>Tools and Resources</h3><a href="/#calculators">Financial Calculators</a><a href="/#budget">Budget Planner</a><a href="/#goals">Savings Planner</a><a href="/#academy">Financial Academy</a><a href="/#countries">Country Finance Guides</a><a href="/#glossary">Glossary</a></nav>
-<nav aria-label="Company"><h3>Company</h3><a href="/#legal">About and Editorial Policy</a><a href="/#legal">Fact-Checking Policy</a><a href="/#legal">Corrections Policy</a><a href="/sitemap.xml">Sitemap</a></nav>
-<nav aria-label="Legal"><h3>Legal and Trust</h3><a href="/#legal">Privacy Policy</a><a href="/#legal">Terms of Use</a><a href="/#legal">Financial Disclaimer</a><a href="/#legal">Affiliate Disclosure</a><a href="/#legal">Accessibility</a></nav>
+<div><p class="footer-h">Personal Finance</p><p>Understand Money. Make Better Decisions. Build Your Financial Future.</p><p><a href="/blog/">Read the blog</a></p></div>
+<nav aria-label="Explore"><p class="footer-h">Explore</p><a href="/blog/">Blog</a><a href="/#hubs">Personal Finance</a><a href="/#budget">Budgeting</a><a href="/#goals">Saving Money</a><a href="/#guides">Investing</a><a href="/#calculators">Retirement</a></nav>
+<nav aria-label="Planning"><p class="footer-h">Financial Planning</p><a href="/category/taxes/">Taxes</a><a href="/category/insurance/">Insurance</a><a href="/category/banking/">Banking</a><a href="/category/family-finance/">Family Finance</a><a href="/category/freelancer-finance/">Freelancer Finance</a><a href="/category/property-finance/">Property Finance</a></nav>
+<nav aria-label="Tools"><p class="footer-h">Tools and Resources</p><a href="/#calculators">Financial Calculators</a><a href="/#budget">Budget Planner</a><a href="/#goals">Savings Planner</a><a href="/#academy">Financial Academy</a><a href="/#countries">Country Finance Guides</a><a href="/#glossary">Glossary</a></nav>
+<nav aria-label="Company"><p class="footer-h">Company</p><a href="/#legal">About and Editorial Policy</a><a href="/#legal">Fact-Checking Policy</a><a href="/#legal">Corrections Policy</a><a href="/sitemap.xml">Sitemap</a></nav>
+<nav aria-label="Legal"><p class="footer-h">Legal and Trust</p><a href="/#legal">Privacy Policy</a><a href="/#legal">Terms of Use</a><a href="/#legal">Financial Disclaimer</a><a href="/#legal">Affiliate Disclosure</a><a href="/#legal">Accessibility</a></nav>
 </div><p class="disclaimer">Educational information only, not personalised financial, investment, tax or legal advice. Investments involve risk, including possible loss. Tax, pension, credit and insurance rules vary by country and change over time: verify important decisions with official sources and qualified professionals. Copyright 2026 Personal Finance.</p></footer>
 <button id="backTop" type="button" aria-label="Back to top">Top</button>
 <script src="/blog.js" defer></script>'''
+def meta_desc(desc,title=""):
+    d=desc.strip()
+    if len(d)>170:
+        cut=d[:167]; d=cut[:cut.rfind(" ")].rstrip(",;:")+"."
+    if len(d)<70:
+        d=d.rstrip(".")+". Plain-language guide with worked examples, common mistakes and free calculators."
+        if len(d)>170:
+            cut=d[:167]; d=cut[:cut.rfind(" ")].rstrip(",;:")+"."
+    return d
 def head(title,desc,url,img,typ="website",extra=""):
+    desc=meta_desc(desc,title)
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
@@ -66,10 +76,22 @@ def head(title,desc,url,img,typ="website",extra=""):
 def card(a,cls="post-card"):
     return f'''<a class="{cls} reveal" href="/blog/{a["slug"]}/" data-category="{esc(a["category"])}" data-title="{esc(a["title"].lower())}" data-read="{a["read"]}" data-order="{a["order"]}" data-search="{esc((a["title"]+" "+a["category"]+" "+a["summary"]+" "+a.get("keyword","")).lower())}">
 <span class="thumb"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="800" height="500"></span>
-<span class="post-body"><span class="chip">{esc(a["category"])}</span><h3>{esc(a["title"])}</h3><p>{esc(a["summary"])}</p>
+<span class="post-body"><span class="chip">{esc(a["category"])}</span><h2>{esc(a["title"])}</h2><p>{esc(a["summary"])}</p>
 <span class="meta">Personal Finance Editorial Team · {a["date"]} · {a["read"]} min read</span></span></a>'''
 def mini(a):
-    return f'''<a class="mini-card reveal" href="/blog/{a["slug"]}/"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="400" height="300"><div><span class="chip green">{esc(a["category"])}</span><h3>{esc(a["title"])}</h3><span class="meta">{a["read"]} min read</span></div></a>'''
+    return f'''<a class="mini-card reveal" href="/blog/{a["slug"]}/"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" loading="lazy" width="400" height="300"><div><span class="chip green">{esc(a["category"])}</span><h2>{esc(a["title"])}</h2><span class="meta">{a["read"]} min read</span></div></a>'''
+OFFICIAL={
+"sinking-funds-explained-budget-for-irregular-bills":[("Consumer Financial Protection Bureau: bank accounts (United States)","https://www.consumerfinance.gov/consumer-tools/bank-accounts/"),("USA.gov: money and consumer help (United States)","https://www.usa.gov/money")],
+"high-yield-savings-accounts-explained-apy-safety-fees":[("FDIC: Understanding Deposit Insurance (United States)","https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"),("Consumer Financial Protection Bureau: bank accounts (United States)","https://www.consumerfinance.gov/consumer-tools/bank-accounts/")],
+"credit-card-minimum-payment-trap-what-it-really-costs":[("Consumer Financial Protection Bureau: credit cards (United States)","https://www.consumerfinance.gov/consumer-tools/credit-cards/")],
+"secured-credit-cards-explained-deposit-fees-building-credit":[("Consumer Financial Protection Bureau: credit cards (United States)","https://www.consumerfinance.gov/consumer-tools/credit-cards/")],
+"joint-bank-accounts-pros-cons-and-rights-to-check-first":[("FDIC: Understanding Deposit Insurance, joint accounts (United States)","https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"),("Consumer Financial Protection Bureau: bank accounts (United States)","https://www.consumerfinance.gov/consumer-tools/bank-accounts/")],
+"diversification-explained-how-to-spread-investment-risk":[("Investor.gov (US SEC): save and invest basics","https://www.investor.gov/introduction-investing/investing-basics/save-and-invest")],
+"pension-basics-explained-state-workplace-and-private-pensions":[("GOV.UK: workplace pensions (United Kingdom)","https://www.gov.uk/workplace-pensions"),("MoneyHelper: how to take your pension (United Kingdom)","https://www.moneyhelper.org.uk/en/pensions-and-retirement/taking-your-pension/how-to-take-your-pension")],
+"capital-gains-tax-basics-what-counts-as-a-gain":[("IRS Topic No. 409: Capital Gains and Losses (United States)","https://www.irs.gov/taxtopics/tc409")],
+"term-vs-whole-life-insurance-compared":[("USA.gov: money and consumer help (United States)","https://www.usa.gov/money"),("Federal Reserve: consumer resources (United States)","https://www.federalreserve.gov/consumers.htm")],
+"new-year-money-reset-financial-goals-you-will-keep":[("Consumer Financial Protection Bureau: consumer tools (United States)","https://www.consumerfinance.gov/consumer-tools/bank-accounts/"),("USA.gov: money and consumer help (United States)","https://www.usa.gov/money")],
+}
 # article pages
 for a in articles:
     url=f"{BASE}/blog/{a['slug']}/"
@@ -81,15 +103,21 @@ for a in articles:
         paras="".join(f"<p>{esc(p)}</p>" for p in s["body"].split("\n\n") if p.strip())
         secs+=f'<h2 id="s{i+1}">{esc(s["h2"])}</h2>{paras}'
     intro="".join(f"<p>{esc(p)}</p>" for p in a["intro"].split("\n\n") if p.strip())
-    faqs="".join(f"<details><summary>{esc(f['q'])}</summary><p>{esc(f['a'])}</p></details>" for f in a["faqs"])
+    faqs="".join(f'<details class="faq-item"><summary aria-label="Toggle answer: {esc(f["q"])}"><span>{esc(f["q"])}</span><span class="faq-plus" aria-hidden="true">+</span></summary><p>{esc(f["a"])}</p></details>' for f in a["faqs"])
     calc_name,calc_url=CALC.get(a.get("calculator","budget"),CALC["budget"])
     schema=json.dumps({"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["summary"],"image":a["image"],"datePublished":a["iso"],"dateModified":a["iso"],"author":{"@type":"Organization","name":"Personal Finance Editorial Team"},"publisher":{"@type":"Organization","name":"Personal Finance"},"mainEntityOfPage":url})
     crumb=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":BASE+"/blog/"},{"@type":"ListItem","position":3,"name":a["category"],"item":f"{BASE}/category/{slug(a['category'])}/"},{"@type":"ListItem","position":4,"name":a["title"],"item":url}]})
+    off=OFFICIAL.get(a["slug"],[])
+    official_html=("<p>Official sources to verify the rules in your jurisdiction: "+" ".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{esc(l)}</a>.' for l,u in off)+"</p>") if off else ""
+    if off:
+        ctx=" ".join(f'For a related step, read <a href="/blog/{x["slug"]}/">{esc(x["title"])}</a>.' for x in related[:2])
+        official_html+=f"<p>{ctx} You can also run your own numbers with the <a href=\"{calc_url}\">{esc(calc_name)}</a> before deciding.</p>"
+    faq_schema=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a["faqs"]]})
     page=head(f'{a["title"]} | Personal Finance',a["summary"],url,a["image"],"article",
-        f'<script type="application/ld+json">{schema}</script><script type="application/ld+json">{crumb}</script>')
+        f'<script type="application/ld+json">{schema}</script><script type="application/ld+json">{crumb}</script><script type="application/ld+json">{faq_schema}</script>')
     page+=f'''<div class="progress-bar" id="readProgress"></div>{HEADER}<main class="article-wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <a href="/category/{slug(a["category"])}/">{esc(a["category"])}</a> / {esc(a["title"])}</nav>
-<div class="article-hero"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" width="1600" height="900">
+<div class="article-hero"><img src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" width="1600" height="900" fetchpriority="high">
 <div class="article-hero-body"><span class="chip gold">{esc(a["category"])}</span><h1>{esc(a["title"])}</h1><p>{esc(a["summary"])}</p>
 <p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {a["date"]} · Updated {a["date"]} · {a["read"]} min read</p></div></div>
 <p class="credit">{esc(a["credit"])}. Image for illustration.</p>
@@ -99,12 +127,12 @@ for a in articles:
 <h2 id="mistakes">Common mistakes to avoid</h2><ul>{''.join(f"<li>{esc(m)}</li>" for m in a["mistakes"])}</ul>
 <div class="takeaways" id="takeaways"><h2>Key takeaways</h2><ul>{''.join(f"<li>{esc(t)}</li>" for t in a["takeaways"])}</ul></div>
 <h2 id="faqs">Frequently asked questions</h2><div class="faq">{faqs}</div>
-<h2 id="sources">Sources and further reading</h2><p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
+<h2 id="sources">Sources and further reading</h2>{official_html}<p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
 <p class="muted small">Editorial note: written and reviewed by the Personal Finance Editorial Team for plain language and correct arithmetic. We do not invent statistics, rates or testimonials.</p>
 </article>
-<aside><div class="side-box"><h3>Try the calculator</h3><p>Run your own numbers with the free {esc(calc_name)}.</p><a class="btn btn-gold" href="{calc_url}">Open calculator</a></div>
-<div class="side-box"><h3>Editor picks</h3>{''.join(mini(x) for x in related[:2])}</div>
-<div class="side-box"><h3>Keep learning</h3><p><a href="/#academy">Financial Academy</a><br><a href="/#glossary">Money glossary</a><br><a href="/blog/">All blog articles</a></p></div></aside></div>
+<aside><div class="side-box"><p class="side-h">Try the calculator</p><p>Run your own numbers with the free {esc(calc_name)}.</p><a class="btn btn-gold" href="{calc_url}">Open calculator</a></div>
+<div class="side-box"><p class="side-h">Editor picks</p>{''.join(mini(x) for x in related[:2])}</div>
+<div class="side-box"><p class="side-h">Keep learning</p><p><a href="/#academy">Financial Academy</a><br><a href="/#glossary">Money glossary</a><br><a href="/blog/">All blog articles</a></p></div></aside></div>
 <section class="mag"><div class="mag-head"><div><span class="kicker">Related reading</span><h2>More on {esc(a["category"])}</h2></div><a class="btn btn-dark" href="/category/{slug(a["category"])}/">View category</a></div>
 <div class="card-grid">{''.join(card(x) for x in related)}</div></section>
 </main>{FOOTER}</body></html>'''
@@ -113,7 +141,9 @@ for a in articles:
 # blog index
 hero_img=images[0]
 chips='<button type="button" class="active" data-filter="All">All</button>'+"".join(f'<button type="button" data-filter="{esc(c)}">{esc(c)}</button>' for c in cats)
-blog=head("Personal Finance Blog: Budgeting, Saving, Debt, Investing and Money Guides",f"{len(articles)} practical personal finance articles across budgeting, saving, debt, credit, investing, retirement and more, with free calculators.",BASE+"/blog/",hero_img["url"])
+blog_schema=json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Personal Finance Blog","url":BASE+"/blog/","description":f"{len(articles)} practical personal finance articles with free calculators."})
+blog_crumb=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":BASE+"/blog/"}]})
+blog=head("Personal Finance Blog: Budgeting, Saving, Debt, Investing and Money Guides",f"{len(articles)} practical personal finance articles across budgeting, saving, debt, credit, investing, retirement and more, with free calculators.",BASE+"/blog/",hero_img["url"],"website",f'<script type="application/ld+json">{blog_schema}</script><script type="application/ld+json">{blog_crumb}</script>')
 blog+=f'''{HEADER}<main class="article-wrap">
 <div class="page-hero"><img src="{esc(hero_img["url"])}" alt="{esc(hero_img.get("alt","Personal finance planning"))}" width="1600" height="800">
 <span class="chip gold">The Personal Finance Blog</span><h1>Money guides that make sense</h1>
@@ -132,7 +162,9 @@ for ci,c in enumerate(cats):
     arts=list(reversed([a for a in articles if a["category"]==c]))
     im=arts[0]["image"] if arts else images[ci%len(images)]["url"]
     others=[x for x in cats if x!=c][:8]
-    page=head(f"{c} Guides and Articles | Personal Finance",cat_desc[c],f"{BASE}/category/{slug(c)}/",im)
+    cat_schema=json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":f"{c} Guides and Articles","url":f"{BASE}/category/{slug(c)}/","description":cat_desc[c]})
+    cat_crumb=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":BASE+"/blog/"},{"@type":"ListItem","position":3,"name":c,"item":f"{BASE}/category/{slug(c)}/"}]})
+    page=head(f"{c} Guides and Articles | Personal Finance",cat_desc[c],f"{BASE}/category/{slug(c)}/",im,"website",f'<script type="application/ld+json">{cat_schema}</script><script type="application/ld+json">{cat_crumb}</script>')
     page+=f'''{HEADER}<main class="article-wrap">
 <nav class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {esc(c)}</nav>
 <div class="page-hero"><img src="{esc(im)}" alt="{esc(c)} guides" width="1600" height="800"><span class="chip gold">{esc(c)}</span>
