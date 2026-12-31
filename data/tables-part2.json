@@ -1,0 +1,182 @@
+{
+ "identity-theft-what-to-do-first-steps": [
+  "Identity theft first steps by country",
+  [
+   "Step",
+   "United States",
+   "United Kingdom"
+  ],
+  [
+   [
+    "1. Stop the fraud",
+    "Call fraud department, close or freeze account",
+    "Contact bank or card provider at once"
+   ],
+   [
+    "2. Warn lenders",
+    "Free fraud alert, one year, one bureau tells others",
+    "Ask CIFAS about protective registration"
+   ],
+   [
+    "3. Check records",
+    "Get reports from Equifax, Experian, TransUnion",
+    "Check United Kingdom credit files"
+   ],
+   [
+    "4. Report",
+    "Report at IdentityTheft.gov for a recovery plan",
+    "Report to Action Fraud"
+   ],
+   [
+    "5. Lock credit",
+    "Free freeze at each of the three bureaus",
+    "Dispute false entries with the agency"
+   ]
+  ],
+  "Note: United States steps follow FTC IdentityTheft.gov guidance checked 31 December 2026. United Kingdom route is separate; do not mix systems."
+ ],
+ "coast-fire-explained-calculate-your-number": [
+  "Coast FIRE inputs and what they mean",
+  [
+   "Input",
+   "Meaning",
+   "Illustrative value"
+  ],
+  [
+   [
+    "Annual spending",
+    "Spending the pot must support",
+    "40,000"
+   ],
+   [
+    "Withdrawal rate",
+    "Planning assumption, not a guarantee",
+    "4 percent"
+   ],
+   [
+    "FIRE number",
+    "Spending divided by withdrawal rate",
+    "1,000,000"
+   ],
+   [
+    "Years to retirement",
+    "Age 35 to 65 in the example",
+    "30 years"
+   ],
+   [
+    "Assumed real return",
+    "Return after inflation, assumed",
+    "4 percent"
+   ],
+   [
+    "Coast number",
+    "FIRE divided by 1.04 to the power of 30",
+    "About 308,319"
+   ]
+  ],
+  "Note: Illustrative numbers only. Lower real returns or higher spending raise the coast number."
+ ],
+ "how-to-ask-for-a-pay-rise-and-negotiate": [
+  "Your three pay numbers, set before the meeting",
+  [
+   "Number",
+   "What it means",
+   "How to set it"
+  ],
+  [
+   [
+    "Opening ask",
+    "First figure you state",
+    "Above target, inside market range"
+   ],
+   [
+    "Target",
+    "Rise you would accept happily",
+    "Evidence plus local market range"
+   ],
+   [
+    "Walk-away point",
+    "Level where you pause or look elsewhere",
+    "Decided calmly before the meeting"
+   ],
+   [
+    "Review date",
+    "Fallback if answer is not yet",
+    "Agreed date with measurable goals"
+   ]
+  ],
+  "Note: Illustrative framework only. United Kingdom rights follow Acas guidance; United States rules vary by state."
+ ],
+ "grocery-budget-how-to-cut-food-shopping-costs": [
+  "Grocery savings levers and how to check them",
+  [
+   "Lever",
+   "Action",
+   "Check"
+  ],
+  [
+   [
+    "Baseline",
+    "Four weeks of receipts divided by four",
+    "True weekly spend"
+   ],
+   [
+    "Unit price",
+    "Compare per 100 grams and per ounce",
+    "Cheapest per unit, not per pack"
+   ],
+   [
+    "Meal plan",
+    "Plan around stock, shop from list",
+    "Fewer top-up shops"
+   ],
+   [
+    "Waste audit",
+    "Log thrown food for two weeks",
+    "Top waste cause fixed"
+   ],
+   [
+    "Own brand",
+    "Swap one category at a time",
+    "Swaps kept only if eaten"
+   ]
+  ],
+  "Note: Illustrative weekly trim of 180 to 162 saves 18 a week, or 936 over 52 weeks if it holds."
+ ],
+ "how-to-save-for-a-holiday-without-debt": [
+  "Holiday saving plan at a glance",
+  [
+   "Step",
+   "Action",
+   "Illustrative figure"
+  ],
+  [
+   [
+    "Price whole trip",
+    "Every line from dated quotes",
+    "2,160"
+   ],
+   [
+    "Add buffer",
+    "10 to 15 percent planning allowance",
+    "240, about 11.1 percent"
+   ],
+   [
+    "Total target",
+    "Priced items plus buffer",
+    "2,400"
+   ],
+   [
+    "Months to booking",
+    "Count to payment date, not departure",
+    "8 months"
+   ],
+   [
+    "Monthly saving",
+    "Total divided by months",
+    "300 a month"
+   ]
+  ],
+  "Note: Illustrative numbers only, in one currency. Buffer is a rule of thumb, not a guarantee."
+ ]
+}

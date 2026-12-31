@@ -1,0 +1,156 @@
+{
+ "how-to-teach-children-about-money-by-age": [
+  "Money skills by age band, based on CFPB Money as You Grow stages",
+  [
+   "Age band",
+   "Core skills",
+   "Simple practice"
+  ],
+  [
+   [
+    "3 to 5",
+    "Coins, choices, waiting",
+    "Pretend shop, one small choice"
+   ],
+   [
+    "6 to 12",
+    "Prices, goals, saving",
+    "Pocket money or allowance, three jars"
+   ],
+   [
+    "13 to 21",
+    "Budgeting, banking, earning",
+    "Own one budget category for a month"
+   ]
+  ],
+  "Source: CFPB Money as You Grow age bands (United States), checked 31 December 2026. United Kingdom readers: see MoneyHelper. Pocket money and allowance amounts are family choices, not official figures."
+ ],
+ "how-to-price-freelance-work-hourly-vs-project": [
+  "Hourly, project and retainer pricing compared",
+  [
+   "Format",
+   "Best for",
+   "Watch out for"
+  ],
+  [
+   [
+    "Hourly",
+    "Unclear scope",
+    "Open-ended bill fear, track time"
+   ],
+   [
+    "Project fee",
+    "Defined deliverable",
+    "Scope creep, write scope down"
+   ],
+   [
+    "Retainer",
+    "Steady ongoing work",
+    "Quiet growth, review hours monthly"
+   ]
+  ],
+  "General guidance, checked 31 December 2026. Tax set-aside varies by country: United Kingdom readers check GOV.UK, United States readers check the Internal Revenue Service. No universal tax percentage applies."
+ ],
+ "part-time-jobs-for-students-balance-work-study": [
+  "Illustrative weekly time budget for a student",
+  [
+   "Block",
+   "Illustrative hours a week",
+   "Note"
+  ],
+  [
+   [
+    "Sleep",
+    "56",
+    "Protect this first"
+   ],
+   [
+    "Lectures and study",
+    "40",
+    "Use your real timetable"
+   ],
+   [
+    "Travel",
+    "7",
+    "Include commute to work"
+   ],
+   [
+    "Meals and daily tasks",
+    "21",
+    "Cooking, washing, admin"
+   ],
+   [
+    "Rest and social time",
+    "20",
+    "Recovery is not spare time"
+   ],
+   [
+    "Part-time job",
+    "12",
+    "Fits spare capacity"
+   ],
+   [
+    "Buffer",
+    "12",
+    "Deadlines and bad weeks"
+   ]
+  ],
+  "Illustrative hours only, summing to 168 hours a week, checked 31 December 2026. Minimum wage, tax and visa hour caps vary by country: United Kingdom readers check GOV.UK, United States readers check the Department of Labor."
+ ],
+ "home-maintenance-costs-how-much-to-budget": [
+  "Maintenance budget percentages on an illustrative 300,000 home value",
+  [
+   "Rate",
+   "Per year",
+   "Per month",
+   "Typical fit"
+  ],
+  [
+   [
+    "1 percent",
+    "3,000",
+    "250",
+    "Newer home, good condition"
+   ],
+   [
+    "2 percent",
+    "6,000",
+    "500",
+    "Mid-age home"
+   ],
+   [
+    "4 percent",
+    "12,000",
+    "1,000",
+    "Older home, ageing components"
+   ]
+  ],
+  "Rule of thumb from Fannie Mae (United States only), checked 31 December 2026: newer homes near 1 percent, homes over 30 years old may lean towards 4 percent. Figures illustrative, in pounds or dollars. United Kingdom readers use local quotes."
+ ],
+ "sunk-cost-fallacy-why-we-keep-paying": [
+  "Illustrative gym cost per visit at different usage levels",
+  [
+   "Visits a month",
+   "Monthly fee",
+   "Cost per visit"
+  ],
+  [
+   [
+    "2",
+    "40",
+    "20"
+   ],
+   [
+    "5",
+    "40",
+    "8"
+   ],
+   [
+    "10",
+    "40",
+    "4"
+   ]
+  ],
+  "Illustrative figures only, in pounds or dollars, checked 31 December 2026. Sunk cost research: Arkes and Blumer, 1985. Past payments are excluded because they are spent either way."
+ ]
+}
