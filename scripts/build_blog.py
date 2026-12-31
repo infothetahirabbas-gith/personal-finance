@@ -92,6 +92,20 @@ OFFICIAL={
 "term-vs-whole-life-insurance-compared":[("USA.gov: money and consumer help (United States)","https://www.usa.gov/money"),("Federal Reserve: consumer resources (United States)","https://www.federalreserve.gov/consumers.htm")],
 "new-year-money-reset-financial-goals-you-will-keep":[("Consumer Financial Protection Bureau: consumer tools (United States)","https://www.consumerfinance.gov/consumer-tools/bank-accounts/"),("USA.gov: money and consumer help (United States)","https://www.usa.gov/money")],
 }
+
+TABLES={
+"sinking-funds-explained-budget-for-irregular-bills":("Worked sinking fund example, illustrative amounts in any currency",["Cost","Target","Months to save","Monthly amount"],[["Annual insurance premium","1,200","12","100"],["Car service and tyres","600","12","50"],["Holiday gifts","600","10","60"],["Home repairs pot","900","12","75"],["Total","","","285 a month"]],"Illustration only, using the formula target divided by months. Replace every amount with your own bill, in your own currency, and check local insurance, tax and registration dates where you live."),
+"high-yield-savings-accounts-explained-apy-safety-fees":("High-yield savings account checks before you open one",["Check","What to verify","Why it matters"],[["Deposit protection","Which scheme covers the account in your country, and up to what limit","Protection rules and limits differ by country and account type"],["Rate type","Whether the rate is fixed or variable, and when it can change","A headline rate can fall after you open the account"],["Access","Withdrawal limits, notice periods and transfer times","Emergency money must be reachable when you need it"],["Fees and minimums","Monthly fees, minimum balance and conditions for the best rate","Fees can erase the extra interest"],["Tax","How interest is taxed where you live","After-tax return is what you keep"]],"No live rate is quoted here because rates change and differ by country. Verify the current rate, protection scheme and terms with the provider and your official regulator before opening an account."),
+"credit-card-minimum-payment-trap-what-it-really-costs":("Minimum payment compared with a fixed payment, illustrative example",["Choice","How it behaves","Result"],[["Pay only the minimum","The required payment falls as the balance falls","Debt lasts longer and total interest is higher"],["Pay a fixed amount","The same payment keeps cutting the balance faster","Debt ends sooner and total interest is lower"],["Pay in full","No interest on new purchases where the card terms allow a grace period","Cheapest option, if your budget allows it"]],"Illustration of behaviour only, not a quote. Your card agreement sets the minimum formula, grace period and interest rate where you live: read it before deciding."),
+}
+def table_html(a):
+    tb=TABLES.get(a["slug"])
+    if not tb: return ""
+    cap,heads,rows,note=tb
+    th="".join(f'<th scope="col">{esc(h)}</th>' for h in heads)
+    trs="".join("<tr>"+"".join((f'<th scope="row">{esc(c)}</th>' if i==0 else f"<td>{esc(c)}</td>") for i,c in enumerate(r))+"</tr>" for r in rows)
+    return f'<figure class="table-wrap"><div class="table-scroll"><table><caption>{esc(cap)}</caption><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div><figcaption>{esc(note)}</figcaption></figure>'
+
 # article pages
 for a in articles:
     url=f"{BASE}/blog/{a['slug']}/"
@@ -112,6 +126,8 @@ for a in articles:
     if off:
         ctx=" ".join(f'For a related step, read <a href="/blog/{x["slug"]}/">{esc(x["title"])}</a>.' for x in related[:2])
         official_html+=f"<p>{ctx} You can also run your own numbers with the <a href=\"{calc_url}\">{esc(calc_name)}</a> before deciding.</p>"
+    loc_labels=", ".join(sorted(set(re.search(r"\(([^)]+)\)$",l).group(1) for l,u in off if re.search(r"\(([^)]+)\)$",l)))) if off else ""
+    locality_html=f'<div class="locality-box"><h2>Where this applies</h2><p>{"Official sources linked below are for: "+esc(loc_labels)+". " if loc_labels else ""}Money rules, tax, pension, credit, insurance and deposit protection differ by country and change over time. Amounts in examples are illustrations in the currency stated, not local prices or live rates. Check the official regulator or government guidance for your country before acting.</p></div>'
     faq_schema=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a["faqs"]]})
     page=head(f'{a["title"]} | Personal Finance',a["summary"],url,a["image"],"article",
         f'<script type="application/ld+json">{schema}</script><script type="application/ld+json">{crumb}</script><script type="application/ld+json">{faq_schema}</script>')
@@ -122,12 +138,12 @@ for a in articles:
 <p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {a["date"]} · Updated {a["date"]} · {a["read"]} min read</p></div></div>
 <p class="credit">{esc(a["credit"])}. Image for illustration.</p>
 <div class="article-layout"><aside class="toc"><details class="toc-details"><summary class="toc-summary" aria-label="Toggle Table of Contents"><strong>Table of Contents</strong><span class="toc-arrow" aria-hidden="true">&#9662;</span></summary><nav aria-label="Table of Contents">{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#takeaways">Key takeaways</a><a href="#faqs">FAQs</a><a href="#sources">Sources and further reading</a></nav></details></aside>
-<article class="article-body">{intro}{secs}
+<article class="article-body">{intro}{secs}{table_html(a)}
 <div class="example-box" id="example"><h2>{esc(a["example"]["title"])}</h2>{''.join(f"<p>{esc(p)}</p>" for p in a["example"]["body"].split(chr(10)+chr(10)) if p.strip())}</div>
 <h2 id="mistakes">Common mistakes to avoid</h2><ul>{''.join(f"<li>{esc(m)}</li>" for m in a["mistakes"])}</ul>
 <div class="takeaways" id="takeaways"><h2>Key takeaways</h2><ul>{''.join(f"<li>{esc(t)}</li>" for t in a["takeaways"])}</ul></div>
 <h2 id="faqs">Frequently asked questions</h2><div class="faq">{faqs}</div>
-<h2 id="sources">Sources and further reading</h2>{official_html}<p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
+{locality_html}<h2 id="sources">Sources and further reading</h2>{official_html}<p>For rules that depend on your country, check your official regulator or government consumer guidance before acting. Examples in this article are educational illustrations, not personalised advice, and any figures shown are examples based on the numbers stated, not live rates or guaranteed outcomes.</p>
 <p class="muted small">Editorial note: written and reviewed by the Personal Finance Editorial Team for plain language and correct arithmetic. We do not invent statistics, rates or testimonials.</p>
 </article>
 <aside><div class="side-box"><p class="side-h">Try the calculator</p><p>Run your own numbers with the free {esc(calc_name)}.</p><a class="btn btn-gold" href="{calc_url}">Open calculator</a></div>
