@@ -1,946 +1,970 @@
 [
-  {
-    "slug": "checking-vs-savings-accounts-what-is-the-difference",
-    "title": "Checking vs Savings Accounts: What Is the Difference",
-    "category": "Banking",
-    "summary": "Checking accounts handle daily spending while savings accounts hold money aside. Compare access, interest, fees and safety before you choose either one.",
-    "keyword": "checking vs savings account",
-    "intro": "A checking account, called a current account in some countries, is built for money that moves. Wages arrive there, bills and card payments leave from there, and you may withdraw cash or transfer funds whenever you need to. Because the money is meant to be available on demand, checking accounts usually pay little or no interest, and some charge a monthly fee unless conditions are met.\n\nA savings account is built for money that stays. It separates funds for goals or emergencies from everyday spending, which makes it harder to spend by accident. In return for that separation it may pay interest, although the rate varies widely and can change. Understanding that difference in purpose, rather than the account name alone, helps you use both well.",
-    "sections": [
-      {
-        "h2": "Purpose comes first",
-        "body": "Checking is your operating account. It should connect smoothly to your income, direct debits, standing orders, debit card and payment apps so routine money tasks take minutes. A savings account is a holding place for a deposit, holiday, tax bill or emergency cushion, where the main job is preservation and steady separation from spending.\n\nTry naming each savings pot after its job, such as car repairs or home deposit. A clear label turns an abstract balance into a commitment. When a purchase tempts you, the label reminds you what that money was already assigned to do, which is often more effective than willpower alone."
-      },
-      {
-        "h2": "Access and withdrawal rules",
-        "body": "Checking accounts normally allow frequent withdrawals, card payments and transfers without penalty. Savings accounts may limit withdrawals, require notice, or reduce interest if you take money out often. Some instant-access savings accounts are flexible, while fixed-term accounts lock money away for a set period in exchange for a stated rate.\n\nBefore opening a savings account, check how quickly you can reach the money in a real emergency. A high rate is less useful if access takes weeks when a boiler breaks. Match the notice period to the goal: instant access for emergencies, longer terms only for money you can genuinely leave alone."
-      },
-      {
-        "h2": "Interest, fees and minimum balances",
-        "body": "Interest is the amount a bank pays you for keeping deposits, usually expressed as an annual rate. Checking accounts may offer no interest but charge for overdrafts, paper statements or falling below a minimum balance. Savings accounts may pay interest only above a threshold, or pay a lower rate after an introductory period ends.\n\nRead the conditions, not just the headline rate. Ask what balance earns interest, when interest is paid, whether the rate is fixed or variable, and what fees could erase it. A modest rate with no fees can beat a higher rate attached to charges you are likely to trigger."
-      },
-      {
-        "h2": "Safety and deposit protection",
-        "body": "In many countries, eligible bank deposits are protected up to a set limit if the bank fails, under a national deposit guarantee scheme. The limit, the currency covered and which institutions qualify differ by country, so check your own regulator rather than assuming another country's rules apply to you.\n\nKeep records of account numbers, terms and statements, and use strong passwords with two-factor authentication where offered. Protection schemes cover bank failure within their rules; they do not usually refund money you willingly sent to a scammer, so payment caution still matters."
-      }
-    ],
-    "example": {
-      "title": "Splitting one payday",
-      "body": "Suppose you receive 2,000 in pay. You keep 1,500 in checking for rent, bills and groceries, then move 300 to an emergency savings account and 200 to a holiday pot on payday itself. Your checking balance now reflects what is truly available to spend, and 500 is already separated before the month begins. The maths is simple, 1,500 plus 300 plus 200 equals 2,000, but the behaviour change is the point."
-    },
-    "mistakes": [
-      "Keeping all money in checking, then wondering why savings never grow because the full balance looks spendable.",
-      "Choosing a savings account only for its headline rate without checking withdrawal limits or when the rate changes.",
-      "Letting a minimum-balance fee quietly cost more than the interest the account earns.",
-      "Assuming deposit protection limits from another country apply to your bank without checking local rules."
-    ],
-    "takeaways": [
-      "Use checking for money that moves and savings for money that stays.",
-      "Move savings on payday, before spending starts, not with what is left over.",
-      "Compare access, fees and conditions alongside any interest rate.",
-      "Confirm deposit protection with your own country regulator."
-    ],
-    "faqs": [
-      {
-        "q": "Do I need both a checking and a savings account?",
-        "a": "Many people find both useful because separation makes budgeting clearer. If your bank offers free sub-accounts or pots, those can serve the same purpose. What matters is that goal money is visibly separate from daily spending money."
-      },
-      {
-        "q": "Can I pay bills from a savings account?",
-        "a": "It depends on the account and country. Some savings accounts do not support direct debits or card payments at all. Check the account terms rather than assuming, and keep bill money in checking to avoid failed payments."
-      },
-      {
-        "q": "Is my savings money locked away?",
-        "a": "Only if you choose a notice or fixed-term account. Instant-access savings accounts usually allow withdrawals at any time, though interest conditions may still apply. Read the withdrawal rules before you deposit."
-      }
-    ],
-    "calculator": "savings",
-    "image_query": "bank account app",
-    "image_alt": "Person checking bank balances on a phone beside a notebook"
+ {
+  "slug": "checking-vs-savings-accounts-what-is-the-difference",
+  "title": "Checking vs Savings Accounts: What Is the Difference",
+  "category": "Banking",
+  "summary": "Checking accounts handle daily spending while savings accounts hold money aside. Compare access, interest, fees and safety before you choose either one.",
+  "keyword": "checking vs savings account",
+  "intro": "A checking account, called a current account in some countries, is built for money that moves. Wages arrive there, bills and card payments leave from there, and you may withdraw cash or transfer funds whenever you need to. Because the money is meant to be available on demand, checking accounts usually pay little or no interest, and some charge a monthly fee unless conditions are met.\n\nA savings account is built for money that stays. It separates funds for goals or emergencies from everyday spending, which makes it harder to spend by accident. In return for that separation it may pay interest, although the rate varies widely and can change. Understanding that difference in purpose, rather than the account name alone, helps you use both well.",
+  "sections": [
+   {
+    "h2": "Purpose comes first",
+    "body": "Checking is your operating account. It should connect smoothly to your income, direct debits, standing orders, debit card and payment apps so routine money tasks take minutes. A savings account is a holding place for a deposit, holiday, tax bill or emergency cushion, where the main job is preservation and steady separation from spending.\n\nTry naming each savings pot after its job, such as car repairs or home deposit. A clear label turns an abstract balance into a commitment. When a purchase tempts you, the label reminds you what that money was already assigned to do, which is often more effective than willpower alone."
+   },
+   {
+    "h2": "Access and withdrawal rules",
+    "body": "Checking accounts normally allow frequent withdrawals, card payments and transfers without penalty. Savings accounts may limit withdrawals, require notice, or reduce interest if you take money out often. Some instant-access savings accounts are flexible, while fixed-term accounts lock money away for a set period in exchange for a stated rate.\n\nBefore opening a savings account, check how quickly you can reach the money in a real emergency. A high rate is less useful if access takes weeks when a boiler breaks. Match the notice period to the goal: instant access for emergencies, longer terms only for money you can genuinely leave alone."
+   },
+   {
+    "h2": "Interest, fees and minimum balances",
+    "body": "Interest is the amount a bank pays you for keeping deposits, usually expressed as an annual rate. Checking accounts may offer no interest but charge for overdrafts, paper statements or falling below a minimum balance. Savings accounts may pay interest only above a threshold, or pay a lower rate after an introductory period ends.\n\nRead the conditions, not just the headline rate. Ask what balance earns interest, when interest is paid, whether the rate is fixed or variable, and what fees could erase it. A modest rate with no fees can beat a higher rate attached to charges you are likely to trigger."
+   },
+   {
+    "h2": "Safety and deposit protection",
+    "body": "In many countries, eligible bank deposits are protected up to a set limit if the bank fails, under a national deposit guarantee scheme. The limit, the currency covered and which institutions qualify differ by country, so check your own regulator rather than assuming another country's rules apply to you.\n\nKeep records of account numbers, terms and statements, and use strong passwords with two-factor authentication where offered. Protection schemes cover bank failure within their rules; they do not usually refund money you willingly sent to a scammer, so payment caution still matters."
+   }
+  ],
+  "example": {
+   "title": "Splitting one payday",
+   "body": "Suppose you receive 2,000 in pay. You keep 1,500 in checking for rent, bills and groceries, then move 300 to an emergency savings account and 200 to a holiday pot on payday itself. Your checking balance now reflects what is truly available to spend, and 500 is already separated before the month begins. The maths is simple, 1,500 plus 300 plus 200 equals 2,000, but the behaviour change is the point."
   },
-  {
-    "slug": "how-to-choose-a-bank-account-fees-access-and-safety",
-    "title": "How to Choose a Bank Account: Fees, Access and Safety",
-    "category": "Banking",
-    "summary": "Choose a bank account by fees, access, safety and everyday usability, not advertising. This guide shows what to compare and which questions to ask first.",
-    "keyword": "how to choose a bank account",
-    "intro": "A bank account looks simple until fees, access limits or a poor app start costing you time and money. The right account is the one that fits how you actually receive, spend and save money, whether that means branch visits, cash deposits, international transfers or mostly phone-based banking. Starting from your habits prevents paying for features you never use.\n\nCompare accounts on total cost and reliability rather than a single headline offer. A free account that charges heavily for the transfers you make weekly may cost more than a modest monthly-fee account that includes them. Work through fees, access, safety and service in that order, and the shortlist usually becomes obvious.",
-    "sections": [
-      {
-        "h2": "List how you will use the account",
-        "body": "Write down your real patterns: how income arrives, how often you withdraw cash, whether you deposit cash or cheques, which currencies you use, and whether you need joint access or business features. Someone paid in cash needs deposit access; someone paid by transfer may never visit a branch.\n\nThen score each account against that list instead of against its marketing. Features you will not use add no value, and missing features you need weekly become recurring friction. This one page of notes makes comparisons honest and quick."
-      },
-      {
-        "h2": "Understand the full fee picture",
-        "body": "Look beyond the monthly fee to overdraft charges, transfer fees, foreign currency markups, ATM charges outside the bank network, replacement card fees and charges for paper statements. Also check conditions that waive fees, such as a minimum monthly deposit or balance, and whether you will reliably meet them.\n\nEstimate your yearly cost using your own usage. If you make four international transfers a month, multiply the per-transfer cost by forty-eight. That annual figure, not the small print per item, is what belongs in your comparison."
-      },
-      {
-        "h2": "Check access and everyday usability",
-        "body": "Access means branches, ATMs, phone support hours, app quality, payment limits and how quickly transfers settle. Test whether the app supports the tasks you need, such as freezing a card, setting alerts, or downloading statements for tax or visa paperwork.\n\nAlso consider what happens when something goes wrong. A bank with reachable human support and clear dispute processes is worth a great deal during fraud or a failed payment. Reviews can hint at service quality, but weigh recent patterns over single complaints."
-      },
-      {
-        "h2": "Verify safety and regulation",
-        "body": "Confirm the bank is authorised by your country financial regulator and whether deposits fall under a deposit protection scheme, including its limit. Rules and limits vary by country, and some app-based providers hold money differently from licensed banks, so read how your funds are safeguarded.\n\nProtect the account from your side too: unique password, two-factor authentication, transaction alerts and caution with links asking you to log in. Regulation protects against bank failure within scheme rules; your own security habits protect against most everyday fraud."
-      }
-    ],
-    "example": {
-      "title": "Comparing two accounts on real usage",
-      "body": "Imagine Account A charges no monthly fee but 3 per international transfer, and you send two a month. That is 3 times 24, which equals 72 a year. Account B charges 4 a month with transfers included, which is 48 a year. On your usage, the account with the monthly fee is 24 cheaper, even though the other advertises itself as free."
-    },
-    "mistakes": [
-      "Choosing on a sign-up bonus while ignoring fees you will pay every month for years.",
-      "Assuming an app-based provider is a licensed bank without checking how deposits are protected.",
-      "Picking an account with no cash deposit option when your income is partly paid in cash.",
-      "Forgetting to check transfer limits before a large payment such as a house deposit is due."
-    ],
-    "takeaways": [
-      "Start from your actual usage, then compare accounts against it.",
-      "Convert per-item fees into an annual cost using your own habits.",
-      "Confirm regulation and deposit protection in your country before opening.",
-      "Value reachable support; problems are when a bank earns its keep."
-    ],
-    "faqs": [
-      {
-        "q": "Is a free bank account always cheapest?",
-        "a": "No. Free usually means no monthly fee, while other charges may still apply. Add up the fees for the services you actually use over a year before deciding which account costs less overall."
-      },
-      {
-        "q": "What documents do I need to open an account?",
-        "a": "Requirements vary by country and bank, but typically include identity documents and proof of address. Some banks verify identity digitally. Check the bank list in advance so the application does not stall halfway."
-      },
-      {
-        "q": "How often should I review my bank account?",
-        "a": "Once a year is sensible, or whenever your income, country or spending patterns change. Fees and interest rates change too, so an account that suited you three years ago may no longer be competitive."
-      }
-    ],
-    "calculator": "budget",
-    "image_query": "choosing bank account",
-    "image_alt": "Person comparing bank account options on a laptop with a checklist"
+  "mistakes": [
+   "Keeping all money in checking, then wondering why savings never grow because the full balance looks spendable.",
+   "Choosing a savings account only for its headline rate without checking withdrawal limits or when the rate changes.",
+   "Letting a minimum-balance fee quietly cost more than the interest the account earns.",
+   "Assuming deposit protection limits from another country apply to your bank without checking local rules."
+  ],
+  "takeaways": [
+   "Use checking for money that moves and savings for money that stays.",
+   "Move savings on payday, before spending starts, not with what is left over.",
+   "Compare access, fees and conditions alongside any interest rate.",
+   "Confirm deposit protection with your own country regulator."
+  ],
+  "faqs": [
+   {
+    "q": "Do I need both a checking and a savings account?",
+    "a": "Many people find both useful because separation makes budgeting clearer. If your bank offers free sub-accounts or pots, those can serve the same purpose. What matters is that goal money is visibly separate from daily spending money."
+   },
+   {
+    "q": "Can I pay bills from a savings account?",
+    "a": "It depends on the account and country. Some savings accounts do not support direct debits or card payments at all. Check the account terms rather than assuming, and keep bill money in checking to avoid failed payments."
+   },
+   {
+    "q": "Is my savings money locked away?",
+    "a": "Only if you choose a notice or fixed-term account. Instant-access savings accounts usually allow withdrawals at any time, though interest conditions may still apply. Read the withdrawal rules before you deposit."
+   }
+  ],
+  "calculator": "savings",
+  "image_query": "bank account app",
+  "image_alt": "Person checking bank balances on a phone beside a notebook"
+ },
+ {
+  "slug": "how-to-choose-a-bank-account-fees-access-and-safety",
+  "title": "How to Choose a Bank Account: Fees, Access and Safety",
+  "category": "Banking",
+  "summary": "Choose a bank account by fees, access, safety and everyday usability, not advertising. This guide shows what to compare and which questions to ask first.",
+  "keyword": "how to choose a bank account",
+  "intro": "A bank account looks simple until fees, access limits or a poor app start costing you time and money. The right account is the one that fits how you actually receive, spend and save money, whether that means branch visits, cash deposits, international transfers or mostly phone-based banking. Starting from your habits prevents paying for features you never use.\n\nCompare accounts on total cost and reliability rather than a single headline offer. A free account that charges heavily for the transfers you make weekly may cost more than a modest monthly-fee account that includes them. Work through fees, access, safety and service in that order, and the shortlist usually becomes obvious.",
+  "sections": [
+   {
+    "h2": "List how you will use the account",
+    "body": "Write down your real patterns: how income arrives, how often you withdraw cash, whether you deposit cash or cheques, which currencies you use, and whether you need joint access or business features. Someone paid in cash needs deposit access; someone paid by transfer may never visit a branch.\n\nThen score each account against that list instead of against its marketing. Features you will not use add no value, and missing features you need weekly become recurring friction. This one page of notes makes comparisons honest and quick."
+   },
+   {
+    "h2": "Understand the full fee picture",
+    "body": "Look beyond the monthly fee to overdraft charges, transfer fees, foreign currency markups, ATM charges outside the bank network, replacement card fees and charges for paper statements. Also check conditions that waive fees, such as a minimum monthly deposit or balance, and whether you will reliably meet them.\n\nEstimate your yearly cost using your own usage. If you make four international transfers a month, multiply the per-transfer cost by forty-eight. That annual figure, not the small print per item, is what belongs in your comparison."
+   },
+   {
+    "h2": "Check access and everyday usability",
+    "body": "Access means branches, ATMs, phone support hours, app quality, payment limits and how quickly transfers settle. Test whether the app supports the tasks you need, such as freezing a card, setting alerts, or downloading statements for tax or visa paperwork.\n\nAlso consider what happens when something goes wrong. A bank with reachable human support and clear dispute processes is worth a great deal during fraud or a failed payment. Reviews can hint at service quality, but weigh recent patterns over single complaints."
+   },
+   {
+    "h2": "Verify safety and regulation",
+    "body": "Confirm the bank is authorised by your country financial regulator and whether deposits fall under a deposit protection scheme, including its limit. Rules and limits vary by country, and some app-based providers hold money differently from licensed banks, so read how your funds are safeguarded.\n\nProtect the account from your side too: unique password, two-factor authentication, transaction alerts and caution with links asking you to log in. Regulation protects against bank failure within scheme rules; your own security habits protect against most everyday fraud."
+   }
+  ],
+  "example": {
+   "title": "Comparing two accounts on real usage",
+   "body": "Imagine Account A charges no monthly fee but 3 per international transfer, and you send two a month. That is 3 times 24, which equals 72 a year. Account B charges 4 a month with transfers included, which is 48 a year. On your usage, the account with the monthly fee is 24 cheaper, even though the other advertises itself as free."
   },
-  {
-    "slug": "online-banks-vs-traditional-banks-compared",
-    "title": "Online Banks vs Traditional Banks Compared",
-    "category": "Banking",
-    "summary": "Online banks offer convenience and often lower fees, while traditional banks provide branches and face-to-face help. Compare both against how you bank.",
-    "keyword": "online banks vs traditional banks",
-    "intro": "Online banks, sometimes called digital or neobanks, deliver almost everything through an app or website. Traditional banks combine digital services with physical branches and staff you can meet. Neither model is automatically better; the right choice depends on whether you value lower costs and speed, or in-person help and cash services, more.\n\nMany people now use both: a traditional bank for salary, cash and large transactions, and an online account for spending controls, travel money or savings pots. Comparing the two on fees, access, service and safety shows where each earns its place in your setup.",
-    "sections": [
-      {
-        "h2": "Fees and interest compared",
-        "body": "Without branch networks to fund, online banks often charge lower monthly fees and may pay higher savings interest, though this is not guaranteed and rates change. Traditional banks may bundle services into packaged accounts, which only save money if you genuinely use the included insurance or benefits.\n\nCompare like with like using your own usage, including foreign transaction charges and ATM fees. An online bank with free overseas card spending can suit travellers, while a traditional account with a fee waiver you already meet may cost nothing at all."
-      },
-      {
-        "h2": "Access: branches, cash and cheques",
-        "body": "Traditional banks let you deposit cash, pay in cheques, order large cash withdrawals and resolve complex problems face to face. Online banks usually rely on partner ATMs, postal cheque deposit or cash deposit at retail partners, which may carry limits or fees.\n\nIf your work involves cash, or you support a relative who prefers branches, physical access is a practical need, not nostalgia. If you have not entered a branch in years, paying for that network through fees may bring you little benefit."
-      },
-      {
-        "h2": "Service, apps and problem solving",
-        "body": "Online banks tend to invest heavily in app features such as instant notifications, spending categories, card freezing and savings pots. Support is usually by in-app chat or phone, which can be fast for simple issues but frustrating for complex disputes or bereavement and power-of-attorney matters.\n\nTraditional banks may have slower apps but offer named staff, appointments and paper trails. Ask how each handles fraud, mistaken payments and account closure before you need those processes, because that is when service quality stops being theoretical."
-      },
-      {
-        "h2": "Safety and deposit protection",
-        "body": "Both models can be fully licensed banks with deposit protection, but some app providers are electronic money institutions rather than banks, and safeguarding arrangements differ. Protection limits and schemes vary by country, so verify the provider status with your national regulator.\n\nDigital convenience also means your phone becomes the key to your money. Use device locks, two-factor authentication and transaction alerts with either model, and be sceptical of messages claiming to be your bank asking you to move money to a safe account."
-      }
-    ],
-    "example": {
-      "title": "Using both models together",
-      "body": "Consider keeping salary and bills in a traditional account with branch access, while moving 400 a month to an online savings pot and using its card for travel. If the online card charges no foreign fee and a trip involves 1,000 of spending, avoiding a hypothetical 3 percent fee saves 30 on that trip alone. The split gives you branch backup plus app control."
-    },
-    "mistakes": [
-      "Assuming every app-based provider is a licensed bank with the same deposit protection.",
-      "Closing a branch account before checking how you will deposit cash or handle large payments.",
-      "Choosing an online bank for a headline savings rate that drops after an introductory period.",
-      "Keeping all money with one provider and no backup card when travelling or during an outage."
-    ],
-    "takeaways": [
-      "Online banks often win on fees, app features and convenience.",
-      "Traditional banks win on cash services and face-to-face problem solving.",
-      "Using both is reasonable if each has a clear job.",
-      "Verify licensing and deposit protection for any provider, in your country."
-    ],
-    "faqs": [
-      {
-        "q": "Are online banks safe?",
-        "a": "Licensed online banks are regulated like traditional banks, and eligible deposits may be protected up to your country scheme limit. Check the provider regulatory status, because some apps are not banks and safeguard funds differently."
-      },
-      {
-        "q": "Can I deposit cash into an online bank?",
-        "a": "Often yes, through partner retailers or ATMs, but limits and fees vary and some providers offer no cash deposit at all. If cash income matters to you, confirm the method and cost before opening the account."
-      },
-      {
-        "q": "Do I need a branch account for a mortgage?",
-        "a": "Usually not. Mortgage lenders assess income, credit history and affordability rather than where you bank, though they will ask for statements. Keep clear records whichever account you use."
-      }
-    ],
-    "calculator": "budget",
-    "image_query": "mobile banking app",
-    "image_alt": "Person using a mobile banking app at home with a bank card nearby"
+  "mistakes": [
+   "Choosing on a sign-up bonus while ignoring fees you will pay every month for years.",
+   "Assuming an app-based provider is a licensed bank without checking how deposits are protected.",
+   "Picking an account with no cash deposit option when your income is partly paid in cash.",
+   "Forgetting to check transfer limits before a large payment such as a house deposit is due."
+  ],
+  "takeaways": [
+   "Start from your actual usage, then compare accounts against it.",
+   "Convert per-item fees into an annual cost using your own habits.",
+   "Confirm regulation and deposit protection in your country before opening.",
+   "Value reachable support; problems are when a bank earns its keep."
+  ],
+  "faqs": [
+   {
+    "q": "Is a free bank account always cheapest?",
+    "a": "No. Free usually means no monthly fee, while other charges may still apply. Add up the fees for the services you actually use over a year before deciding which account costs less overall."
+   },
+   {
+    "q": "What documents do I need to open an account?",
+    "a": "Requirements vary by country and bank, but typically include identity documents and proof of address. Some banks verify identity digitally. Check the bank list in advance so the application does not stall halfway."
+   },
+   {
+    "q": "How often should I review my bank account?",
+    "a": "Once a year is sensible, or whenever your income, country or spending patterns change. Fees and interest rates change too, so an account that suited you three years ago may no longer be competitive."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "choosing bank account",
+  "image_alt": "Person comparing bank account options on a laptop with a checklist"
+ },
+ {
+  "slug": "online-banks-vs-traditional-banks-compared",
+  "title": "Online Banks vs Traditional Banks Compared",
+  "category": "Banking",
+  "summary": "Online banks offer convenience and often lower fees, while traditional banks provide branches and face-to-face help. Compare both against how you bank.",
+  "keyword": "online banks vs traditional banks",
+  "intro": "Online banks, sometimes called digital or neobanks, deliver almost everything through an app or website. Traditional banks combine digital services with physical branches and staff you can meet. Neither model is automatically better; the right choice depends on whether you value lower costs and speed, or in-person help and cash services, more.\n\nMany people now use both: a traditional bank for salary, cash and large transactions, and an online account for spending controls, travel money or savings pots. Comparing the two on fees, access, service and safety shows where each earns its place in your setup.",
+  "sections": [
+   {
+    "h2": "Fees and interest compared",
+    "body": "Without branch networks to fund, online banks often charge lower monthly fees and may pay higher savings interest, though this is not guaranteed and rates change. Traditional banks may bundle services into packaged accounts, which only save money if you genuinely use the included insurance or benefits.\n\nCompare like with like using your own usage, including foreign transaction charges and ATM fees. An online bank with free overseas card spending can suit travellers, while a traditional account with a fee waiver you already meet may cost nothing at all."
+   },
+   {
+    "h2": "Access: branches, cash and cheques",
+    "body": "Traditional banks let you deposit cash, pay in cheques, order large cash withdrawals and resolve complex problems face to face. Online banks usually rely on partner ATMs, postal cheque deposit or cash deposit at retail partners, which may carry limits or fees.\n\nIf your work involves cash, or you support a relative who prefers branches, physical access is a practical need, not nostalgia. If you have not entered a branch in years, paying for that network through fees may bring you little benefit."
+   },
+   {
+    "h2": "Service, apps and problem solving",
+    "body": "Online banks tend to invest heavily in app features such as instant notifications, spending categories, card freezing and savings pots. Support is usually by in-app chat or phone, which can be fast for simple issues but frustrating for complex disputes or bereavement and power-of-attorney matters.\n\nTraditional banks may have slower apps but offer named staff, appointments and paper trails. Ask how each handles fraud, mistaken payments and account closure before you need those processes, because that is when service quality stops being theoretical."
+   },
+   {
+    "h2": "Safety and deposit protection",
+    "body": "Both models can be fully licensed banks with deposit protection, but some app providers are electronic money institutions rather than banks, and safeguarding arrangements differ. Protection limits and schemes vary by country, so verify the provider status with your national regulator.\n\nDigital convenience also means your phone becomes the key to your money. Use device locks, two-factor authentication and transaction alerts with either model, and be sceptical of messages claiming to be your bank asking you to move money to a safe account."
+   }
+  ],
+  "example": {
+   "title": "Using both models together",
+   "body": "Consider keeping salary and bills in a traditional account with branch access, while moving 400 a month to an online savings pot and using its card for travel. If the online card charges no foreign fee and a trip involves 1,000 of spending, avoiding a hypothetical 3 percent fee saves 30 on that trip alone. The split gives you branch backup plus app control."
   },
-  {
-    "slug": "common-banking-fees-explained-and-how-to-avoid-them",
-    "title": "Common Banking Fees Explained and How to Avoid Them",
-    "category": "Banking",
-    "summary": "Monthly, overdraft, ATM and transfer fees quietly drain accounts. Learn what each common banking fee is, when it applies and how to avoid paying it.",
-    "keyword": "common banking fees",
-    "intro": "Banking fees are rarely large on their own, which is exactly why they survive unnoticed. A monthly account charge here, an out-of-network ATM fee there and a foreign transaction markup on holiday spending can add up to a meaningful sum over a year. The first step to avoiding fees is knowing which ones your account can charge.\n\nMost fees are avoidable with small changes: choosing the right account type, setting alerts, timing payments and using the bank's own channels. Rules and fee levels vary by bank and country, so treat this guide as a checklist to apply to your own account terms rather than a price list.",
-    "sections": [
-      {
-        "h2": "Monthly and minimum-balance fees",
-        "body": "Some accounts charge a monthly maintenance fee, sometimes waived if you keep a minimum balance or receive a set amount each month. Packaged accounts charge for bundled benefits such as travel insurance or breakdown cover, which only represent value if you would buy them anyway and meet the eligibility rules.\n\nCheck whether you meet waiver conditions every month, not just in good months. If you regularly miss the threshold, a simpler free account may cost less. If you pay for a package, list each benefit and honestly mark which ones you used in the last year."
-      },
-      {
-        "h2": "Overdraft and failed-payment fees",
-        "body": "An overdraft lets you spend below zero, usually with interest and sometimes a daily or monthly charge. Unauthorised overdrafts and failed direct debits can cost more and may affect your credit record. Arranged overdraft terms, interest rates and fee caps differ by country and provider.\n\nAvoid these fees with low-balance alerts, a small buffer in checking, and payment dates aligned to payday. If overdraft use is regular, treat it as a debt problem to solve, not a banking feature, and compare its cost with other borrowing carefully."
-      },
-      {
-        "h2": "ATM, transfer and foreign transaction fees",
-        "body": "Using another bank ATM, sending money internationally, or spending in a foreign currency can each trigger charges, sometimes as a percentage markup hidden in the exchange rate. Wire transfers may cost more than standard electronic transfers, and receiving money can occasionally carry a fee too.\n\nUse your bank own ATMs where possible, compare total transfer cost including the exchange rate rather than the fee alone, and consider accounts designed for travel if you spend abroad often. Always decline ATM currency conversion offers that use a poor rate, and pay in local currency."
-      },
-      {
-        "h2": "Paper, replacement and miscellaneous fees",
-        "body": "Paper statements, replacement cards, cheque books, certified copies and closing an account early can all carry charges depending on the bank. Inactivity fees may apply to accounts left unused, and some savings accounts charge for withdrawals beyond an allowance.\n\nSwitch to digital statements, keep cards safe, and close or consolidate accounts you no longer use, checking first for any direct debits still attached. A yearly review of your statement fee lines takes minutes and usually reveals at least one charge you can remove."
-      }
-    ],
-    "example": {
-      "title": "Adding up a year of small fees",
-      "body": "Suppose you pay a 5 monthly account fee, two out-of-network ATM fees of 2 each month, and one international transfer fee of 4 monthly. Monthly cost is 5 plus 4 plus 4, which equals 13. Over twelve months that is 156. Seeing the annual total makes it easier to judge whether switching accounts or changing habits is worth the effort."
-    },
-    "mistakes": [
-      "Ignoring small fees because each one looks trivial, without adding up the yearly total.",
-      "Paying for a packaged account whose insurance or benefits you never use or cannot claim on.",
-      "Accepting an ATM or card machine exchange rate instead of paying in the local currency.",
-      "Letting direct debits fail for lack of a small buffer, triggering fees and possible credit harm."
-    ],
-    "takeaways": [
-      "List every fee your account can charge, then find which ones you actually pay.",
-      "Convert monthly fees into annual totals before judging them.",
-      "Use alerts, buffers and payday-aligned payment dates to avoid overdraft charges.",
-      "Compare transfer costs including the exchange rate, not the fee alone."
-    ],
-    "faqs": [
-      {
-        "q": "How do I find the fees on my account?",
-        "a": "Check your account terms or fee schedule, usually in the app or on the bank website, and search recent statements for fee lines. Your bank should also provide an annual summary of charges in many countries."
-      },
-      {
-        "q": "Can I get a banking fee refunded?",
-        "a": "Sometimes, especially for a first mistake or a bank error. Ask politely, explain what happened and what you have changed to prevent a repeat. Refunds are discretionary unless the bank charged you incorrectly."
-      },
-      {
-        "q": "Are fee-free accounts really free?",
-        "a": "They usually have no monthly fee, but other charges such as overdraft interest or international transfer fees may still apply. Read the full fee schedule and compare it with how you actually bank."
-      }
-    ],
-    "calculator": "budget",
-    "image_query": "bank fees statement",
-    "image_alt": "Person reviewing a bank statement with a calculator and highlighter"
+  "mistakes": [
+   "Assuming every app-based provider is a licensed bank with the same deposit protection.",
+   "Closing a branch account before checking how you will deposit cash or handle large payments.",
+   "Choosing an online bank for a headline savings rate that drops after an introductory period.",
+   "Keeping all money with one provider and no backup card when travelling or during an outage."
+  ],
+  "takeaways": [
+   "Online banks often win on fees, app features and convenience.",
+   "Traditional banks win on cash services and face-to-face problem solving.",
+   "Using both is reasonable if each has a clear job.",
+   "Verify licensing and deposit protection for any provider, in your country."
+  ],
+  "faqs": [
+   {
+    "q": "Are online banks safe?",
+    "a": "Licensed online banks are regulated like traditional banks, and eligible deposits may be protected up to your country scheme limit. Check the provider regulatory status, because some apps are not banks and safeguard funds differently."
+   },
+   {
+    "q": "Can I deposit cash into an online bank?",
+    "a": "Often yes, through partner retailers or ATMs, but limits and fees vary and some providers offer no cash deposit at all. If cash income matters to you, confirm the method and cost before opening the account."
+   },
+   {
+    "q": "Do I need a branch account for a mortgage?",
+    "a": "Usually not. Mortgage lenders assess income, credit history and affordability rather than where you bank, though they will ask for statements. Keep clear records whichever account you use."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "mobile banking app",
+  "image_alt": "Person using a mobile banking app at home with a bank card nearby"
+ },
+ {
+  "slug": "common-banking-fees-explained-and-how-to-avoid-them",
+  "title": "Common Banking Fees Explained and How to Avoid Them",
+  "category": "Banking",
+  "summary": "Monthly, overdraft, ATM and transfer fees quietly drain accounts. Learn what each common banking fee is, when it applies and how to avoid paying it.",
+  "keyword": "common banking fees",
+  "intro": "Banking fees are rarely large on their own, which is exactly why they survive unnoticed. A monthly account charge here, an out-of-network ATM fee there and a foreign transaction markup on holiday spending can add up to a meaningful sum over a year. The first step to avoiding fees is knowing which ones your account can charge.\n\nMost fees are avoidable with small changes: choosing the right account type, setting alerts, timing payments and using the bank's own channels. Rules and fee levels vary by bank and country, so treat this guide as a checklist to apply to your own account terms rather than a price list.",
+  "sections": [
+   {
+    "h2": "Monthly and minimum-balance fees",
+    "body": "Some accounts charge a monthly maintenance fee, sometimes waived if you keep a minimum balance or receive a set amount each month. Packaged accounts charge for bundled benefits such as travel insurance or breakdown cover, which only represent value if you would buy them anyway and meet the eligibility rules.\n\nCheck whether you meet waiver conditions every month, not just in good months. If you regularly miss the threshold, a simpler free account may cost less. If you pay for a package, list each benefit and honestly mark which ones you used in the last year."
+   },
+   {
+    "h2": "Overdraft and failed-payment fees",
+    "body": "An overdraft lets you spend below zero, usually with interest and sometimes a daily or monthly charge. Unauthorised overdrafts and failed direct debits can cost more and may affect your credit record. Arranged overdraft terms, interest rates and fee caps differ by country and provider.\n\nAvoid these fees with low-balance alerts, a small buffer in checking, and payment dates aligned to payday. If overdraft use is regular, treat it as a debt problem to solve, not a banking feature, and compare its cost with other borrowing carefully."
+   },
+   {
+    "h2": "ATM, transfer and foreign transaction fees",
+    "body": "Using another bank ATM, sending money internationally, or spending in a foreign currency can each trigger charges, sometimes as a percentage markup hidden in the exchange rate. Wire transfers may cost more than standard electronic transfers, and receiving money can occasionally carry a fee too.\n\nUse your bank own ATMs where possible, compare total transfer cost including the exchange rate rather than the fee alone, and consider accounts designed for travel if you spend abroad often. Always decline ATM currency conversion offers that use a poor rate, and pay in local currency."
+   },
+   {
+    "h2": "Paper, replacement and miscellaneous fees",
+    "body": "Paper statements, replacement cards, cheque books, certified copies and closing an account early can all carry charges depending on the bank. Inactivity fees may apply to accounts left unused, and some savings accounts charge for withdrawals beyond an allowance.\n\nSwitch to digital statements, keep cards safe, and close or consolidate accounts you no longer use, checking first for any direct debits still attached. A yearly review of your statement fee lines takes minutes and usually reveals at least one charge you can remove."
+   }
+  ],
+  "example": {
+   "title": "Adding up a year of small fees",
+   "body": "Suppose you pay a 5 monthly account fee, two out-of-network ATM fees of 2 each month, and one international transfer fee of 4 monthly. Monthly cost is 5 plus 4 plus 4, which equals 13. Over twelve months that is 156. Seeing the annual total makes it easier to judge whether switching accounts or changing habits is worth the effort."
   },
-  {
-    "slug": "what-is-investing-a-beginner-guide-with-risks-explained",
-    "title": "What Is Investing? A Beginner Guide With Risks Explained",
-    "category": "Investing",
-    "summary": "Investing means putting money into assets that may grow over time, with real risk of loss. Learn how it works, the main risks and how beginners start.",
-    "keyword": "what is investing beginner guide",
-    "intro": "Investing means buying assets, such as shares in companies, bonds, funds or property, with the aim that they grow in value or produce income over time. Unlike a savings account, where the balance is designed to stay stable, investments rise and fall with markets. That movement is the price of the possibility of higher long-term growth, and it is never a guarantee.\n\nBeginners often imagine investing as picking winning stocks. In practice, most long-term investors build a diversified mix, invest regularly, keep costs low and leave the money alone through ups and downs. Understanding risk, time horizon and diversification before you invest anything matters far more than finding a hot tip.",
-    "sections": [
-      {
-        "h2": "How investing actually works",
-        "body": "When you buy a share, you own a small part of a company. Its price moves as investors reassess the company prospects, and some companies pay dividends, a share of profits, to shareholders. Bonds work differently: you lend money to a government or company in return for interest payments and repayment at a set date, if the borrower does not default.\n\nFunds pool money from many investors to buy a basket of assets at once, which spreads risk. You can usually invest through a brokerage or investment platform, sometimes inside tax-advantaged accounts whose rules vary by country. Check what is available and regulated where you live."
-      },
-      {
-        "h2": "The main risks to understand",
-        "body": "Market risk means values can fall, sometimes sharply and for extended periods, and you may get back less than you put in. Inflation risk works quietly in the other direction: cash left idle can lose buying power as prices rise. Other risks include a single company failing, currency movements on overseas assets, and fees eating into returns.\n\nRisk is not a reason to avoid investing altogether, but it decides how much you invest and for how long. Money needed next year for a house deposit generally does not belong in volatile assets, because a fall at the wrong moment forces you to sell at a loss."
-      },
-      {
-        "h2": "Time horizon and diversification",
-        "body": "Your time horizon is when you will need the money. Longer horizons can absorb more ups and downs, because there is time for recoveries, though recovery is never promised. Short horizons call for stability, which usually means cash or lower-risk assets rather than shares.\n\nDiversification means spreading money across different assets, sectors and regions so one failure does not sink the whole plan. A single global fund can hold thousands of companies. Diversification reduces some risks; it does not remove market falls, and diversified portfolios still decline when markets decline."
-      },
-      {
-        "h2": "Starting sensibly as a beginner",
-        "body": "Before investing, clear expensive debt and build a starter emergency fund so a surprise bill does not force you to sell investments. Then decide an amount you can invest regularly without needing it back soon, choose a regulated platform, and favour diversified, low-cost funds over concentrated bets while you learn.\n\nWrite down why you are investing, for what goal and for how long. That short note is your defence against panic selling during headlines and against chasing whatever rose last month. Review occasionally, rebalance if your mix drifts far, and otherwise let time do the heavy lifting."
-      }
-    ],
-    "example": {
-      "title": "A hypothetical first year",
-      "body": "This example is hypothetical and not a prediction. Suppose you invest 100 a month for twelve months, contributing 1,200 in total. If the value rose by a hypothetical 5 percent on the full amount for simplicity, it would be worth about 1,260. If instead it fell by a hypothetical 10 percent, it would be worth about 1,080. Both outcomes are possible in real markets, which is why horizon and diversification matter."
-    },
-    "mistakes": [
-      "Investing money you will need within a year or two, then being forced to sell during a fall.",
-      "Putting everything into one company or theme because it recently performed well.",
-      "Paying high platform and fund fees without realising they compound against you over time.",
-      "Believing anyone who promises guaranteed returns; that claim is a classic warning sign of fraud."
-    ],
-    "takeaways": [
-      "Investing trades stability for the possibility, not promise, of growth.",
-      "Match risk to your time horizon; short-term money needs stability.",
-      "Diversify broadly and keep costs low rather than chasing tips.",
-      "Clear expensive debt and build an emergency cushion first."
-    ],
-    "faqs": [
-      {
-        "q": "How much money do I need to start investing?",
-        "a": "Many platforms allow small regular amounts, sometimes from a modest monthly sum, though minimums vary by provider and country. Starting small and regular is a reasonable way to learn while limiting early mistakes."
-      },
-      {
-        "q": "Can I lose all my money investing?",
-        "a": "With a single company share, yes, if the company fails. A broadly diversified fund is very unlikely to fall to zero, but it can still lose a significant portion of value. Never invest money you cannot afford to see fall."
-      },
-      {
-        "q": "Is investing the same as trading?",
-        "a": "No. Investing usually means holding diversified assets for years toward a goal. Trading means buying and selling frequently to profit from short-term price moves, which is riskier and where most participants underperform after costs."
-      }
-    ],
-    "calculator": "compound",
-    "image_query": "beginner investing growth",
-    "image_alt": "Young investor reviewing a growth chart on a laptop at home"
+  "mistakes": [
+   "Ignoring small fees because each one looks trivial, without adding up the yearly total.",
+   "Paying for a packaged account whose insurance or benefits you never use or cannot claim on.",
+   "Accepting an ATM or card machine exchange rate instead of paying in the local currency.",
+   "Letting direct debits fail for lack of a small buffer, triggering fees and possible credit harm."
+  ],
+  "takeaways": [
+   "List every fee your account can charge, then find which ones you actually pay.",
+   "Convert monthly fees into annual totals before judging them.",
+   "Use alerts, buffers and payday-aligned payment dates to avoid overdraft charges.",
+   "Compare transfer costs including the exchange rate, not the fee alone."
+  ],
+  "faqs": [
+   {
+    "q": "How do I find the fees on my account?",
+    "a": "Check your account terms or fee schedule, usually in the app or on the bank website, and search recent statements for fee lines. Your bank should also provide an annual summary of charges in many countries."
+   },
+   {
+    "q": "Can I get a banking fee refunded?",
+    "a": "Sometimes, especially for a first mistake or a bank error. Ask politely, explain what happened and what you have changed to prevent a repeat. Refunds are discretionary unless the bank charged you incorrectly."
+   },
+   {
+    "q": "Are fee-free accounts really free?",
+    "a": "They usually have no monthly fee, but other charges such as overdraft interest or international transfer fees may still apply. Read the full fee schedule and compare it with how you actually bank."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "bank fees statement",
+  "image_alt": "Person reviewing a bank statement with a calculator and highlighter"
+ },
+ {
+  "slug": "what-is-investing-a-beginner-guide-with-risks-explained",
+  "title": "What Is Investing? A Beginner Guide With Risks Explained",
+  "category": "Investing",
+  "summary": "Investing means putting money into assets that may grow over time, with real risk of loss. Learn how it works, the main risks and how beginners start.",
+  "keyword": "what is investing beginner guide",
+  "intro": "Investing means buying assets, such as shares in companies, bonds, funds or property, with the aim that they grow in value or produce income over time. Unlike a savings account, where the balance is designed to stay stable, investments rise and fall with markets. That movement is the price of the possibility of higher long-term growth, and it is never a guarantee.\n\nBeginners often imagine investing as picking winning stocks. In practice, most long-term investors build a diversified mix, invest regularly, keep costs low and leave the money alone through ups and downs. Understanding risk, time horizon and diversification before you invest anything matters far more than finding a hot tip.",
+  "sections": [
+   {
+    "h2": "How investing actually works",
+    "body": "When you buy a share, you own a small part of a company. Its price moves as investors reassess the company prospects, and some companies pay dividends, a share of profits, to shareholders. Bonds work differently: you lend money to a government or company in return for interest payments and repayment at a set date, if the borrower does not default.\n\nFunds pool money from many investors to buy a basket of assets at once, which spreads risk. You can usually invest through a brokerage or investment platform, sometimes inside tax-advantaged accounts whose rules vary by country. Check what is available and regulated where you live."
+   },
+   {
+    "h2": "The main risks to understand",
+    "body": "Market risk means values can fall, sometimes sharply and for extended periods, and you may get back less than you put in. Inflation risk works quietly in the other direction: cash left idle can lose buying power as prices rise. Other risks include a single company failing, currency movements on overseas assets, and fees eating into returns.\n\nRisk is not a reason to avoid investing altogether, but it decides how much you invest and for how long. Money needed next year for a house deposit generally does not belong in volatile assets, because a fall at the wrong moment forces you to sell at a loss."
+   },
+   {
+    "h2": "Time horizon and diversification",
+    "body": "Your time horizon is when you will need the money. Longer horizons can absorb more ups and downs, because there is time for recoveries, though recovery is never promised. Short horizons call for stability, which usually means cash or lower-risk assets rather than shares.\n\nDiversification means spreading money across different assets, sectors and regions so one failure does not sink the whole plan. A single global fund can hold thousands of companies. Diversification reduces some risks; it does not remove market falls, and diversified portfolios still decline when markets decline."
+   },
+   {
+    "h2": "Starting sensibly as a beginner",
+    "body": "Before investing, clear expensive debt and build a starter emergency fund so a surprise bill does not force you to sell investments. Then decide an amount you can invest regularly without needing it back soon, choose a regulated platform, and favour diversified, low-cost funds over concentrated bets while you learn.\n\nWrite down why you are investing, for what goal and for how long. That short note is your defence against panic selling during headlines and against chasing whatever rose last month. Review occasionally, rebalance if your mix drifts far, and otherwise let time do the heavy lifting."
+   }
+  ],
+  "example": {
+   "title": "A hypothetical first year",
+   "body": "This example is hypothetical and not a prediction. Suppose you invest 100 a month for twelve months, contributing 1,200 in total. If the value rose by a hypothetical 5 percent on the full amount for simplicity, it would be worth about 1,260. If instead it fell by a hypothetical 10 percent, it would be worth about 1,080. Both outcomes are possible in real markets, which is why horizon and diversification matter."
   },
-  {
-    "slug": "saving-vs-investing-where-should-your-money-go",
-    "title": "Saving vs Investing: Where Should Your Money Go",
-    "category": "Investing",
-    "summary": "Saving protects money you need soon, investing grows money for distant goals. Learn how to split your money by time horizon, risk and purpose.",
-    "keyword": "saving vs investing",
-    "intro": "Saving and investing are not rivals; they do different jobs. Saving keeps money safe and available for emergencies and near-term goals, usually in a bank account. Investing puts money into assets that may grow faster over long periods but can fall in value along the way. Choosing between them starts with one question: when will you need this money?\n\nA common pattern is to save first for stability, then invest for distant goals such as retirement or a child's future education. The split is personal and changes with income, debt, job security and family responsibilities. This guide gives a framework for deciding, rather than a universal percentage that fits nobody exactly.",
-    "sections": [
-      {
-        "h2": "What saving does best",
-        "body": "Savings accounts offer stability, quick access and, in many countries, deposit protection up to a set limit. That makes saving right for emergency funds, tax bills, insurance excesses, holidays and any goal within roughly the next few years. The trade-off is modest interest that may not keep pace with inflation over long periods.\n\nKeep savings visibly separate from spending money, ideally in labelled pots. Automation helps: move a set amount on payday so saving happens before spending decisions begin. The best savings habit is the one that survives busy and expensive months."
-      },
-      {
-        "h2": "What investing does best",
-        "body": "Investing suits goals many years away, where you can ride out market falls in exchange for the possibility of growth above inflation. Shares and diversified funds have historically been volatile year to year, which is exactly why the long horizon matters. Past performance never guarantees future results.\n\nInvesting also demands emotional discipline. Watching a balance fall and doing nothing is genuinely hard, and selling in panic locks in losses. If that sounds unbearable, a more cautious mix or smaller invested share may fit you better than an aggressive plan you abandon."
-      },
-      {
-        "h2": "Deciding by time horizon",
-        "body": "A practical rule of thumb many planners use: money needed within about two years stays in savings, money for goals five or more years away can be considered for investing, and the middle ground depends on flexibility. If a goal date can move, such as a holiday, you can tolerate more risk than for a fixed house purchase.\n\nAlso weigh consequences. Losing part of a wedding fund months before the wedding is a crisis; a temporary fall in a retirement pot decades from use is normal noise. The same percentage fall means very different things depending on the goal."
-      },
-      {
-        "h2": "Building your split step by step",
-        "body": "Start with a starter emergency fund, then clear high-interest debt, which is a guaranteed saving equal to the interest avoided. Next, build the emergency fund to a level matching your job security and household, commonly framed as several months of essential expenses, before investing beyond any employer pension contributions available to you.\n\nAfter that, direct long-term money to investments regularly, and keep topping savings for known near-term costs. Revisit the split after life changes such as a new job, a child or buying a home. Tax-advantaged accounts differ by country, so use the wrappers available where you live."
-      }
-    ],
-    "example": {
-      "title": "Splitting 500 a month",
-      "body": "Suppose you can set aside 500 a month. You might save 300 toward an emergency fund until it reaches your target, and invest 200 for a goal ten years away. After the emergency fund is full, the full 500 could shift to investing, while a separate small saving pot covers annual bills. The numbers are illustrative; the sequencing, stability first, then long-term growth, is the transferable idea."
-    },
-    "mistakes": [
-      "Investing the emergency fund, then selling at a loss when an urgent bill arrives.",
-      "Keeping decades of retirement money in cash and letting inflation erode its buying power.",
-      "Paying minimums on expensive debt while investing, when clearing the debt saves more for certain.",
-      "Copying someone else split without considering your job security, debts and goal dates."
-    ],
-    "takeaways": [
-      "Save for emergencies and goals due within a few years.",
-      "Invest only money you can leave alone for many years.",
-      "Clear high-interest debt before investing beyond essentials.",
-      "Revisit your split after major life changes."
-    ],
-    "faqs": [
-      {
-        "q": "Should I save or invest first?",
-        "a": "For most people, a starter emergency fund and clearing expensive debt come first. After that, long-term goals can be invested while you keep building savings for near-term needs. Employer pension matching, where offered, may deserve priority; rules vary by country."
-      },
-      {
-        "q": "How big should my emergency fund be?",
-        "a": "A common framework is several months of essential expenses, adjusted for job security and whether yours is the only income. Start with a smaller milestone, such as one month, then build from there."
-      },
-      {
-        "q": "Can I do both saving and investing at once?",
-        "a": "Yes, and many people do. Automate both on payday with amounts matched to your goals and deadlines, then adjust as the emergency fund fills or priorities change."
-      }
-    ],
-    "calculator": "savings",
-    "image_query": "saving investing jars",
-    "image_alt": "Two labelled jars for saving and investing beside coins"
+  "mistakes": [
+   "Investing money you will need within a year or two, then being forced to sell during a fall.",
+   "Putting everything into one company or theme because it recently performed well.",
+   "Paying high platform and fund fees without realising they compound against you over time.",
+   "Believing anyone who promises guaranteed returns; that claim is a classic warning sign of fraud."
+  ],
+  "takeaways": [
+   "Investing trades stability for the possibility, not promise, of growth.",
+   "Match risk to your time horizon; short-term money needs stability.",
+   "Diversify broadly and keep costs low rather than chasing tips.",
+   "Clear expensive debt and build an emergency cushion first."
+  ],
+  "faqs": [
+   {
+    "q": "How much money do I need to start investing?",
+    "a": "Many platforms allow small regular amounts, sometimes from a modest monthly sum, though minimums vary by provider and country. Starting small and regular is a reasonable way to learn while limiting early mistakes."
+   },
+   {
+    "q": "Can I lose all my money investing?",
+    "a": "With a single company share, yes, if the company fails. A broadly diversified fund is very unlikely to fall to zero, but it can still lose a significant portion of value. Never invest money you cannot afford to see fall."
+   },
+   {
+    "q": "Is investing the same as trading?",
+    "a": "No. Investing usually means holding diversified assets for years toward a goal. Trading means buying and selling frequently to profit from short-term price moves, which is riskier and where most participants underperform after costs."
+   }
+  ],
+  "calculator": "compound",
+  "image_query": "beginner investing growth",
+  "image_alt": "Young investor reviewing a growth chart on a laptop at home"
+ },
+ {
+  "slug": "saving-vs-investing-where-should-your-money-go",
+  "title": "Saving vs Investing: Where Should Your Money Go",
+  "category": "Investing",
+  "summary": "Saving protects money you need soon, investing grows money for distant goals. Learn how to split your money by time horizon, risk and purpose.",
+  "keyword": "saving vs investing",
+  "intro": "Saving and investing are not rivals; they do different jobs. Saving keeps money safe and available for emergencies and near-term goals, usually in a bank account. Investing puts money into assets that may grow faster over long periods but can fall in value along the way. Choosing between them starts with one question: when will you need this money?\n\nA common pattern is to save first for stability, then invest for distant goals such as retirement or a child's future education. The split is personal and changes with income, debt, job security and family responsibilities. This guide gives a framework for deciding, rather than a universal percentage that fits nobody exactly.",
+  "sections": [
+   {
+    "h2": "What saving does best",
+    "body": "Savings accounts offer stability, quick access and, in many countries, deposit protection up to a set limit. That makes saving right for emergency funds, tax bills, insurance excesses, holidays and any goal within roughly the next few years. The trade-off is modest interest that may not keep pace with inflation over long periods.\n\nKeep savings visibly separate from spending money, ideally in labelled pots. Automation helps: move a set amount on payday so saving happens before spending decisions begin. The best savings habit is the one that survives busy and expensive months."
+   },
+   {
+    "h2": "What investing does best",
+    "body": "Investing suits goals many years away, where you can ride out market falls in exchange for the possibility of growth above inflation. Shares and diversified funds have historically been volatile year to year, which is exactly why the long horizon matters. Past performance never guarantees future results.\n\nInvesting also demands emotional discipline. Watching a balance fall and doing nothing is genuinely hard, and selling in panic locks in losses. If that sounds unbearable, a more cautious mix or smaller invested share may fit you better than an aggressive plan you abandon."
+   },
+   {
+    "h2": "Deciding by time horizon",
+    "body": "A practical rule of thumb many planners use: money needed within about two years stays in savings, money for goals five or more years away can be considered for investing, and the middle ground depends on flexibility. If a goal date can move, such as a holiday, you can tolerate more risk than for a fixed house purchase.\n\nAlso weigh consequences. Losing part of a wedding fund months before the wedding is a crisis; a temporary fall in a retirement pot decades from use is normal noise. The same percentage fall means very different things depending on the goal."
+   },
+   {
+    "h2": "Building your split step by step",
+    "body": "Start with a starter emergency fund, then clear high-interest debt, which is a guaranteed saving equal to the interest avoided. Next, build the emergency fund to a level matching your job security and household, commonly framed as several months of essential expenses, before investing beyond any employer pension contributions available to you.\n\nAfter that, direct long-term money to investments regularly, and keep topping savings for known near-term costs. Revisit the split after life changes such as a new job, a child or buying a home. Tax-advantaged accounts differ by country, so use the wrappers available where you live."
+   }
+  ],
+  "example": {
+   "title": "Splitting 500 a month",
+   "body": "Suppose you can set aside 500 a month. You might save 300 toward an emergency fund until it reaches your target, and invest 200 for a goal ten years away. After the emergency fund is full, the full 500 could shift to investing, while a separate small saving pot covers annual bills. The numbers are illustrative; the sequencing, stability first, then long-term growth, is the transferable idea."
   },
-  {
-    "slug": "stocks-vs-bonds-risk-return-and-time-horizon",
-    "title": "Stocks vs Bonds: Risk, Return and Time Horizon",
-    "category": "Investing",
-    "summary": "Stocks offer growth with bigger swings, bonds offer steadier income with different risks. Compare risk, return and time horizon to build your mix.",
-    "keyword": "stocks vs bonds",
-    "intro": "Stocks, also called shares or equities, give you ownership in a company. Bonds are loans to governments or companies that pay interest. Together they form the core of most investment portfolios, and the balance between them is one of the biggest drivers of how bumpy your investing journey feels and how much growth you might reasonably hope for.\n\nNeither asset is simply better. Stocks have tended to deliver higher long-term growth with sharper falls along the way, while bonds have tended to be steadier with lower expected growth, though neither pattern is guaranteed in any given period. Your time horizon and temperament decide the mix.",
-    "sections": [
-      {
-        "h2": "How stocks behave",
-        "body": "A stock price reflects what investors will pay for a slice of a company's future profits. Prices swing with earnings, economic conditions and sentiment, so falls of significant size happen regularly. Dividends, where paid, add income but can be cut. Over long periods, diversified stock holdings have historically outpaced inflation, with no promise they always will.\n\nIndividual stocks carry company-specific risk: one firm can fail entirely. Funds that hold many stocks spread that risk, leaving mainly market-wide movement. For most beginners, diversified stock funds are a saner starting point than picking individual companies."
-      },
-      {
-        "h2": "How bonds behave",
-        "body": "A bond pays interest, called the coupon, and returns the original amount at maturity if the issuer does not default. Government bonds from stable countries are generally considered lower risk; company bonds pay more interest because default risk is higher. Bond prices move inversely with interest rates, so existing bonds fall in value when new rates rise.\n\nBonds are steadier than stocks, not risk-free. Inflation can erode their real return, issuers can default, and long-dated bonds swing more when rates change. Shorter-term, high-quality bonds are usually the calmer end of the spectrum."
-      },
-      {
-        "h2": "Risk, return and your time horizon",
-        "body": "Expected return and risk travel together: assets that might grow more usually swing more. If your goal is decades away, a higher stock share gives growth time to recover from falls. If you need the money in a few years, a higher bond and cash share protects the goal from a badly timed market drop.\n\nAlso test your own reaction honestly. A portfolio you panic-sell at the bottom performs worse than a calmer one you hold. The right mix is the most growth-oriented one you can genuinely stick with through a serious fall."
-      },
-      {
-        "h2": "Combining them in a portfolio",
-        "body": "Many investors hold both, either directly through funds or inside a single multi-asset fund that rebalances automatically. Rebalancing means trimming whichever side grew and topping up the other, keeping risk near your chosen level instead of drifting with markets.\n\nYour mix should usually grow more cautious as a goal approaches, a process some pension funds automate through lifestyle or target-date strategies. Tax treatment of dividends and interest varies by country and account type, so check local rules before choosing where to hold each asset."
-      }
-    ],
-    "example": {
-      "title": "A hypothetical bumpy year",
-      "body": "This example is hypothetical. Imagine a 10,000 portfolio split 70 percent stocks and 30 percent bonds: 7,000 in stocks and 3,000 in bonds. If stocks fell a hypothetical 20 percent, that part becomes 5,600. If bonds stayed flat at 3,000, the total is 8,600, a 14 percent fall overall. The bond portion cushioned, but did not prevent, the decline. Different years would produce different numbers."
-    },
-    "mistakes": [
-      "Treating bonds as completely safe and ignoring inflation and default risk.",
-      "Holding only individual stocks and mistaking concentration for conviction.",
-      "Choosing an aggressive mix for money needed in two years because returns look attractive.",
-      "Never rebalancing, so a rising stock market quietly makes the portfolio far riskier than intended."
-    ],
-    "takeaways": [
-      "Stocks drive long-term growth potential and most of the volatility.",
-      "Bonds add steadiness and income, with their own risks.",
-      "Longer horizons can support a higher stock share.",
-      "Pick a mix you can hold through a serious fall without panic selling."
-    ],
-    "faqs": [
-      {
-        "q": "Are bonds always safer than stocks?",
-        "a": "High-quality, short-term bonds are generally steadier than stocks, but long-dated or low-quality bonds can fall significantly. Safety depends on the issuer, maturity and interest rate movements, not the label alone."
-      },
-      {
-        "q": "What mix of stocks and bonds should I choose?",
-        "a": "It depends on your goal date, other income, and tolerance for falls. Longer horizons often justify more stocks; near-term goals argue for more bonds and cash. Consider regulated advice for large or complex decisions."
-      },
-      {
-        "q": "Can I buy stocks and bonds in one fund?",
-        "a": "Yes. Multi-asset and target-date funds combine both and rebalance for you. Check the fund mix, fees and how the balance changes over time to be sure it matches your goal."
-      }
-    ],
-    "calculator": "roi",
-    "image_query": "stocks bonds chart",
-    "image_alt": "Investor comparing stock and bond charts on a screen"
+  "mistakes": [
+   "Investing the emergency fund, then selling at a loss when an urgent bill arrives.",
+   "Keeping decades of retirement money in cash and letting inflation erode its buying power.",
+   "Paying minimums on expensive debt while investing, when clearing the debt saves more for certain.",
+   "Copying someone else split without considering your job security, debts and goal dates."
+  ],
+  "takeaways": [
+   "Save for emergencies and goals due within a few years.",
+   "Invest only money you can leave alone for many years.",
+   "Clear high-interest debt before investing beyond essentials.",
+   "Revisit your split after major life changes."
+  ],
+  "faqs": [
+   {
+    "q": "Should I save or invest first?",
+    "a": "For most people, a starter emergency fund and clearing expensive debt come first. After that, long-term goals can be invested while you keep building savings for near-term needs. Employer pension matching, where offered, may deserve priority; rules vary by country."
+   },
+   {
+    "q": "How big should my emergency fund be?",
+    "a": "A common framework is several months of essential expenses, adjusted for job security and whether yours is the only income. Start with a smaller milestone, such as one month, then build from there."
+   },
+   {
+    "q": "Can I do both saving and investing at once?",
+    "a": "Yes, and many people do. Automate both on payday with amounts matched to your goals and deadlines, then adjust as the emergency fund fills or priorities change."
+   }
+  ],
+  "calculator": "savings",
+  "image_query": "saving investing jars",
+  "image_alt": "Two labelled jars for saving and investing beside coins"
+ },
+ {
+  "slug": "stocks-vs-bonds-risk-return-and-time-horizon",
+  "title": "Stocks vs Bonds: Risk, Return and Time Horizon",
+  "category": "Investing",
+  "summary": "Stocks offer growth with bigger swings, bonds offer steadier income with different risks. Compare risk, return and time horizon to build your mix.",
+  "keyword": "stocks vs bonds",
+  "intro": "Stocks, also called shares or equities, give you ownership in a company. Bonds are loans to governments or companies that pay interest. Together they form the core of most investment portfolios, and the balance between them is one of the biggest drivers of how bumpy your investing journey feels and how much growth you might reasonably hope for.\n\nNeither asset is simply better. Stocks have tended to deliver higher long-term growth with sharper falls along the way, while bonds have tended to be steadier with lower expected growth, though neither pattern is guaranteed in any given period. Your time horizon and temperament decide the mix.",
+  "sections": [
+   {
+    "h2": "How stocks behave",
+    "body": "A stock price reflects what investors will pay for a slice of a company's future profits. Prices swing with earnings, economic conditions and sentiment, so falls of significant size happen regularly. Dividends, where paid, add income but can be cut. Over long periods, diversified stock holdings have historically outpaced inflation, with no promise they always will.\n\nIndividual stocks carry company-specific risk: one firm can fail entirely. Funds that hold many stocks spread that risk, leaving mainly market-wide movement. For most beginners, diversified stock funds are a saner starting point than picking individual companies."
+   },
+   {
+    "h2": "How bonds behave",
+    "body": "A bond pays interest, called the coupon, and returns the original amount at maturity if the issuer does not default. Government bonds from stable countries are generally considered lower risk; company bonds pay more interest because default risk is higher. Bond prices move inversely with interest rates, so existing bonds fall in value when new rates rise.\n\nBonds are steadier than stocks, not risk-free. Inflation can erode their real return, issuers can default, and long-dated bonds swing more when rates change. Shorter-term, high-quality bonds are usually the calmer end of the spectrum."
+   },
+   {
+    "h2": "Risk, return and your time horizon",
+    "body": "Expected return and risk travel together: assets that might grow more usually swing more. If your goal is decades away, a higher stock share gives growth time to recover from falls. If you need the money in a few years, a higher bond and cash share protects the goal from a badly timed market drop.\n\nAlso test your own reaction honestly. A portfolio you panic-sell at the bottom performs worse than a calmer one you hold. The right mix is the most growth-oriented one you can genuinely stick with through a serious fall."
+   },
+   {
+    "h2": "Combining them in a portfolio",
+    "body": "Many investors hold both, either directly through funds or inside a single multi-asset fund that rebalances automatically. Rebalancing means trimming whichever side grew and topping up the other, keeping risk near your chosen level instead of drifting with markets.\n\nYour mix should usually grow more cautious as a goal approaches, a process some pension funds automate through lifestyle or target-date strategies. Tax treatment of dividends and interest varies by country and account type, so check local rules before choosing where to hold each asset."
+   }
+  ],
+  "example": {
+   "title": "A hypothetical bumpy year",
+   "body": "This example is hypothetical. Imagine a 10,000 portfolio split 70 percent stocks and 30 percent bonds: 7,000 in stocks and 3,000 in bonds. If stocks fell a hypothetical 20 percent, that part becomes 5,600. If bonds stayed flat at 3,000, the total is 8,600, a 14 percent fall overall. The bond portion cushioned, but did not prevent, the decline. Different years would produce different numbers."
   },
-  {
-    "slug": "what-are-index-funds-and-etfs",
-    "title": "What Are Index Funds and ETFs",
-    "category": "Investing",
-    "summary": "Index funds and ETFs track market indexes at low cost, giving instant diversification. Learn how they work, their fees and how to choose between them.",
-    "keyword": "what are index funds and ETFs",
-    "intro": "An index fund is a fund that aims to copy the performance of a market index, such as a broad stock market index, by holding the same or similar assets. An ETF, or exchange-traded fund, is a fund you buy and sell on a stock exchange during the day. Many ETFs are index funds, but the terms describe different things: indexing is a strategy, ETF is a structure.\n\nThese funds became popular because they offer broad diversification at low cost without trying to pick winning stocks. They are not risk-free, and choosing one still requires checking what index it tracks, its fees and how it fits your goals.",
-    "sections": [
-      {
-        "h2": "What an index is",
-        "body": "An index is a rule-based list that measures a slice of a market, for example the largest companies in a country or thousands of companies worldwide. Companies enter and leave as they grow or shrink, so the index updates itself over time. An index fund mirrors that list rather than relying on a manager's judgement.\n\nBecause the rules are public and mechanical, index funds are transparent: you can see what you own. The flip side is that the fund holds the losers as faithfully as the winners, and in a market fall it falls with the market by design."
-      },
-      {
-        "h2": "Index funds versus ETFs in practice",
-        "body": "Traditional index funds are usually bought from a platform at a price set once a day, which suits regular monthly investing. ETFs trade throughout the day like shares, so their price moves constantly and you may pay a bid-ask spread, the gap between buying and selling prices, on each trade.\n\nBoth can track the same index with similar holdings. The better choice often depends on platform fees, minimum investments, and whether automatic monthly purchases are supported. For long-term investors, behaviour and costs usually matter more than intraday trading ability."
-      },
-      {
-        "h2": "Fees and tracking quality",
-        "body": "Index funds and ETFs often charge far less than actively managed funds, expressed as an annual percentage of your investment. Small differences compound: a fee gap of half a percent a year, every year, meaningfully reduces long-term growth. Also check platform charges, dealing fees and currency conversion costs.\n\nTracking difference measures how closely the fund matched its index after costs. A fund with a slightly higher fee but tighter tracking may serve you better than the cheapest headline. Read the fund factsheet for its index, holdings, size and replication method."
-      },
-      {
-        "h2": "Choosing and using them well",
-        "body": "Start with the exposure you want: one country, developed markets, or global including emerging markets, plus bonds if your mix calls for them. A single global equity index fund already holds thousands of companies across sectors, which is diversification most stock pickers never achieve.\n\nInvest regularly, reinvest income if that suits your goal, and avoid chopping and changing funds after short-term performance. Tax treatment and available account wrappers vary by country, and some ETFs domiciled abroad create tax complications, so check local guidance before buying."
-      }
-    ],
-    "example": {
-      "title": "What low fees are worth",
-      "body": "Suppose you invest 10,000 and, purely hypothetically, it grows 5 percent a year before fees for twenty years. At that hypothetical rate it would reach about 26,533. With a 0.2 percent annual fee the growth is slightly lower, roughly 25,500. With a 1 percent fee it is roughly 21,900. These are illustrations, not predictions, but they show why fee differences matter over decades."
-    },
-    "mistakes": [
-      "Buying a narrow sector ETF and believing it is diversified because it is a fund.",
-      "Trading ETFs frequently and losing money to spreads and dealing fees.",
-      "Choosing by past performance alone without checking the index, fees or fund size.",
-      "Ignoring tax domicile rules that can complicate returns in your country."
-    ],
-    "takeaways": [
-      "Index funds copy a market index instead of picking winners.",
-      "ETFs are a trading structure; many, not all, track indexes.",
-      "Low fees and broad diversification are the main attractions.",
-      "Check the index, tracking and total costs before buying."
-    ],
-    "faqs": [
-      {
-        "q": "Are index funds and ETFs the same thing?",
-        "a": "Not exactly. Indexing describes the strategy of tracking an index. An ETF describes a fund traded on an exchange. Many ETFs track indexes, and index funds also exist in non-ETF form bought through platforms."
-      },
-      {
-        "q": "Can an index fund lose money?",
-        "a": "Yes. It mirrors its market, so when that market falls, the fund falls too. Diversification protects against single-company failure, not against overall market declines."
-      },
-      {
-        "q": "How many index funds do I need?",
-        "a": "Many investors use one global equity fund plus a bond fund matched to their risk level. Adding more funds only helps if they add genuinely different exposure rather than overlapping holdings."
-      }
-    ],
-    "calculator": "compound",
-    "image_query": "index fund chart",
-    "image_alt": "Investor reviewing an index fund performance chart"
+  "mistakes": [
+   "Treating bonds as completely safe and ignoring inflation and default risk.",
+   "Holding only individual stocks and mistaking concentration for conviction.",
+   "Choosing an aggressive mix for money needed in two years because returns look attractive.",
+   "Never rebalancing, so a rising stock market quietly makes the portfolio far riskier than intended."
+  ],
+  "takeaways": [
+   "Stocks drive long-term growth potential and most of the volatility.",
+   "Bonds add steadiness and income, with their own risks.",
+   "Longer horizons can support a higher stock share.",
+   "Pick a mix you can hold through a serious fall without panic selling."
+  ],
+  "faqs": [
+   {
+    "q": "Are bonds always safer than stocks?",
+    "a": "High-quality, short-term bonds are generally steadier than stocks, but long-dated or low-quality bonds can fall significantly. Safety depends on the issuer, maturity and interest rate movements, not the label alone."
+   },
+   {
+    "q": "What mix of stocks and bonds should I choose?",
+    "a": "It depends on your goal date, other income, and tolerance for falls. Longer horizons often justify more stocks; near-term goals argue for more bonds and cash. Consider regulated advice for large or complex decisions."
+   },
+   {
+    "q": "Can I buy stocks and bonds in one fund?",
+    "a": "Yes. Multi-asset and target-date funds combine both and rebalance for you. Check the fund mix, fees and how the balance changes over time to be sure it matches your goal."
+   }
+  ],
+  "calculator": "roi",
+  "image_query": "stocks bonds chart",
+  "image_alt": "Investor comparing stock and bond charts on a screen"
+ },
+ {
+  "slug": "what-are-index-funds-and-etfs",
+  "title": "What Are Index Funds and ETFs",
+  "category": "Investing",
+  "summary": "Index funds and ETFs track market indexes at low cost, giving instant diversification. Learn how they work, their fees and how to choose between them.",
+  "keyword": "what are index funds and ETFs",
+  "intro": "An index fund is a fund that aims to copy the performance of a market index, such as a broad stock market index, by holding the same or similar assets. An ETF, or exchange-traded fund, is a fund you buy and sell on a stock exchange during the day. Many ETFs are index funds, but the terms describe different things: indexing is a strategy, ETF is a structure.\n\nThese funds became popular because they offer broad diversification at low cost without trying to pick winning stocks. They are not risk-free, and choosing one still requires checking what index it tracks, its fees and how it fits your goals.",
+  "sections": [
+   {
+    "h2": "What an index is",
+    "body": "An index is a rule-based list that measures a slice of a market, for example the largest companies in a country or thousands of companies worldwide. Companies enter and leave as they grow or shrink, so the index updates itself over time. An index fund mirrors that list rather than relying on a manager's judgement.\n\nBecause the rules are public and mechanical, index funds are transparent: you can see what you own. The flip side is that the fund holds the losers as faithfully as the winners, and in a market fall it falls with the market by design."
+   },
+   {
+    "h2": "Index funds versus ETFs in practice",
+    "body": "Traditional index funds are usually bought from a platform at a price set once a day, which suits regular monthly investing. ETFs trade throughout the day like shares, so their price moves constantly and you may pay a bid-ask spread, the gap between buying and selling prices, on each trade.\n\nBoth can track the same index with similar holdings. The better choice often depends on platform fees, minimum investments, and whether automatic monthly purchases are supported. For long-term investors, behaviour and costs usually matter more than intraday trading ability."
+   },
+   {
+    "h2": "Fees and tracking quality",
+    "body": "Index funds and ETFs often charge far less than actively managed funds, expressed as an annual percentage of your investment. Small differences compound: a fee gap of half a percent a year, every year, meaningfully reduces long-term growth. Also check platform charges, dealing fees and currency conversion costs.\n\nTracking difference measures how closely the fund matched its index after costs. A fund with a slightly higher fee but tighter tracking may serve you better than the cheapest headline. Read the fund factsheet for its index, holdings, size and replication method."
+   },
+   {
+    "h2": "Choosing and using them well",
+    "body": "Start with the exposure you want: one country, developed markets, or global including emerging markets, plus bonds if your mix calls for them. A single global equity index fund already holds thousands of companies across sectors, which is diversification most stock pickers never achieve.\n\nInvest regularly, reinvest income if that suits your goal, and avoid chopping and changing funds after short-term performance. Tax treatment and available account wrappers vary by country, and some ETFs domiciled abroad create tax complications, so check local guidance before buying."
+   }
+  ],
+  "example": {
+   "title": "What low fees are worth",
+   "body": "Suppose you invest 10,000 and, purely hypothetically, it grows 5 percent a year before fees for twenty years. At that hypothetical rate it would reach about 26,533. With a 0.2 percent annual fee the growth is slightly lower, roughly 25,500. With a 1 percent fee it is roughly 21,900. These are illustrations, not predictions, but they show why fee differences matter over decades."
   },
-  {
-    "slug": "compound-growth-explained-why-time-in-the-market-matters",
-    "title": "Compound Growth Explained: Why Time in the Market Matters",
-    "category": "Investing",
-    "summary": "Compound growth means returns earn returns, so starting early beats starting big. See the maths, why time matters and how fees and inflation affect it.",
-    "keyword": "compound growth explained",
-    "intro": "Compound growth happens when the returns on your money themselves start earning returns. Interest on savings, dividends reinvested and investment growth all compound when you leave them in place. The effect looks slow at first, then accelerates, which is why starting early with modest amounts often beats starting later with larger ones.\n\nCompounding works on debt too, in reverse, which is why expensive borrowing grows so quickly. Understanding both directions helps you prioritise: capture compounding where it helps you, through saving and investing, and eliminate it where it hurts you, through high-interest debt.",
-    "sections": [
-      {
-        "h2": "The maths in plain language",
-        "body": "If 1,000 grows by a hypothetical 5 percent in a year, it becomes 1,050. The next year, 5 percent applies to 1,050, giving 1,102.50. The extra 2.50 is growth on previous growth. Over many years that snowball becomes the largest part of the final amount, provided returns are positive, which in markets is never guaranteed year by year.\n\nRegular contributions compound too. Each monthly deposit gets its own growth clock, so earlier deposits contribute disproportionately. This is the mechanical reason behind the advice to start now rather than wait for a perfect moment or a larger salary."
-      },
-      {
-        "h2": "Why time beats timing",
-        "body": "Trying to predict market highs and lows, called timing the market, usually fails because the best recovery days often follow the worst falls closely. Missing a handful of strong days can materially reduce long-term results. Staying invested through cycles, in a mix you can tolerate, is the practical alternative.\n\nTime also smooths the ride. Short periods are dominated by noise; long periods give economic growth, dividends and compounding more influence. That does not make long-term investing safe, but it changes the odds compared with betting on next month."
-      },
-      {
-        "h2": "Fees, taxes and inflation",
-        "body": "Compounding is reduced by anything that skims growth each year. Fund and platform fees compound against you just as returns compound for you. Taxes on income and gains, which vary by country and account type, can also slow growth, which is why tax-advantaged accounts matter where available.\n\nInflation is the silent competitor. If your money grows slower than prices rise, its buying power falls even as the number increases. Comparing growth with inflation, the real return, tells you whether you are actually getting ahead."
-      },
-      {
-        "h2": "Putting compounding to work",
-        "body": "Start with an amount you can sustain, automate it for payday, reinvest income, and increase contributions when pay rises. Keep costs low, diversify, and review your mix occasionally rather than reacting to headlines. Protect the plan with an emergency fund so you are not forced to withdraw early.\n\nAlso attack high-interest debt, where compounding works against you at rates investments cannot reliably match. Clearing a card balance charging a high annual rate is a guaranteed saving equal to that rate, with none of the uncertainty of markets."
-      }
-    ],
-    "example": {
-      "title": "Starting ten years earlier",
-      "body": "This illustration is hypothetical and assumes a steady 5 percent annual growth, which real markets do not deliver smoothly. Investing 200 a month from age 25 to 65, contributing 96,000, would grow to roughly 305,000. Starting at 35 instead, contributing 72,000 over thirty years, gives roughly 166,000. The earlier starter contributed 24,000 more but ends about 139,000 ahead in this illustration, purely from extra compounding years."
-    },
-    "mistakes": [
-      "Waiting for a large lump sum instead of starting small and regular now.",
-      "Withdrawing growth early and resetting the compounding clock.",
-      "Paying high fees that compound against you year after year.",
-      "Letting high-interest debt compound while investing small amounts for uncertain returns."
-    ],
-    "takeaways": [
-      "Returns earning returns is the engine of long-term growth.",
-      "Starting early usually beats starting big later.",
-      "Staying invested matters more than predicting market moves.",
-      "Fees, taxes and inflation all reduce real compounding."
-    ],
-    "faqs": [
-      {
-        "q": "Does compound growth guarantee I will make money?",
-        "a": "No. Compounding describes how growth builds on itself when returns are positive. Investments can fall, and compounding then works in reverse. It is a mechanism, not a promise of profit."
-      },
-      {
-        "q": "How often does interest compound in savings accounts?",
-        "a": "It depends on the account; interest may be calculated daily and paid monthly or annually. The annual rate and any conditions matter more than compounding frequency for most savers."
-      },
-      {
-        "q": "Is it too late to start if I am older?",
-        "a": "No. A shorter horizon may mean saving more each month or choosing a more cautious mix, but starting now still gives compounding more time than starting next year."
-      }
-    ],
-    "calculator": "compound",
-    "image_query": "compound growth plant",
-    "image_alt": "Small plant growing from coins illustrating compound growth"
+  "mistakes": [
+   "Buying a narrow sector ETF and believing it is diversified because it is a fund.",
+   "Trading ETFs frequently and losing money to spreads and dealing fees.",
+   "Choosing by past performance alone without checking the index, fees or fund size.",
+   "Ignoring tax domicile rules that can complicate returns in your country."
+  ],
+  "takeaways": [
+   "Index funds copy a market index instead of picking winners.",
+   "ETFs are a trading structure; many, not all, track indexes.",
+   "Low fees and broad diversification are the main attractions.",
+   "Check the index, tracking and total costs before buying."
+  ],
+  "faqs": [
+   {
+    "q": "Are index funds and ETFs the same thing?",
+    "a": "Not exactly. Indexing describes the strategy of tracking an index. An ETF describes a fund traded on an exchange. Many ETFs track indexes, and index funds also exist in non-ETF form bought through platforms."
+   },
+   {
+    "q": "Can an index fund lose money?",
+    "a": "Yes. It mirrors its market, so when that market falls, the fund falls too. Diversification protects against single-company failure, not against overall market declines."
+   },
+   {
+    "q": "How many index funds do I need?",
+    "a": "Many investors use one global equity fund plus a bond fund matched to their risk level. Adding more funds only helps if they add genuinely different exposure rather than overlapping holdings."
+   }
+  ],
+  "calculator": "compound",
+  "image_query": "index fund chart",
+  "image_alt": "Investor reviewing an index fund performance chart"
+ },
+ {
+  "slug": "compound-growth-explained-why-time-in-the-market-matters",
+  "title": "Compound Growth Explained: Why Time in the Market Matters",
+  "category": "Investing",
+  "summary": "Compound growth means returns earn returns, so starting early beats starting big. See the maths, why time matters and how fees and inflation affect it.",
+  "keyword": "compound growth explained",
+  "intro": "Compound growth happens when the returns on your money themselves start earning returns. Interest on savings, dividends reinvested and investment growth all compound when you leave them in place. The effect looks slow at first, then accelerates, which is why starting early with modest amounts often beats starting later with larger ones.\n\nCompounding works on debt too, in reverse, which is why expensive borrowing grows so quickly. Understanding both directions helps you prioritise: capture compounding where it helps you, through saving and investing, and eliminate it where it hurts you, through high-interest debt.",
+  "sections": [
+   {
+    "h2": "The maths in plain language",
+    "body": "If 1,000 grows by a hypothetical 5 percent in a year, it becomes 1,050. The next year, 5 percent applies to 1,050, giving 1,102.50. The extra 2.50 is growth on previous growth. Over many years that snowball becomes the largest part of the final amount, provided returns are positive, which in markets is never guaranteed year by year.\n\nRegular contributions compound too. Each monthly deposit gets its own growth clock, so earlier deposits contribute disproportionately. This is the mechanical reason behind the advice to start now rather than wait for a perfect moment or a larger salary."
+   },
+   {
+    "h2": "Why time beats timing",
+    "body": "Trying to predict market highs and lows, called timing the market, usually fails because the best recovery days often follow the worst falls closely. Missing a handful of strong days can materially reduce long-term results. Staying invested through cycles, in a mix you can tolerate, is the practical alternative.\n\nTime also smooths the ride. Short periods are dominated by noise; long periods give economic growth, dividends and compounding more influence. That does not make long-term investing safe, but it changes the odds compared with betting on next month."
+   },
+   {
+    "h2": "Fees, taxes and inflation",
+    "body": "Compounding is reduced by anything that skims growth each year. Fund and platform fees compound against you just as returns compound for you. Taxes on income and gains, which vary by country and account type, can also slow growth, which is why tax-advantaged accounts matter where available.\n\nInflation is the silent competitor. If your money grows slower than prices rise, its buying power falls even as the number increases. Comparing growth with inflation, the real return, tells you whether you are actually getting ahead."
+   },
+   {
+    "h2": "Putting compounding to work",
+    "body": "Start with an amount you can sustain, automate it for payday, reinvest income, and increase contributions when pay rises. Keep costs low, diversify, and review your mix occasionally rather than reacting to headlines. Protect the plan with an emergency fund so you are not forced to withdraw early.\n\nAlso attack high-interest debt, where compounding works against you at rates investments cannot reliably match. Clearing a card balance charging a high annual rate is a guaranteed saving equal to that rate, with none of the uncertainty of markets."
+   },
+   {
+    "h2": "The doubling clock and the cost of waiting",
+    "body": "Compound growth means growth earns its own growth. A lump sum of 1,000 at an assumed 7 percent a year, before fees, tax and inflation, becomes about 1,967 in ten years, 3,870 in twenty and 7,612 in thirty. The third decade adds more than the first two combined, which is why starting early beats starting big for many savers.\n\nThe rule of 72 estimates doubling time: divide 72 by the annual percentage return. At 7 percent, money doubles in about 10.3 years; at 4 percent, about 18 years; at 10 percent, about 7.2 years. It is an approximation for steady returns, and real markets move in jumps, including falls that test whether you stay invested.\n\nFees and inflation compound too, in the wrong direction. A 1 percent annual fee on the thirty year example cuts the outcome materially, and inflation reduces what the final sum buys. Tax wrappers differ by country, such as ISAs and pensions in the United Kingdom or 401(k) and IRA accounts in the United States, so use the shelter your own system offers before taxable investing."
+   }
+  ],
+  "example": {
+   "title": "Starting ten years earlier",
+   "body": "This illustration is hypothetical and assumes a steady 5 percent annual growth, which real markets do not deliver smoothly. Investing 200 a month from age 25 to 65, contributing 96,000, would grow to roughly 305,000. Starting at 35 instead, contributing 72,000 over thirty years, gives roughly 166,000. The earlier starter contributed 24,000 more but ends about 139,000 ahead in this illustration, purely from extra compounding years."
   },
-  {
-    "slug": "how-to-start-planning-for-retirement-at-any-age",
-    "title": "How to Start Planning for Retirement at Any Age",
-    "category": "Retirement",
-    "summary": "Retirement planning starts with your target lifestyle, current savings and time left. Learn the first steps at any age, whatever your starting point.",
-    "keyword": "how to start planning for retirement",
-    "intro": "Retirement planning sounds distant until it suddenly is not. At its core it answers three questions: what might life cost when you stop working, what income will you have, and how do you close any gap. You can start at any age; earlier gives compounding more time, later means focusing harder on savings rate, spending and working patterns.\n\nSystems differ greatly by country. State pensions, employer schemes, tax relief and retirement ages all vary, and rules change over time. Use this guide as a framework, then check the specific schemes, ages and tax treatment that apply where you live and work.",
-    "sections": [
-      {
-        "h2": "Picture the retirement you want",
-        "body": "Start with lifestyle, not a magic number. Where might you live, will housing be paid off, how much travel, support for family, hobbies and healthcare costs might you face? A modest, mortgage-free retirement costs far less than one with rent and frequent long-haul trips, and both are legitimate choices if funded honestly.\n\nTranslate the picture into rough annual spending in today money. That figure anchors everything else and can be refined later. Planning with an approximate target you revisit beats waiting for certainty that never arrives."
-      },
-      {
-        "h2": "Take stock of what you already have",
-        "body": "List state pension entitlement where applicable, employer pensions from current and past jobs, personal pensions, savings, investments and debts. Many people have forgotten pension pots from old employers; tracing them can materially change the picture. Check statements for fees, investment mix and any valuable guarantees before moving anything.\n\nAlso note your likely retirement age options and health. Working a few years longer, even part-time, helps three ways: more contributions, fewer years to fund, and possibly higher state pension depending on local rules. Flexibility is a powerful planning asset."
-      },
-      {
-        "h2": "Close the gap with levers you control",
-        "body": "The main levers are saving more, investing appropriately for your horizon, reducing fees, clearing debt before retirement, and adjusting retirement timing or spending. Employer contributions, where offered, are especially valuable because they add money you would not otherwise receive; understand your scheme matching rules.\n\nAutomate contributions and raise them with pay increases so lifestyle creep does not absorb every rise. Tax relief on pension contributions varies by country and income, so learn your local rules; in many systems it significantly boosts the value of saving."
-      },
-      {
-        "h2": "Review and adjust over time",
-        "body": "Retirement planning is a repeating cycle, not a one-off calculation. Review annually or after job changes, children, divorce, inheritance or health changes. As retirement approaches, gradually reduce investment risk if your plan requires certainty, and think through how you will draw income, since tax rules on withdrawals vary by country.\n\nConsider regulated financial advice for complex situations such as large pots, defined benefit pensions, or tax planning across countries. A good adviser explains options and costs clearly; be wary of anyone promising guaranteed high returns or pressuring quick transfers."
-      }
-    ],
-    "example": {
-      "title": "A simple starting calculation",
-      "body": "Suppose you estimate retirement spending of 24,000 a year in today money, and expect state and employer pensions to provide 14,000 a year. The gap is 10,000 a year. Over a twenty-five-year retirement, that is 250,000 before allowing for investment growth, inflation and tax, which a fuller plan would model. Even this rough maths shows why starting contributions early, and capturing employer contributions, matters."
-    },
-    "mistakes": [
-      "Assuming the state pension alone will fund the lifestyle you want, without checking entitlement.",
-      "Losing track of pensions from old jobs and never tracing or reviewing them.",
-      "Opting out of an employer scheme and giving up employer contributions without understanding the cost.",
-      "Transferring a pension after a cold call or promise of guaranteed returns, a common scam pattern."
-    ],
-    "takeaways": [
-      "Start with the lifestyle and its rough annual cost.",
-      "Inventory every pension, including forgotten ones from old jobs.",
-      "Use employer contributions and local tax relief where available.",
-      "Review the plan yearly and after major life changes."
-    ],
-    "faqs": [
-      {
-        "q": "Is it too late to start planning in my fifties?",
-        "a": "No. You may need a higher savings rate, later or phased retirement, or adjusted spending, but a clear plan still improves outcomes greatly compared with drifting. Check state pension entitlement and trace old pots first."
-      },
-      {
-        "q": "How much should I save each month for retirement?",
-        "a": "It depends on your target spending, existing pensions, age and local tax rules. Work backwards from the income gap, or use a retirement calculator as a starting estimate, then refine with real figures."
-      },
-      {
-        "q": "Should I pay off debt or save for retirement first?",
-        "a": "Expensive debt usually comes first, but capturing employer pension contributions may outrank extra debt payments because of the added employer money. Compare interest rates and scheme rules in your situation."
-      }
-    ],
-    "calculator": "retirement",
-    "image_query": "retirement planning couple",
-    "image_alt": "Couple planning retirement finances together at a table"
+  "mistakes": [
+   "Waiting for a large lump sum instead of starting small and regular now.",
+   "Withdrawing growth early and resetting the compounding clock.",
+   "Paying high fees that compound against you year after year.",
+   "Letting high-interest debt compound while investing small amounts for uncertain returns."
+  ],
+  "takeaways": [
+   "Returns earning returns is the engine of long-term growth.",
+   "Starting early usually beats starting big later.",
+   "Staying invested matters more than predicting market moves.",
+   "Fees, taxes and inflation all reduce real compounding."
+  ],
+  "faqs": [
+   {
+    "q": "Does compound growth guarantee I will make money?",
+    "a": "No. Compounding describes how growth builds on itself when returns are positive. Investments can fall, and compounding then works in reverse. It is a mechanism, not a promise of profit."
+   },
+   {
+    "q": "How often does interest compound in savings accounts?",
+    "a": "It depends on the account; interest may be calculated daily and paid monthly or annually. The annual rate and any conditions matter more than compounding frequency for most savers."
+   },
+   {
+    "q": "Is it too late to start if I am older?",
+    "a": "No. A shorter horizon may mean saving more each month or choosing a more cautious mix, but starting now still gives compounding more time than starting next year."
+   },
+   {
+    "q": "What is the rule of 72?",
+    "a": "Divide 72 by the annual percentage return to estimate years to double. At 7 percent that is about 10.3 years. It assumes steady returns, so treat it as an estimate."
+   },
+   {
+    "q": "Does compound growth guarantee investment returns?",
+    "a": "No. Compounding describes arithmetic, not market promises. Returns vary, can be negative, and fees, tax and inflation reduce real outcomes."
+   }
+  ],
+  "calculator": "compound",
+  "image_query": "compound growth plant",
+  "image_alt": "Small plant growing from coins illustrating compound growth"
+ },
+ {
+  "slug": "how-to-start-planning-for-retirement-at-any-age",
+  "title": "How to Start Planning for Retirement at Any Age",
+  "category": "Retirement",
+  "summary": "Retirement planning starts with your target lifestyle, current savings and time left. Learn the first steps at any age, whatever your starting point.",
+  "keyword": "how to start planning for retirement",
+  "intro": "Retirement planning sounds distant until it suddenly is not. At its core it answers three questions: what might life cost when you stop working, what income will you have, and how do you close any gap. You can start at any age; earlier gives compounding more time, later means focusing harder on savings rate, spending and working patterns.\n\nSystems differ greatly by country. State pensions, employer schemes, tax relief and retirement ages all vary, and rules change over time. Use this guide as a framework, then check the specific schemes, ages and tax treatment that apply where you live and work.",
+  "sections": [
+   {
+    "h2": "Picture the retirement you want",
+    "body": "Start with lifestyle, not a magic number. Where might you live, will housing be paid off, how much travel, support for family, hobbies and healthcare costs might you face? A modest, mortgage-free retirement costs far less than one with rent and frequent long-haul trips, and both are legitimate choices if funded honestly.\n\nTranslate the picture into rough annual spending in today money. That figure anchors everything else and can be refined later. Planning with an approximate target you revisit beats waiting for certainty that never arrives."
+   },
+   {
+    "h2": "Take stock of what you already have",
+    "body": "List state pension entitlement where applicable, employer pensions from current and past jobs, personal pensions, savings, investments and debts. Many people have forgotten pension pots from old employers; tracing them can materially change the picture. Check statements for fees, investment mix and any valuable guarantees before moving anything.\n\nAlso note your likely retirement age options and health. Working a few years longer, even part-time, helps three ways: more contributions, fewer years to fund, and possibly higher state pension depending on local rules. Flexibility is a powerful planning asset."
+   },
+   {
+    "h2": "Close the gap with levers you control",
+    "body": "The main levers are saving more, investing appropriately for your horizon, reducing fees, clearing debt before retirement, and adjusting retirement timing or spending. Employer contributions, where offered, are especially valuable because they add money you would not otherwise receive; understand your scheme matching rules.\n\nAutomate contributions and raise them with pay increases so lifestyle creep does not absorb every rise. Tax relief on pension contributions varies by country and income, so learn your local rules; in many systems it significantly boosts the value of saving."
+   },
+   {
+    "h2": "Review and adjust over time",
+    "body": "Retirement planning is a repeating cycle, not a one-off calculation. Review annually or after job changes, children, divorce, inheritance or health changes. As retirement approaches, gradually reduce investment risk if your plan requires certainty, and think through how you will draw income, since tax rules on withdrawals vary by country.\n\nConsider regulated financial advice for complex situations such as large pots, defined benefit pensions, or tax planning across countries. A good adviser explains options and costs clearly; be wary of anyone promising guaranteed high returns or pressuring quick transfers."
+   }
+  ],
+  "example": {
+   "title": "A simple starting calculation",
+   "body": "Suppose you estimate retirement spending of 24,000 a year in today money, and expect state and employer pensions to provide 14,000 a year. The gap is 10,000 a year. Over a twenty-five-year retirement, that is 250,000 before allowing for investment growth, inflation and tax, which a fuller plan would model. Even this rough maths shows why starting contributions early, and capturing employer contributions, matters."
   },
-  {
-    "slug": "how-much-might-you-need-to-retire-a-simple-framework",
-    "title": "How Much Might You Need to Retire: A Simple Framework",
-    "category": "Retirement",
-    "summary": "Estimate retirement needs from annual spending, expected pension income and years to fund. A simple framework you can adapt to your country and lifestyle.",
-    "keyword": "how much do you need to retire",
-    "intro": "How much you need to retire depends less on a universal number and more on your spending, housing, health, pension income and how long retirement lasts. A framework built from your own annual costs is more useful than a headline figure designed for someone else. This guide shows the building blocks and how to combine them honestly.\n\nState pension ages and amounts, tax on withdrawals and healthcare costs vary widely by country, and all can change. Treat any estimate as a planning range to revisit, not a precise target, and check the rules that apply to you rather than importing another country's assumptions.",
-    "sections": [
-      {
-        "h2": "Start with annual spending",
-        "body": "Estimate yearly spending in retirement in today money. Separate essentials such as housing, food, utilities, transport and insurance from discretionary spending such as travel, eating out and gifts. Knowing the essential floor tells you the minimum income that must be secure, while discretionary spending can flex with markets.\n\nRemember spending often changes across retirement: active early years may cost more, later years may bring care costs. Housing is pivotal; owning outright removes rent but adds maintenance. Be honest rather than optimistic, because underestimating spending understates the whole target."
-      },
-      {
-        "h2": "Subtract reliable income",
-        "body": "Next, estimate income that arrives regardless of markets: state pension where applicable, defined benefit pensions, annuities or rental income, each with its own risks and tax treatment. Check your state pension forecast through official channels in your country rather than guessing, and note the age it starts.\n\nThe remaining gap between spending and reliable income is what savings and investments must fund. A smaller gap, through later retirement, part-time work or lower fixed costs, reduces the required pot more than many people expect."
-      },
-      {
-        "h2": "Turn the gap into a pot size",
-        "body": "A rough method multiplies the annual gap by the years you expect to fund, then adjusts for investment growth and inflation, which partly offset each other in simple models. More detailed approaches model withdrawal rates, but any single rate is an assumption, not a guarantee, and sequence of market returns matters.\n\nBuild in margins: longer life than average, inflation surprises and healthcare costs. Planning to a range, with flexible discretionary spending, is more robust than aiming at one exact figure and assuming markets cooperate."
-      },
-      {
-        "h2": "Adjust the plan, not just the number",
-        "body": "If the required pot looks unreachable, change the inputs: save more, work longer or part-time, reduce fixed costs, downsize housing, or retire to a lower-cost area. Each lever moves the result, and combining small moves often closes a gap that looked impossible from one lever alone.\n\nRevisit the framework every year or two with updated balances, pension forecasts and spending. As retirement nears, shift focus from pot size to income strategy: how withdrawals are taxed locally, how much cash buffer to hold, and how to avoid forced selling in market falls."
-      }
-    ],
-    "example": {
-      "title": "Working the framework",
-      "body": "Suppose annual retirement spending is 30,000, and reliable pension income covers 18,000. The gap is 12,000 a year. Funding that for twenty-five years needs 300,000 before growth, inflation and tax adjustments. If part-time work covered 4,000 a year for the first five years, the gap in those years falls to 8,000, reducing the total needed by 20,000. Small levers visibly move the target."
-    },
-    "mistakes": [
-      "Using a single headline retirement number without reference to your own spending or housing.",
-      "Forgetting tax on pension withdrawals and investment income in your country.",
-      "Assuming retirement lasts exactly to average life expectancy, with no margin for living longer.",
-      "Ignoring healthcare and care costs that can rise sharply in later years."
-    ],
-    "takeaways": [
-      "Your spending, not a universal figure, sets the target.",
-      "Reliable pension income reduces the pot you must build.",
-      "Plan a range with margins, not one exact number.",
-      "Saving, timing and spending levers all move the result."
-    ],
-    "faqs": [
-      {
-        "q": "What is a withdrawal rate?",
-        "a": "It is the share of your pot you take each year, such as 4 percent of the starting value. It is a planning assumption based on historical modelling, not a guarantee, and suitable rates depend on horizon, mix and flexibility."
-      },
-      {
-        "q": "Does owning my home reduce what I need?",
-        "a": "Usually yes, because rent disappears, though maintenance, insurance and property taxes remain. Downsizing can also release equity, but costs and emotional factors deserve careful thought."
-      },
-      {
-        "q": "How long should I plan retirement to last?",
-        "a": "Plan beyond average life expectancy, since many people live well past it and running out late in life is the outcome to avoid. Official life expectancy tools in your country can inform a sensible horizon."
-      }
-    ],
-    "calculator": "retirement",
-    "image_query": "retirement savings jar",
-    "image_alt": "Retirement savings jar with coins and a calculator"
+  "mistakes": [
+   "Assuming the state pension alone will fund the lifestyle you want, without checking entitlement.",
+   "Losing track of pensions from old jobs and never tracing or reviewing them.",
+   "Opting out of an employer scheme and giving up employer contributions without understanding the cost.",
+   "Transferring a pension after a cold call or promise of guaranteed returns, a common scam pattern."
+  ],
+  "takeaways": [
+   "Start with the lifestyle and its rough annual cost.",
+   "Inventory every pension, including forgotten ones from old jobs.",
+   "Use employer contributions and local tax relief where available.",
+   "Review the plan yearly and after major life changes."
+  ],
+  "faqs": [
+   {
+    "q": "Is it too late to start planning in my fifties?",
+    "a": "No. You may need a higher savings rate, later or phased retirement, or adjusted spending, but a clear plan still improves outcomes greatly compared with drifting. Check state pension entitlement and trace old pots first."
+   },
+   {
+    "q": "How much should I save each month for retirement?",
+    "a": "It depends on your target spending, existing pensions, age and local tax rules. Work backwards from the income gap, or use a retirement calculator as a starting estimate, then refine with real figures."
+   },
+   {
+    "q": "Should I pay off debt or save for retirement first?",
+    "a": "Expensive debt usually comes first, but capturing employer pension contributions may outrank extra debt payments because of the added employer money. Compare interest rates and scheme rules in your situation."
+   }
+  ],
+  "calculator": "retirement",
+  "image_query": "retirement planning couple",
+  "image_alt": "Couple planning retirement finances together at a table"
+ },
+ {
+  "slug": "how-much-might-you-need-to-retire-a-simple-framework",
+  "title": "How Much Might You Need to Retire: A Simple Framework",
+  "category": "Retirement",
+  "summary": "Estimate retirement needs from annual spending, expected pension income and years to fund. A simple framework you can adapt to your country and lifestyle.",
+  "keyword": "how much do you need to retire",
+  "intro": "How much you need to retire depends less on a universal number and more on your spending, housing, health, pension income and how long retirement lasts. A framework built from your own annual costs is more useful than a headline figure designed for someone else. This guide shows the building blocks and how to combine them honestly.\n\nState pension ages and amounts, tax on withdrawals and healthcare costs vary widely by country, and all can change. Treat any estimate as a planning range to revisit, not a precise target, and check the rules that apply to you rather than importing another country's assumptions.",
+  "sections": [
+   {
+    "h2": "Start with annual spending",
+    "body": "Estimate yearly spending in retirement in today money. Separate essentials such as housing, food, utilities, transport and insurance from discretionary spending such as travel, eating out and gifts. Knowing the essential floor tells you the minimum income that must be secure, while discretionary spending can flex with markets.\n\nRemember spending often changes across retirement: active early years may cost more, later years may bring care costs. Housing is pivotal; owning outright removes rent but adds maintenance. Be honest rather than optimistic, because underestimating spending understates the whole target."
+   },
+   {
+    "h2": "Subtract reliable income",
+    "body": "Next, estimate income that arrives regardless of markets: state pension where applicable, defined benefit pensions, annuities or rental income, each with its own risks and tax treatment. Check your state pension forecast through official channels in your country rather than guessing, and note the age it starts.\n\nThe remaining gap between spending and reliable income is what savings and investments must fund. A smaller gap, through later retirement, part-time work or lower fixed costs, reduces the required pot more than many people expect."
+   },
+   {
+    "h2": "Turn the gap into a pot size",
+    "body": "A rough method multiplies the annual gap by the years you expect to fund, then adjusts for investment growth and inflation, which partly offset each other in simple models. More detailed approaches model withdrawal rates, but any single rate is an assumption, not a guarantee, and sequence of market returns matters.\n\nBuild in margins: longer life than average, inflation surprises and healthcare costs. Planning to a range, with flexible discretionary spending, is more robust than aiming at one exact figure and assuming markets cooperate."
+   },
+   {
+    "h2": "Adjust the plan, not just the number",
+    "body": "If the required pot looks unreachable, change the inputs: save more, work longer or part-time, reduce fixed costs, downsize housing, or retire to a lower-cost area. Each lever moves the result, and combining small moves often closes a gap that looked impossible from one lever alone.\n\nRevisit the framework every year or two with updated balances, pension forecasts and spending. As retirement nears, shift focus from pot size to income strategy: how withdrawals are taxed locally, how much cash buffer to hold, and how to avoid forced selling in market falls."
+   }
+  ],
+  "example": {
+   "title": "Working the framework",
+   "body": "Suppose annual retirement spending is 30,000, and reliable pension income covers 18,000. The gap is 12,000 a year. Funding that for twenty-five years needs 300,000 before growth, inflation and tax adjustments. If part-time work covered 4,000 a year for the first five years, the gap in those years falls to 8,000, reducing the total needed by 20,000. Small levers visibly move the target."
   },
-  {
-    "slug": "retirement-planning-in-your-20s-30s-and-40s",
-    "title": "Retirement Planning in Your 20s, 30s and 40s",
-    "category": "Retirement",
-    "summary": "Retirement priorities shift by decade: start early in your 20s, balance goals in your 30s, accelerate in your 40s. Practical steps for each stage.",
-    "keyword": "retirement planning by age",
-    "intro": "Retirement planning looks different at twenty-five, thirty-five and forty-five. In your twenties, time is your greatest asset and habits matter more than amounts. In your thirties, competing goals such as housing and children squeeze budgets. In your forties, earnings often peak and the retirement horizon becomes concrete enough to plan precisely.\n\nPension systems, state retirement ages and tax relief vary by country, so apply these decade priorities within your local rules. The constant across decades is simple: contribute regularly, capture employer contributions where offered, keep costs low and review the plan as life changes.",
-    "sections": [
-      {
-        "h2": "Your 20s: start the engine",
-        "body": "Begin pension contributions as soon as you can, especially where an employer adds contributions, because early money compounds longest. Even small amounts matter: the habit and the decades do the heavy lifting. Choose a diversified investment mix suited to a long horizon rather than leaving money in cash by default.\n\nBalance retirement with foundations: a starter emergency fund and clearing expensive debt. You do not need a perfect plan in your twenties; you need participation, automation and avoiding opt-outs you will regret at forty. Check fees and understand your scheme basics."
-      },
-      {
-        "h2": "Your 30s: balance competing goals",
-        "body": "Thirties budgets face housing deposits, childcare and career changes. The risk is pausing pension contributions for years and losing employer contributions and compounding. If money is tight, consider reducing rather than stopping contributions, and restart increases when childcare or mortgage costs ease.\n\nProtect the plan with insurance appropriate to dependants, keep emergency savings growing, and trace pensions from job changes so pots do not get lost. Salary rises are the moment to lift contribution percentages before spending absorbs them."
-      },
-      {
-        "h2": "Your 40s: accelerate and get specific",
-        "body": "By your forties, estimate retirement spending and income more concretely, check state pension forecasts through official channels, and model whether your current savings rate closes the gap. Peak earning years make catch-up contributions possible, subject to local tax relief limits, which vary by country.\n\nReview investment risk against your horizon: still long enough for growth assets for most, but with less recovery time than at twenty-five. Clear expensive debt, plan mortgage payoff timing, and start thinking about retirement age flexibility, including part-time options."
-      },
-      {
-        "h2": "Habits that help every decade",
-        "body": "Automate contributions, raise them with pay, keep fund and platform fees low, and consolidate old pots only after checking for valuable guarantees or exit charges. Keep beneficiary nominations updated, especially after marriage, divorce or children, since pension death benefits follow nominations and local law.\n\nReview annually, but avoid tinkering with investments after headlines. The plan succeeds through decades of ordinary contributions, not clever timing. If circumstances are complex, regulated advice can help you coordinate pensions, tax and estate wishes."
-      }
-    ],
-    "example": {
-      "title": "The cost of waiting a decade",
-      "body": "This illustration is hypothetical, assuming steady 5 percent annual growth that real markets will not deliver smoothly. Saving 150 a month from age 25 to 65 means contributing 72,000 and growing to roughly 229,000. Starting at 35, contributing 54,000 over thirty years, gives roughly 125,000. Waiting ten years cost about 104,000 in this illustration, far more than the 18,000 of contributions skipped."
-    },
-    "mistakes": [
-      "Opting out of an employer pension in your twenties and losing employer contributions.",
-      "Pausing contributions for a decade in your thirties without a restart plan.",
-      "Leaving pension money in cash for years because choosing investments felt complicated.",
-      "Forgetting beneficiary nominations after marriage, divorce or children."
-    ],
-    "takeaways": [
-      "In your 20s, start small and let time compound.",
-      "In your 30s, reduce rather than stop when budgets squeeze.",
-      "In your 40s, model the gap and use peak earnings to catch up.",
-      "Capture employer contributions at every age where offered."
-    ],
-    "faqs": [
-      {
-        "q": "How much should I contribute in my 20s?",
-        "a": "At minimum, enough to capture full employer contributions where offered, if affordable. Beyond that, balance debt, emergency savings and housing goals. Small regular amounts started early outperform larger late starts in most illustrations."
-      },
-      {
-        "q": "Should I stop pension contributions to save a house deposit?",
-        "a": "It is a trade-off. Pausing loses employer contributions and compounding, so consider reducing instead, and set a date to restore contributions. Compare local tax relief and scheme rules before deciding."
-      },
-      {
-        "q": "Is my 40s too late to catch up?",
-        "a": "No. Higher earnings, catch-up contributions within local limits, later or phased retirement and spending choices can close significant gaps. A concrete model of spending versus income shows which levers you need."
-      }
-    ],
-    "calculator": "retirement",
-    "image_query": "young professional planning",
-    "image_alt": "Young professional reviewing pension planning documents"
+  "mistakes": [
+   "Using a single headline retirement number without reference to your own spending or housing.",
+   "Forgetting tax on pension withdrawals and investment income in your country.",
+   "Assuming retirement lasts exactly to average life expectancy, with no margin for living longer.",
+   "Ignoring healthcare and care costs that can rise sharply in later years."
+  ],
+  "takeaways": [
+   "Your spending, not a universal figure, sets the target.",
+   "Reliable pension income reduces the pot you must build.",
+   "Plan a range with margins, not one exact number.",
+   "Saving, timing and spending levers all move the result."
+  ],
+  "faqs": [
+   {
+    "q": "What is a withdrawal rate?",
+    "a": "It is the share of your pot you take each year, such as 4 percent of the starting value. It is a planning assumption based on historical modelling, not a guarantee, and suitable rates depend on horizon, mix and flexibility."
+   },
+   {
+    "q": "Does owning my home reduce what I need?",
+    "a": "Usually yes, because rent disappears, though maintenance, insurance and property taxes remain. Downsizing can also release equity, but costs and emotional factors deserve careful thought."
+   },
+   {
+    "q": "How long should I plan retirement to last?",
+    "a": "Plan beyond average life expectancy, since many people live well past it and running out late in life is the outcome to avoid. Official life expectancy tools in your country can inform a sensible horizon."
+   }
+  ],
+  "calculator": "retirement",
+  "image_query": "retirement savings jar",
+  "image_alt": "Retirement savings jar with coins and a calculator"
+ },
+ {
+  "slug": "retirement-planning-in-your-20s-30s-and-40s",
+  "title": "Retirement Planning in Your 20s, 30s and 40s",
+  "category": "Retirement",
+  "summary": "Retirement priorities shift by decade: start early in your 20s, balance goals in your 30s, accelerate in your 40s. Practical steps for each stage.",
+  "keyword": "retirement planning by age",
+  "intro": "Retirement planning looks different at twenty-five, thirty-five and forty-five. In your twenties, time is your greatest asset and habits matter more than amounts. In your thirties, competing goals such as housing and children squeeze budgets. In your forties, earnings often peak and the retirement horizon becomes concrete enough to plan precisely.\n\nPension systems, state retirement ages and tax relief vary by country, so apply these decade priorities within your local rules. The constant across decades is simple: contribute regularly, capture employer contributions where offered, keep costs low and review the plan as life changes.",
+  "sections": [
+   {
+    "h2": "Your 20s: start the engine",
+    "body": "Begin pension contributions as soon as you can, especially where an employer adds contributions, because early money compounds longest. Even small amounts matter: the habit and the decades do the heavy lifting. Choose a diversified investment mix suited to a long horizon rather than leaving money in cash by default.\n\nBalance retirement with foundations: a starter emergency fund and clearing expensive debt. You do not need a perfect plan in your twenties; you need participation, automation and avoiding opt-outs you will regret at forty. Check fees and understand your scheme basics."
+   },
+   {
+    "h2": "Your 30s: balance competing goals",
+    "body": "Thirties budgets face housing deposits, childcare and career changes. The risk is pausing pension contributions for years and losing employer contributions and compounding. If money is tight, consider reducing rather than stopping contributions, and restart increases when childcare or mortgage costs ease.\n\nProtect the plan with insurance appropriate to dependants, keep emergency savings growing, and trace pensions from job changes so pots do not get lost. Salary rises are the moment to lift contribution percentages before spending absorbs them."
+   },
+   {
+    "h2": "Your 40s: accelerate and get specific",
+    "body": "By your forties, estimate retirement spending and income more concretely, check state pension forecasts through official channels, and model whether your current savings rate closes the gap. Peak earning years make catch-up contributions possible, subject to local tax relief limits, which vary by country.\n\nReview investment risk against your horizon: still long enough for growth assets for most, but with less recovery time than at twenty-five. Clear expensive debt, plan mortgage payoff timing, and start thinking about retirement age flexibility, including part-time options."
+   },
+   {
+    "h2": "Habits that help every decade",
+    "body": "Automate contributions, raise them with pay, keep fund and platform fees low, and consolidate old pots only after checking for valuable guarantees or exit charges. Keep beneficiary nominations updated, especially after marriage, divorce or children, since pension death benefits follow nominations and local law.\n\nReview annually, but avoid tinkering with investments after headlines. The plan succeeds through decades of ordinary contributions, not clever timing. If circumstances are complex, regulated advice can help you coordinate pensions, tax and estate wishes."
+   },
+   {
+    "h2": "What starting age does to the same monthly amount",
+    "body": "Time is the one input you cannot buy back. Take an illustrative 200 a month, growing at an assumed 7 percent a year before fees, tax and inflation. This is arithmetic, not a forecast: markets do not return a smooth 7 percent, and your pension rules decide tax treatment where you live.\n\nFrom age 25 to 65, forty years, contributions total 96,000 and the illustrative pot reaches about 524,963. From 35, thirty years, contributions total 72,000 and the pot reaches about 243,994. From 45, twenty years, contributions total 48,000 and the pot reaches about 104,185. Starting ten years earlier more than doubles the outcome on the same monthly amount.\n\nCountry rules decide the wrapper. In the United Kingdom, workplace pensions auto-enrol most employees, with employer contributions and tax relief under GOV.UK rules. In the United States, 401(k) plans and IRAs carry their own limits and tax treatment. Capture any employer match first in either system, because it is part of your pay, then raise contributions with each pay rise."
+   }
+  ],
+  "example": {
+   "title": "The cost of waiting a decade",
+   "body": "This illustration is hypothetical, assuming steady 5 percent annual growth that real markets will not deliver smoothly. Saving 150 a month from age 25 to 65 means contributing 72,000 and growing to roughly 229,000. Starting at 35, contributing 54,000 over thirty years, gives roughly 125,000. Waiting ten years cost about 104,000 in this illustration, far more than the 18,000 of contributions skipped."
   },
-  {
-    "slug": "how-do-tax-brackets-work-marginal-rates-explained",
-    "title": "How Do Tax Brackets Work: Marginal Rates Explained",
-    "category": "Taxes",
-    "summary": "Tax brackets apply higher rates only to income within each band, not to all your income. Learn marginal versus effective rates with a clear worked example.",
-    "keyword": "how do tax brackets work",
-    "intro": "Tax brackets confuse many people into fearing a pay rise, based on the myth that moving into a higher bracket taxes all your income at the higher rate. In progressive income tax systems, that is not how it works. Each rate applies only to the slice of income inside that bracket, so earning more still leaves you with more after tax, all else equal.\n\nExact brackets, allowances, rates and even the structure of income tax vary by country, and some places use flat taxes or additional regional taxes. This guide explains the mechanism using invented round numbers for illustration, not any country's real rates. Always check your own tax authority for current figures.",
-    "sections": [
-      {
-        "h2": "Brackets tax slices, not the whole",
-        "body": "Imagine a system with a tax-free allowance, then a lower rate on the next slice of income, then a higher rate above that. Your income fills the slices in order, like water filling stacked containers. Only the top slice faces the highest rate that applies to you.\n\nThis design means two people in the same top bracket pay the same rate on their lower slices. The bracket you are in describes your next unit of income, not your entire pay, which is why the fear of a pay rise making you poorer is usually misplaced."
-      },
-      {
-        "h2": "Marginal rate versus effective rate",
-        "body": "Your marginal rate is the tax rate on your next unit of income, the top slice you have reached. Your effective, or average, rate is total tax divided by total income, and it is always lower than your marginal rate in a progressive system with allowances and lower bands.\n\nKnowing both helps decisions. Marginal rate matters when judging extra work, bonuses or pension contributions. Effective rate tells you your overall tax burden. Confusing the two leads to rejecting overtime or raises that would genuinely increase take-home pay."
-      },
-      {
-        "h2": "Allowances, deductions and taxable income",
-        "body": "Tax usually applies to taxable income, not gross income. Personal allowances, pension contributions, and deductible expenses where local rules allow, reduce the amount taxed. That is why two people with the same salary can owe different tax: their deductions, reliefs and circumstances differ.\n\nSome allowances shrink or disappear above certain incomes in some countries, creating higher effective marginal rates in specific ranges. These details are country-specific and change with budgets, so rely on official guidance or a qualified tax adviser for your situation."
-      },
-      {
-        "h2": "Using brackets in everyday decisions",
-        "body": "When weighing extra income, estimate tax on the additional slice only, plus any payroll taxes or benefit reductions that apply locally. When considering pension contributions, understand whether relief is given at your marginal rate, since that determines its value to you.\n\nKeep records of income, deductions and tax codes or withholding, and check payslips for errors. If you have multiple income sources, self-employment or foreign income, obligations multiply quickly; professional advice is usually money well spent."
-      }
-    ],
-    "example": {
-      "title": "A worked example with invented numbers",
-      "body": "These figures are invented for illustration and are not any country rates. Suppose the first 10,000 of income is tax-free, the next 20,000 is taxed at 20 percent, and income above 30,000 at 40 percent. On income of 40,000, tax is 0 on the first slice, 4,000 on the second, and 4,000 on the top 10,000, totalling 8,000. The marginal rate is 40 percent, but the effective rate is 8,000 divided by 40,000, which is 20 percent."
-    },
-    "mistakes": [
-      "Believing a pay rise into a higher bracket taxes all income at the higher rate.",
-      "Judging extra work by gross pay without estimating tax on the additional slice.",
-      "Assuming another country's brackets or allowances apply to your income.",
-      "Forgetting payroll taxes, regional taxes or benefit changes that affect take-home pay."
-    ],
-    "takeaways": [
-      "Higher rates apply only to income inside that bracket.",
-      "Marginal rate is your top slice; effective rate is your average.",
-      "Deductions and allowances reduce taxable income before rates apply.",
-      "Check your own tax authority for real, current figures."
-    ],
-    "faqs": [
-      {
-        "q": "Can a pay rise make me poorer through tax brackets?",
-        "a": "In a standard progressive system, no: only the extra income faces the higher rate, so take-home pay still rises. Exceptions can arise where allowances or benefits are withdrawn, which is country-specific, so check local rules."
-      },
-      {
-        "q": "What is my marginal tax rate used for?",
-        "a": "It shows the tax on your next unit of income, which helps judge overtime, bonuses, extra work and the value of deductions or pension contributions that reduce taxable income."
-      },
-      {
-        "q": "Do tax brackets apply to all types of income?",
-        "a": "Not always. Capital gains, dividends, rental and self-employment income may be taxed under separate rules and rates that vary by country. Identify the income type before applying bracket logic."
-      }
-    ],
-    "calculator": "salary",
-    "image_query": "tax brackets calculator",
-    "image_alt": "Person calculating income tax with documents and a calculator"
+  "mistakes": [
+   "Opting out of an employer pension in your twenties and losing employer contributions.",
+   "Pausing contributions for a decade in your thirties without a restart plan.",
+   "Leaving pension money in cash for years because choosing investments felt complicated.",
+   "Forgetting beneficiary nominations after marriage, divorce or children."
+  ],
+  "takeaways": [
+   "In your 20s, start small and let time compound.",
+   "In your 30s, reduce rather than stop when budgets squeeze.",
+   "In your 40s, model the gap and use peak earnings to catch up.",
+   "Capture employer contributions at every age where offered."
+  ],
+  "faqs": [
+   {
+    "q": "How much should I contribute in my 20s?",
+    "a": "At minimum, enough to capture full employer contributions where offered, if affordable. Beyond that, balance debt, emergency savings and housing goals. Small regular amounts started early outperform larger late starts in most illustrations."
+   },
+   {
+    "q": "Should I stop pension contributions to save a house deposit?",
+    "a": "It is a trade-off. Pausing loses employer contributions and compounding, so consider reducing instead, and set a date to restore contributions. Compare local tax relief and scheme rules before deciding."
+   },
+   {
+    "q": "Is my 40s too late to catch up?",
+    "a": "No. Higher earnings, catch-up contributions within local limits, later or phased retirement and spending choices can close significant gaps. A concrete model of spending versus income shows which levers you need."
+   },
+   {
+    "q": "Is it too late to start retirement saving at 45?",
+    "a": "No. The illustrative maths shows a smaller pot than starting at 25, but twenty years of contributions still builds a meaningful sum, especially with employer contributions captured in full."
+   },
+   {
+    "q": "What return should I assume for retirement planning?",
+    "a": "Use a cautious assumption and test lower ones. The 7 percent here is an illustration before fees, tax and inflation, not a promised market return."
+   }
+  ],
+  "calculator": "retirement",
+  "image_query": "young professional planning",
+  "image_alt": "Young professional reviewing pension planning documents"
+ },
+ {
+  "slug": "how-do-tax-brackets-work-marginal-rates-explained",
+  "title": "How Do Tax Brackets Work: Marginal Rates Explained",
+  "category": "Taxes",
+  "summary": "Tax brackets apply higher rates only to income within each band, not to all your income. Learn marginal versus effective rates with a clear worked example.",
+  "keyword": "how do tax brackets work",
+  "intro": "Tax brackets confuse many people into fearing a pay rise, based on the myth that moving into a higher bracket taxes all your income at the higher rate. In progressive income tax systems, that is not how it works. Each rate applies only to the slice of income inside that bracket, so earning more still leaves you with more after tax, all else equal.\n\nExact brackets, allowances, rates and even the structure of income tax vary by country, and some places use flat taxes or additional regional taxes. This guide explains the mechanism using invented round numbers for illustration, not any country's real rates. Always check your own tax authority for current figures.",
+  "sections": [
+   {
+    "h2": "Brackets tax slices, not the whole",
+    "body": "Imagine a system with a tax-free allowance, then a lower rate on the next slice of income, then a higher rate above that. Your income fills the slices in order, like water filling stacked containers. Only the top slice faces the highest rate that applies to you.\n\nThis design means two people in the same top bracket pay the same rate on their lower slices. The bracket you are in describes your next unit of income, not your entire pay, which is why the fear of a pay rise making you poorer is usually misplaced."
+   },
+   {
+    "h2": "Marginal rate versus effective rate",
+    "body": "Your marginal rate is the tax rate on your next unit of income, the top slice you have reached. Your effective, or average, rate is total tax divided by total income, and it is always lower than your marginal rate in a progressive system with allowances and lower bands.\n\nKnowing both helps decisions. Marginal rate matters when judging extra work, bonuses or pension contributions. Effective rate tells you your overall tax burden. Confusing the two leads to rejecting overtime or raises that would genuinely increase take-home pay."
+   },
+   {
+    "h2": "Allowances, deductions and taxable income",
+    "body": "Tax usually applies to taxable income, not gross income. Personal allowances, pension contributions, and deductible expenses where local rules allow, reduce the amount taxed. That is why two people with the same salary can owe different tax: their deductions, reliefs and circumstances differ.\n\nSome allowances shrink or disappear above certain incomes in some countries, creating higher effective marginal rates in specific ranges. These details are country-specific and change with budgets, so rely on official guidance or a qualified tax adviser for your situation."
+   },
+   {
+    "h2": "Using brackets in everyday decisions",
+    "body": "When weighing extra income, estimate tax on the additional slice only, plus any payroll taxes or benefit reductions that apply locally. When considering pension contributions, understand whether relief is given at your marginal rate, since that determines its value to you.\n\nKeep records of income, deductions and tax codes or withholding, and check payslips for errors. If you have multiple income sources, self-employment or foreign income, obligations multiply quickly; professional advice is usually money well spent."
+   }
+  ],
+  "example": {
+   "title": "A worked example with invented numbers",
+   "body": "These figures are invented for illustration and are not any country rates. Suppose the first 10,000 of income is tax-free, the next 20,000 is taxed at 20 percent, and income above 30,000 at 40 percent. On income of 40,000, tax is 0 on the first slice, 4,000 on the second, and 4,000 on the top 10,000, totalling 8,000. The marginal rate is 40 percent, but the effective rate is 8,000 divided by 40,000, which is 20 percent."
   },
-  {
-    "slug": "tax-deductions-vs-tax-credits-the-key-difference",
-    "title": "Tax Deductions vs Tax Credits: The Key Difference",
-    "category": "Taxes",
-    "summary": "Deductions reduce taxable income, credits reduce the tax bill itself. Learn the difference, why credits often matter more and how rules vary by country.",
-    "keyword": "tax deductions vs tax credits",
-    "intro": "Tax deductions and tax credits both reduce what you owe, but they work at different points in the calculation. A deduction reduces your taxable income before rates apply. A credit reduces the final tax bill directly, unit for unit. That mechanical difference decides how much each one is actually worth to you.\n\nWhich deductions and credits exist, who qualifies and how they are claimed vary greatly by country, and rules change with budgets. This guide explains the concepts with invented numbers for illustration. For your own return, use official guidance from your tax authority or a qualified adviser.",
-    "sections": [
-      {
-        "h2": "How deductions work",
-        "body": "A deduction lowers the income that gets taxed. If you deduct 1,000 and your marginal tax rate is an illustrative 20 percent, you save 200 in tax. The same deduction saves more for someone in a higher bracket and less for someone in a lower one, which is a debated feature of deduction systems.\n\nCommon deduction categories in various countries include certain pension contributions, business expenses for the self-employed, and specific charitable or work-related costs, each with strict conditions. Documentation matters: keep receipts and records for the period your tax authority requires."
-      },
-      {
-        "h2": "How credits work",
-        "body": "A credit subtracts directly from tax owed. A 1,000 credit saves 1,000 of tax regardless of your bracket, provided you owe at least that much, unless the credit is refundable, in which case any excess may be paid to you under local rules. Non-refundable credits can only reduce your bill to zero.\n\nCredits often target specific policy goals, such as supporting families, education, energy improvements or low-income workers, with eligibility based on income and circumstances. Because they are worth their face value, missing a credit you qualify for is usually costlier than missing a similar-sized deduction."
-      },
-      {
-        "h2": "Which is worth more to you",
-        "body": "Compare a deduction value by multiplying it by your marginal rate; compare a credit at face value. A 1,000 credit beats a 1,000 deduction at any marginal rate below 100 percent. But a large deduction can still outweigh a small credit, so always do the arithmetic rather than assuming.\n\nAlso consider timing and limits. Some deductions must be claimed in a specific year, some credits phase out as income rises, and some reliefs require choosing between options. Country rules decide all of this, so check before filing rather than after."
-      },
-      {
-        "h2": "Claiming correctly and keeping records",
-        "body": "Many reliefs are automatic through payroll withholding, while others require filing a return or a specific claim, even if your tax is normally handled by an employer. Self-employed people usually claim business deductions through their return, separating business and personal spending carefully.\n\nKeep organised records, meet deadlines, and be sceptical of anyone promising large refunds for a fee based on reliefs you do not recognise. Errors can trigger penalties and interest. When amounts are significant or circumstances cross borders, professional tax advice is a sensible cost."
-      }
-    ],
-    "example": {
-      "title": "Deduction versus credit in numbers",
-      "body": "These numbers are invented for illustration. Suppose your tax bill before reliefs is 5,000 and your marginal rate is 20 percent. A 1,000 deduction reduces taxable income, saving 20 percent of 1,000, which is 200, so you pay 4,800. A 1,000 credit instead reduces the bill directly to 4,000. Same headline amount, but the credit saves 800 more in this example."
-    },
-    "mistakes": [
-      "Assuming a deduction saves its full face value rather than a percentage of it.",
-      "Missing credits you qualify for because you assumed payroll handled everything.",
-      "Claiming deductions without receipts or records to support them if questioned.",
-      "Applying another country's deduction or credit rules to your own tax return."
-    ],
-    "takeaways": [
-      "Deductions reduce taxable income; credits reduce the bill itself.",
-      "A deduction value equals its amount times your marginal rate.",
-      "Credits are generally worth their face value, subject to local rules.",
-      "Rules vary by country; verify with your tax authority."
-    ],
-    "faqs": [
-      {
-        "q": "Is a tax credit always better than a deduction?",
-        "a": "For equal amounts, yes, because a credit saves face value while a deduction saves a percentage. But amounts differ, so compare the actual saving: deduction multiplied by marginal rate versus the credit amount."
-      },
-      {
-        "q": "What does refundable credit mean?",
-        "a": "A refundable credit can reduce your tax below zero, with the excess potentially paid to you, under local rules. A non-refundable credit can only bring your bill down to zero."
-      },
-      {
-        "q": "Do I need to file a return to claim reliefs?",
-        "a": "Sometimes. Payroll may handle common reliefs, but many credits and deductions require a claim or return, even for employees. Check your tax authority guidance for each relief you may qualify for."
-      }
-    ],
-    "calculator": "salary",
-    "image_query": "tax documents desk",
-    "image_alt": "Person organising tax documents and receipts at a desk"
+  "mistakes": [
+   "Believing a pay rise into a higher bracket taxes all income at the higher rate.",
+   "Judging extra work by gross pay without estimating tax on the additional slice.",
+   "Assuming another country's brackets or allowances apply to your income.",
+   "Forgetting payroll taxes, regional taxes or benefit changes that affect take-home pay."
+  ],
+  "takeaways": [
+   "Higher rates apply only to income inside that bracket.",
+   "Marginal rate is your top slice; effective rate is your average.",
+   "Deductions and allowances reduce taxable income before rates apply.",
+   "Check your own tax authority for real, current figures."
+  ],
+  "faqs": [
+   {
+    "q": "Can a pay rise make me poorer through tax brackets?",
+    "a": "In a standard progressive system, no: only the extra income faces the higher rate, so take-home pay still rises. Exceptions can arise where allowances or benefits are withdrawn, which is country-specific, so check local rules."
+   },
+   {
+    "q": "What is my marginal tax rate used for?",
+    "a": "It shows the tax on your next unit of income, which helps judge overtime, bonuses, extra work and the value of deductions or pension contributions that reduce taxable income."
+   },
+   {
+    "q": "Do tax brackets apply to all types of income?",
+    "a": "Not always. Capital gains, dividends, rental and self-employment income may be taxed under separate rules and rates that vary by country. Identify the income type before applying bracket logic."
+   }
+  ],
+  "calculator": "salary",
+  "image_query": "tax brackets calculator",
+  "image_alt": "Person calculating income tax with documents and a calculator"
+ },
+ {
+  "slug": "tax-deductions-vs-tax-credits-the-key-difference",
+  "title": "Tax Deductions vs Tax Credits: The Key Difference",
+  "category": "Taxes",
+  "summary": "Deductions reduce taxable income, credits reduce the tax bill itself. Learn the difference, why credits often matter more and how rules vary by country.",
+  "keyword": "tax deductions vs tax credits",
+  "intro": "Tax deductions and tax credits both reduce what you owe, but they work at different points in the calculation. A deduction reduces your taxable income before rates apply. A credit reduces the final tax bill directly, unit for unit. That mechanical difference decides how much each one is actually worth to you.\n\nWhich deductions and credits exist, who qualifies and how they are claimed vary greatly by country, and rules change with budgets. This guide explains the concepts with invented numbers for illustration. For your own return, use official guidance from your tax authority or a qualified adviser.",
+  "sections": [
+   {
+    "h2": "How deductions work",
+    "body": "A deduction lowers the income that gets taxed. If you deduct 1,000 and your marginal tax rate is an illustrative 20 percent, you save 200 in tax. The same deduction saves more for someone in a higher bracket and less for someone in a lower one, which is a debated feature of deduction systems.\n\nCommon deduction categories in various countries include certain pension contributions, business expenses for the self-employed, and specific charitable or work-related costs, each with strict conditions. Documentation matters: keep receipts and records for the period your tax authority requires."
+   },
+   {
+    "h2": "How credits work",
+    "body": "A credit subtracts directly from tax owed. A 1,000 credit saves 1,000 of tax regardless of your bracket, provided you owe at least that much, unless the credit is refundable, in which case any excess may be paid to you under local rules. Non-refundable credits can only reduce your bill to zero.\n\nCredits often target specific policy goals, such as supporting families, education, energy improvements or low-income workers, with eligibility based on income and circumstances. Because they are worth their face value, missing a credit you qualify for is usually costlier than missing a similar-sized deduction."
+   },
+   {
+    "h2": "Which is worth more to you",
+    "body": "Compare a deduction value by multiplying it by your marginal rate; compare a credit at face value. A 1,000 credit beats a 1,000 deduction at any marginal rate below 100 percent. But a large deduction can still outweigh a small credit, so always do the arithmetic rather than assuming.\n\nAlso consider timing and limits. Some deductions must be claimed in a specific year, some credits phase out as income rises, and some reliefs require choosing between options. Country rules decide all of this, so check before filing rather than after."
+   },
+   {
+    "h2": "Claiming correctly and keeping records",
+    "body": "Many reliefs are automatic through payroll withholding, while others require filing a return or a specific claim, even if your tax is normally handled by an employer. Self-employed people usually claim business deductions through their return, separating business and personal spending carefully.\n\nKeep organised records, meet deadlines, and be sceptical of anyone promising large refunds for a fee based on reliefs you do not recognise. Errors can trigger penalties and interest. When amounts are significant or circumstances cross borders, professional tax advice is a sensible cost."
+   }
+  ],
+  "example": {
+   "title": "Deduction versus credit in numbers",
+   "body": "These numbers are invented for illustration. Suppose your tax bill before reliefs is 5,000 and your marginal rate is 20 percent. A 1,000 deduction reduces taxable income, saving 20 percent of 1,000, which is 200, so you pay 4,800. A 1,000 credit instead reduces the bill directly to 4,000. Same headline amount, but the credit saves 800 more in this example."
   },
-  {
-    "slug": "types-of-personal-insurance-explained",
-    "title": "Types of Personal Insurance Explained",
-    "category": "Insurance",
-    "summary": "Health, life, home, auto, disability and liability cover protect against different risks. Learn what each type does and how to prioritise your cover.",
-    "keyword": "types of personal insurance",
-    "intro": "Insurance transfers a risk you cannot afford to carry alone to an insurer, in exchange for a premium. The right cover depends on what would financially break your household: illness, death of an earner, losing your home contents, a car accident, or being unable to work. Buying every product sold to you is wasteful; carrying none of the essential risks is dangerous.\n\nWhich insurance is mandatory, how health systems work, and what policies must include vary greatly by country. Treat this guide as a map of the main types, then check legal requirements and typical cover where you live before buying anything.",
-    "sections": [
-      {
-        "h2": "Health and disability insurance",
-        "body": "Health insurance helps pay medical costs. In countries with public healthcare, private cover may buy faster access or extras; in countries without universal cover, it can be essential protection against large bills. Read what is covered, exclusions, waiting periods and how much you pay yourself through deductibles and co-payments.\n\nDisability or income protection insurance replaces part of your income if illness or injury stops you working. For many working households this protects the asset everything else depends on: your earnings. Check the waiting period before payments start, how long they last, and the definition of unable to work."
-      },
-      {
-        "h2": "Life insurance and dependants",
-        "body": "Life insurance pays a lump sum or income if you die during the policy term, protecting dependants from lost earnings, mortgage debt and funeral costs. Term insurance covers a set period and is usually the straightforward, lower-cost option for family protection. Policies combining insurance with investment are more complex and deserve careful scrutiny.\n\nIf nobody depends on your income, life cover may be a low priority. If a partner, children or debts depend on you, estimate the gap: years of essential spending plus debts, minus savings and other income. Update cover after children, a mortgage or divorce."
-      },
-      {
-        "h2": "Home, contents and auto insurance",
-        "body": "Home insurance covers the building, contents, or both, against events such as fire, theft and water damage, depending on the policy. Renters usually need contents cover only, while mortgage lenders typically require building cover. Insure for rebuild cost and replacement value, not market price or guesswork.\n\nAuto insurance is legally required in many countries at least for third-party liability, meaning injury or damage you cause others. Comprehensive cover adds damage to your own vehicle. Premiums reflect risk factors such as driving history and location; accurate disclosure matters, because misrepresentation can void claims."
-      },
-      {
-        "h2": "Liability, travel and niche cover",
-        "body": "Personal liability cover, often bundled with home insurance, protects you if you accidentally injure someone or damage their property and face legal costs. Umbrella policies in some countries extend liability limits. Travel insurance covers medical emergencies abroad, cancellations and lost belongings, and is especially important where healthcare is expensive for visitors.\n\nBe cautious with niche policies for phones, appliances and extended warranties; self-insuring small losses through savings is often cheaper. Insure catastrophes, budget for inconveniences. Review all cover annually and after life changes so limits and beneficiaries stay current."
-      }
-    ],
-    "example": {
-      "title": "Prioritising a household budget",
-      "body": "Suppose a household can spend 150 a month on insurance beyond legally required auto cover. They might prioritise income protection and term life cover because dependants rely on one salary, plus contents insurance, and skip gadget policies entirely, saving that money into an emergency fund instead. The amounts are illustrative; the principle is ranking cover by financial catastrophe, not by sales pressure."
-    },
-    "mistakes": [
-      "Buying gadget and warranty policies while having no income protection or life cover for dependants.",
-      "Underinsuring home contents or rebuild cost to save premium, then facing a shortfall after a claim.",
-      "Giving inaccurate information on applications, which can invalidate cover when you claim.",
-      "Letting policies auto-renew for years without checking cover, limits or price."
-    ],
-    "takeaways": [
-      "Insure risks that would break your household finances.",
-      "Income protection and life cover matter most when others depend on your earnings.",
-      "Check legal requirements and health system rules in your country.",
-      "Self-insure small losses; buy cover for catastrophes."
-    ],
-    "faqs": [
-      {
-        "q": "Which insurance should I buy first?",
-        "a": "Start with legally required cover, then risks that would devastate your household: health where needed, income protection, life cover if dependants rely on you, and home cover. Small-item policies come last, if at all."
-      },
-      {
-        "q": "How much life insurance do I need?",
-        "a": "A common approach adds debts and years of essential family spending, then subtracts savings and other income. Your mortgage, children ages and partner earnings all shape the figure. Review it after major life changes."
-      },
-      {
-        "q": "Does insurance cover everything that goes wrong?",
-        "a": "No. Every policy has exclusions, limits, waiting periods and conditions. Read the policy wording, disclose information accurately, and ask the insurer to explain anything unclear before you buy."
-      }
-    ],
-    "calculator": "emergency",
-    "image_query": "family insurance planning",
-    "image_alt": "Family reviewing insurance documents together at home"
+  "mistakes": [
+   "Assuming a deduction saves its full face value rather than a percentage of it.",
+   "Missing credits you qualify for because you assumed payroll handled everything.",
+   "Claiming deductions without receipts or records to support them if questioned.",
+   "Applying another country's deduction or credit rules to your own tax return."
+  ],
+  "takeaways": [
+   "Deductions reduce taxable income; credits reduce the bill itself.",
+   "A deduction value equals its amount times your marginal rate.",
+   "Credits are generally worth their face value, subject to local rules.",
+   "Rules vary by country; verify with your tax authority."
+  ],
+  "faqs": [
+   {
+    "q": "Is a tax credit always better than a deduction?",
+    "a": "For equal amounts, yes, because a credit saves face value while a deduction saves a percentage. But amounts differ, so compare the actual saving: deduction multiplied by marginal rate versus the credit amount."
+   },
+   {
+    "q": "What does refundable credit mean?",
+    "a": "A refundable credit can reduce your tax below zero, with the excess potentially paid to you, under local rules. A non-refundable credit can only bring your bill down to zero."
+   },
+   {
+    "q": "Do I need to file a return to claim reliefs?",
+    "a": "Sometimes. Payroll may handle common reliefs, but many credits and deductions require a claim or return, even for employees. Check your tax authority guidance for each relief you may qualify for."
+   }
+  ],
+  "calculator": "salary",
+  "image_query": "tax documents desk",
+  "image_alt": "Person organising tax documents and receipts at a desk"
+ },
+ {
+  "slug": "types-of-personal-insurance-explained",
+  "title": "Types of Personal Insurance Explained",
+  "category": "Insurance",
+  "summary": "Health, life, home, auto, disability and liability cover protect against different risks. Learn what each type does and how to prioritise your cover.",
+  "keyword": "types of personal insurance",
+  "intro": "Insurance transfers a risk you cannot afford to carry alone to an insurer, in exchange for a premium. The right cover depends on what would financially break your household: illness, death of an earner, losing your home contents, a car accident, or being unable to work. Buying every product sold to you is wasteful; carrying none of the essential risks is dangerous.\n\nWhich insurance is mandatory, how health systems work, and what policies must include vary greatly by country. Treat this guide as a map of the main types, then check legal requirements and typical cover where you live before buying anything.",
+  "sections": [
+   {
+    "h2": "Health and disability insurance",
+    "body": "Health insurance helps pay medical costs. In countries with public healthcare, private cover may buy faster access or extras; in countries without universal cover, it can be essential protection against large bills. Read what is covered, exclusions, waiting periods and how much you pay yourself through deductibles and co-payments.\n\nDisability or income protection insurance replaces part of your income if illness or injury stops you working. For many working households this protects the asset everything else depends on: your earnings. Check the waiting period before payments start, how long they last, and the definition of unable to work."
+   },
+   {
+    "h2": "Life insurance and dependants",
+    "body": "Life insurance pays a lump sum or income if you die during the policy term, protecting dependants from lost earnings, mortgage debt and funeral costs. Term insurance covers a set period and is usually the straightforward, lower-cost option for family protection. Policies combining insurance with investment are more complex and deserve careful scrutiny.\n\nIf nobody depends on your income, life cover may be a low priority. If a partner, children or debts depend on you, estimate the gap: years of essential spending plus debts, minus savings and other income. Update cover after children, a mortgage or divorce."
+   },
+   {
+    "h2": "Home, contents and auto insurance",
+    "body": "Home insurance covers the building, contents, or both, against events such as fire, theft and water damage, depending on the policy. Renters usually need contents cover only, while mortgage lenders typically require building cover. Insure for rebuild cost and replacement value, not market price or guesswork.\n\nAuto insurance is legally required in many countries at least for third-party liability, meaning injury or damage you cause others. Comprehensive cover adds damage to your own vehicle. Premiums reflect risk factors such as driving history and location; accurate disclosure matters, because misrepresentation can void claims."
+   },
+   {
+    "h2": "Liability, travel and niche cover",
+    "body": "Personal liability cover, often bundled with home insurance, protects you if you accidentally injure someone or damage their property and face legal costs. Umbrella policies in some countries extend liability limits. Travel insurance covers medical emergencies abroad, cancellations and lost belongings, and is especially important where healthcare is expensive for visitors.\n\nBe cautious with niche policies for phones, appliances and extended warranties; self-insuring small losses through savings is often cheaper. Insure catastrophes, budget for inconveniences. Review all cover annually and after life changes so limits and beneficiaries stay current."
+   }
+  ],
+  "example": {
+   "title": "Prioritising a household budget",
+   "body": "Suppose a household can spend 150 a month on insurance beyond legally required auto cover. They might prioritise income protection and term life cover because dependants rely on one salary, plus contents insurance, and skip gadget policies entirely, saving that money into an emergency fund instead. The amounts are illustrative; the principle is ranking cover by financial catastrophe, not by sales pressure."
   },
-  {
-    "slug": "what-is-an-insurance-deductible-and-how-does-it-work",
-    "title": "What Is an Insurance Deductible and How Does It Work",
-    "category": "Insurance",
-    "summary": "An insurance deductible is what you pay before cover kicks in. Learn how deductibles affect premiums and claims, and how to choose the right level.",
-    "keyword": "what is an insurance deductible",
-    "intro": "An insurance deductible, called an excess in some countries, is the amount you pay yourself toward a claim before the insurer pays the rest. If your deductible is 500 and a covered repair costs 2,000, you pay the first 500 and the insurer pays 1,500, subject to policy terms. Deductibles exist to share risk and discourage tiny claims.\n\nTerminology and rules vary by country and policy type. Health insurance may combine deductibles with co-payments and out-of-pocket maximums, while home and auto policies may have separate deductibles for different events. Always read your own policy wording rather than assuming another product works the same way.",
-    "sections": [
-      {
-        "h2": "How a deductible works in a claim",
-        "body": "When a covered loss happens, you file a claim and the insurer assesses the cost. You pay up to the deductible amount, and the insurer pays covered costs above it, up to policy limits. If the loss is smaller than the deductible, there is usually no payout, and claiming may still affect your record or future premiums.\n\nSome policies apply the deductible per claim, others per year, and health plans often have an annual deductible that resets. Check whether the deductible is compulsory, voluntary, or a combination, since some markets let you add a voluntary excess to reduce premiums."
-      },
-      {
-        "h2": "Deductibles and premium trade-offs",
-        "body": "Choosing a higher deductible usually lowers your premium, because you carry more of each loss yourself. Choosing a lower deductible raises the premium but reduces your cost when something goes wrong. Neither is automatically smarter; the right level matches your emergency savings and risk tolerance.\n\nCompare the premium saving against the extra amount you would pay in a claim. If raising the deductible by 500 saves only a small amount yearly, it may take many claim-free years to break even. Do that arithmetic for each quote rather than choosing by premium alone."
-      },
-      {
-        "h2": "Choosing a deductible you can afford",
-        "body": "Your deductible should never exceed money you could actually access quickly. An emergency fund that covers the deductible turns a claim into an inconvenience; without it, a high deductible can mean debt or delaying essential repairs. Align the two decisions: deductible level and emergency savings target.\n\nAlso consider claim frequency. If you are likely to claim often, a low deductible may pay off despite higher premiums. If you rarely claim and hold solid savings, a higher deductible can be efficient self-insurance for small losses."
-      },
-      {
-        "h2": "Deductibles across policy types",
-        "body": "Auto policies may have separate deductibles for collision and comprehensive events, and some events such as glass damage may be exempt depending on the insurer. Home policies may set higher deductibles for specific perils like storms or water damage, sometimes as a percentage of the insured value.\n\nHealth deductibles interact with co-payments, coinsurance and annual out-of-pocket maximums in systems where private health insurance is central; in public systems, private cover works differently. Because structures vary so much by country, ask the insurer to walk through a sample claim in writing before you buy."
-      }
-    ],
-    "example": {
-      "title": "Comparing two deductible options",
-      "body": "Suppose a policy costs 900 a year with a 250 deductible, or 780 a year with a 750 deductible. The higher deductible saves 120 a year in premium but costs 500 more if you claim. Dividing 500 by 120 gives about 4.2 years: you need roughly four claim-free years for the saving to cover one claim extra cost. Whether that suits you depends on your savings and claim likelihood."
-    },
-    "mistakes": [
-      "Choosing the highest deductible to cut premiums without savings to pay it after a claim.",
-      "Claiming for losses barely above the deductible and risking higher future premiums.",
-      "Assuming all policies apply deductibles the same way across health, home and auto cover.",
-      "Forgetting percentage-based deductibles that can be far larger than expected on home policies."
-    ],
-    "takeaways": [
-      "The deductible is your share before insurance pays the rest.",
-      "Higher deductibles usually mean lower premiums, and vice versa.",
-      "Never set a deductible above your accessible emergency savings.",
-      "Compare premium savings with extra claim cost before choosing."
-    ],
-    "faqs": [
-      {
-        "q": "Is a deductible the same as an excess?",
-        "a": "Yes, in many countries excess is simply the local term for the amount you pay toward a claim. Some policies combine a compulsory excess with a voluntary one you choose to reduce premiums."
-      },
-      {
-        "q": "Should I claim if damage is just above my deductible?",
-        "a": "Often not. A small payout may be outweighed by lost no-claims discounts or higher premiums. Compare the payout after deductible with likely premium effects before filing."
-      },
-      {
-        "q": "Does the deductible apply to every claim?",
-        "a": "Usually per claim for home and auto policies, while health plans often have an annual deductible. Check your policy wording, including any separate deductibles for specific events."
-      }
-    ],
-    "calculator": "emergency",
-    "image_query": "insurance deductible documents",
-    "image_alt": "Person reviewing an insurance policy and deductible amount"
-  }
+  "mistakes": [
+   "Buying gadget and warranty policies while having no income protection or life cover for dependants.",
+   "Underinsuring home contents or rebuild cost to save premium, then facing a shortfall after a claim.",
+   "Giving inaccurate information on applications, which can invalidate cover when you claim.",
+   "Letting policies auto-renew for years without checking cover, limits or price."
+  ],
+  "takeaways": [
+   "Insure risks that would break your household finances.",
+   "Income protection and life cover matter most when others depend on your earnings.",
+   "Check legal requirements and health system rules in your country.",
+   "Self-insure small losses; buy cover for catastrophes."
+  ],
+  "faqs": [
+   {
+    "q": "Which insurance should I buy first?",
+    "a": "Start with legally required cover, then risks that would devastate your household: health where needed, income protection, life cover if dependants rely on you, and home cover. Small-item policies come last, if at all."
+   },
+   {
+    "q": "How much life insurance do I need?",
+    "a": "A common approach adds debts and years of essential family spending, then subtracts savings and other income. Your mortgage, children ages and partner earnings all shape the figure. Review it after major life changes."
+   },
+   {
+    "q": "Does insurance cover everything that goes wrong?",
+    "a": "No. Every policy has exclusions, limits, waiting periods and conditions. Read the policy wording, disclose information accurately, and ask the insurer to explain anything unclear before you buy."
+   }
+  ],
+  "calculator": "emergency",
+  "image_query": "family insurance planning",
+  "image_alt": "Family reviewing insurance documents together at home"
+ },
+ {
+  "slug": "what-is-an-insurance-deductible-and-how-does-it-work",
+  "title": "What Is an Insurance Deductible and How Does It Work",
+  "category": "Insurance",
+  "summary": "An insurance deductible is what you pay before cover kicks in. Learn how deductibles affect premiums and claims, and how to choose the right level.",
+  "keyword": "what is an insurance deductible",
+  "intro": "An insurance deductible, called an excess in some countries, is the amount you pay yourself toward a claim before the insurer pays the rest. If your deductible is 500 and a covered repair costs 2,000, you pay the first 500 and the insurer pays 1,500, subject to policy terms. Deductibles exist to share risk and discourage tiny claims.\n\nTerminology and rules vary by country and policy type. Health insurance may combine deductibles with co-payments and out-of-pocket maximums, while home and auto policies may have separate deductibles for different events. Always read your own policy wording rather than assuming another product works the same way.",
+  "sections": [
+   {
+    "h2": "How a deductible works in a claim",
+    "body": "When a covered loss happens, you file a claim and the insurer assesses the cost. You pay up to the deductible amount, and the insurer pays covered costs above it, up to policy limits. If the loss is smaller than the deductible, there is usually no payout, and claiming may still affect your record or future premiums.\n\nSome policies apply the deductible per claim, others per year, and health plans often have an annual deductible that resets. Check whether the deductible is compulsory, voluntary, or a combination, since some markets let you add a voluntary excess to reduce premiums."
+   },
+   {
+    "h2": "Deductibles and premium trade-offs",
+    "body": "Choosing a higher deductible usually lowers your premium, because you carry more of each loss yourself. Choosing a lower deductible raises the premium but reduces your cost when something goes wrong. Neither is automatically smarter; the right level matches your emergency savings and risk tolerance.\n\nCompare the premium saving against the extra amount you would pay in a claim. If raising the deductible by 500 saves only a small amount yearly, it may take many claim-free years to break even. Do that arithmetic for each quote rather than choosing by premium alone."
+   },
+   {
+    "h2": "Choosing a deductible you can afford",
+    "body": "Your deductible should never exceed money you could actually access quickly. An emergency fund that covers the deductible turns a claim into an inconvenience; without it, a high deductible can mean debt or delaying essential repairs. Align the two decisions: deductible level and emergency savings target.\n\nAlso consider claim frequency. If you are likely to claim often, a low deductible may pay off despite higher premiums. If you rarely claim and hold solid savings, a higher deductible can be efficient self-insurance for small losses."
+   },
+   {
+    "h2": "Deductibles across policy types",
+    "body": "Auto policies may have separate deductibles for collision and comprehensive events, and some events such as glass damage may be exempt depending on the insurer. Home policies may set higher deductibles for specific perils like storms or water damage, sometimes as a percentage of the insured value.\n\nHealth deductibles interact with co-payments, coinsurance and annual out-of-pocket maximums in systems where private health insurance is central; in public systems, private cover works differently. Because structures vary so much by country, ask the insurer to walk through a sample claim in writing before you buy."
+   }
+  ],
+  "example": {
+   "title": "Comparing two deductible options",
+   "body": "Suppose a policy costs 900 a year with a 250 deductible, or 780 a year with a 750 deductible. The higher deductible saves 120 a year in premium but costs 500 more if you claim. Dividing 500 by 120 gives about 4.2 years: you need roughly four claim-free years for the saving to cover one claim extra cost. Whether that suits you depends on your savings and claim likelihood."
+  },
+  "mistakes": [
+   "Choosing the highest deductible to cut premiums without savings to pay it after a claim.",
+   "Claiming for losses barely above the deductible and risking higher future premiums.",
+   "Assuming all policies apply deductibles the same way across health, home and auto cover.",
+   "Forgetting percentage-based deductibles that can be far larger than expected on home policies."
+  ],
+  "takeaways": [
+   "The deductible is your share before insurance pays the rest.",
+   "Higher deductibles usually mean lower premiums, and vice versa.",
+   "Never set a deductible above your accessible emergency savings.",
+   "Compare premium savings with extra claim cost before choosing."
+  ],
+  "faqs": [
+   {
+    "q": "Is a deductible the same as an excess?",
+    "a": "Yes, in many countries excess is simply the local term for the amount you pay toward a claim. Some policies combine a compulsory excess with a voluntary one you choose to reduce premiums."
+   },
+   {
+    "q": "Should I claim if damage is just above my deductible?",
+    "a": "Often not. A small payout may be outweighed by lost no-claims discounts or higher premiums. Compare the payout after deductible with likely premium effects before filing."
+   },
+   {
+    "q": "Does the deductible apply to every claim?",
+    "a": "Usually per claim for home and auto policies, while health plans often have an annual deductible. Check your policy wording, including any separate deductibles for specific events."
+   }
+  ],
+  "calculator": "emergency",
+  "image_query": "insurance deductible documents",
+  "image_alt": "Person reviewing an insurance policy and deductible amount"
+ }
 ]

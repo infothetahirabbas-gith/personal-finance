@@ -1,405 +1,1018 @@
 [
-{
-"slug":"how-to-create-a-monthly-budget-that-actually-sticks",
-"title":"How to Create a Monthly Budget That Actually Sticks",
-"category":"Budgeting",
-"summary":"Build a monthly budget you can keep: list real income, sort spending into needs and wants, set limits you can live with, and review it weekly.",
-"keyword":"how to create a monthly budget",
-"intro":"Most budgets fail in the first fortnight, not because the maths is hard, but because the plan ignores how a household really spends. A budget that sticks starts with honest numbers, leaves room for ordinary life, and gets checked before small overspends turn into a bad month.\n\nThis guide walks through a simple monthly method you can set up in one sitting. You will use your actual take-home pay, group expenses in a way that makes choices clear, and build in a short weekly review so the budget bends instead of breaking.",
-"sections":[
-{"h2":"Start with take-home pay, not salary","body":"Use the amount that actually lands in your account after tax and payroll deductions. If your income varies, base the budget on a cautious month rather than your best one, and treat any extra as money to assign when it arrives. List every regular source, including part-time work or benefits, with the date each payment normally clears.\n\nTiming matters as much as totals. A bill due on the third cannot be paid from wages arriving on the twenty-fifth unless you already hold a buffer. Writing pay dates beside due dates shows where you may need to shift a payment date or build a small cushion first."},
-{"h2":"Sort spending into needs, wants and future goals","body":"Needs are the costs you must cover to live and work: housing, basic food, utilities, transport, insurance and minimum debt payments. Wants are the flexible choices, such as eating out, subscriptions, holidays and upgrades. Future goals include saving, extra debt payments and planned one-off costs like car repairs or annual bills.\n\nPull the last two or three months of bank and card statements to see real figures instead of guessing. Highlight the categories that surprise you. Those surprises usually explain why earlier budgets felt impossible: the plan was built on hoped-for spending, not actual spending."},
-{"h2":"Give every unit of income a job","body":"Assign your income across the three groups until nothing is left unplanned. That does not mean spending it all; saving and debt repayment are jobs too. If needs alone swallow the whole income, the honest answer is to renegotiate, reduce or rethink a major cost, because no tracking app can fix a structural gap.\n\nKeep some personal spending money, even if it is modest. A budget with zero room for enjoyment invites secret spending and then abandonment. A small, guilt-free allowance protects the rest of the plan far better than strict rules that collapse by week two."},
-{"h2":"Review weekly and adjust without drama","body":"Once a week, spend ten minutes comparing what you planned with what you spent. Move money between flexible categories when life changes: less on eating out can cover a higher grocery bill. The goal is to stay inside the overall total, not to hit every line perfectly.\n\nAt month end, note which limits were realistic and which were fantasy. Raise the fantasy ones slightly and find the offset elsewhere, or cut a lower-value category. A budget is a living estimate that improves with each month of real data, not a test you pass or fail."}
-],
-"example":{"title":"A worked monthly budget","body":"Suppose take-home pay is 2,400 a month. Needs come to 1,440: rent 900, utilities 140, groceries 300, transport 100. Wants are capped at 560: eating out 160, subscriptions 40, personal spending 200, entertainment 160. Future goals get 400: emergency saving 250 and extra card payment 150. The total is 1,440 + 560 + 400 = 2,400, so every unit is assigned. If groceries run 40 over, eating out drops to 120 that month and the total still balances."},
-"mistakes":["Budgeting from gross salary instead of the amount that reaches your account.","Setting category limits from hope rather than from recent statements.","Forgetting irregular costs such as annual insurance, gifts and repairs.","Checking the budget only at month end, when overspending is already done."],
-"takeaways":["Base the plan on take-home pay and real statement figures.","Separate needs, wants and future goals so trade-offs are visible.","Keep a modest personal allowance to protect the plan.","Review weekly and rebalance flexible categories instead of quitting."],
-"faqs":[
-{"q":"How long does it take to set up a first budget?","a":"Gathering statements and listing income and bills usually takes under an hour. The first version will be rough, and that is fine, because each weekly review makes the next month more accurate."},
-{"q":"What if my income changes every month?","a":"Budget essentials from a cautious, low month. When extra income arrives, assign it deliberately to savings, debt or a planned purchase rather than letting it drift into everyday spending."},
-{"q":"Should I use an app or a spreadsheet?","a":"Use whichever you will actually open each week. The tool matters far less than honest figures, clear categories and a regular review habit."}
-],
-"calculator":"budget",
-"image_query":"monthly budget notebook",
-"image_alt":"A person writing a monthly budget in a notebook beside a calculator and bank statements"
-},
-{
-"slug":"the-50-30-20-budget-rule-explained-with-examples",
-"title":"The 50/30/20 Budget Rule Explained With Examples",
-"category":"Budgeting",
-"summary":"The 50/30/20 rule splits take-home pay into needs, wants and savings. See how the percentages work, where they strain, and how to adapt them.",
-"keyword":"50/30/20 budget rule",
-"intro":"The 50/30/20 rule is a starting framework, not a law of personal finance. It suggests directing roughly half of take-home pay to needs, thirty percent to wants, and twenty percent to saving and extra debt repayment, giving beginners a quick way to judge whether spending is broadly balanced.\n\nIts strength is simplicity: three buckets, easy percentages, no detailed tracking required. Its weakness is that housing costs and incomes vary enormously, so the split may be unrealistic in an expensive city or unnecessarily loose for a high earner. Treat it as a diagnostic, then adjust.",
-"sections":[
-{"h2":"What counts as a need","body":"Needs are expenses you cannot easily avoid: rent or mortgage, basic groceries, utilities, essential transport, insurance, childcare needed for work, and minimum payments on debts. The test is whether cutting the cost would affect your ability to live, work or meet legal obligations.\n\nBorderline items need honest labelling. A basic phone plan is a need; the premium handset upgrade is a want. Groceries are a need; the expensive ready meals inside the trolley are partly a want. Splitting items this way keeps the percentages meaningful instead of flattering."},
-{"h2":"What counts as a want","body":"Wants cover the choices that make life enjoyable: restaurants, streaming services, holidays, hobbies, new clothes beyond basics, and upgrades of any kind. Putting a ceiling on this bucket is what stops lifestyle spending from quietly consuming money meant for the future.\n\nThirty percent is a generous allowance for many households, and that is deliberate. A framework that bans enjoyment tends to be abandoned. If your wants sit well below the ceiling, the spare room can move to savings rather than being spent just because the rule permits it."},
-{"h2":"The twenty percent for future you","body":"The final bucket combines saving and debt repayment above the minimums. Emergency funds, retirement contributions, house deposits and extra payments on expensive debt all live here. Minimum debt payments belong in needs, because they are obligations; anything extra is a choice to improve your future position.\n\nIf twenty percent is impossible right now, start with what is possible and grow it. Moving from two percent to five, then ten, builds the habit and the balance. A smaller percentage sustained for years beats an ambitious one abandoned by February."},
-{"h2":"When the percentages do not fit","body":"In high-rent areas, needs may take sixty or seventy percent of income through no fault of budgeting. The useful response is to protect some saving, trim wants to fit what remains, and look at the big structural costs over time, such as housing, transport or income itself.\n\nOn a high income, the opposite applies: needs might be thirty percent, and spending a full thirty on wants could be wasteful. Adapt the ratio to your circumstances, for example 40/20/40, while keeping the core idea: essentials controlled, enjoyment capped, future funded first."}
-],
-"example":{"title":"Applying the rule to 3,000 a month","body":"With take-home pay of 3,000, the rule suggests 1,500 for needs (50 percent), 900 for wants (30 percent) and 600 for saving and extra debt payments (20 percent). Suppose actual needs are 1,800, which is 60 percent. That leaves 1,200 for the other two buckets. A realistic adaptation might be wants 600 (20 percent) and saving 600 (20 percent), keeping the future bucket intact while acknowledging higher housing costs. The percentages reveal the pressure point instead of hiding it."},
-"mistakes":["Applying percentages to gross pay instead of take-home pay.","Labelling every regular expense a need to make the ratio look fine.","Treating the wants ceiling as a target to spend up to.","Giving up entirely when housing costs push needs above fifty percent."],
-"takeaways":["Split take-home pay into needs, wants and future goals as a first check.","Label borderline spending honestly or the percentages mislead.","Protect some saving even when the ideal split is out of reach.","Adapt the ratio to your housing costs and income level."],
-"faqs":[
-{"q":"Is the 50/30/20 rule suitable for everyone?","a":"It is a useful starting point, but housing costs, family size and income level can make the exact split unrealistic. Use it to spot imbalance, then set percentages that fit your situation."},
-{"q":"Do pension contributions count in the twenty percent?","a":"Yes, retirement saving is part of the future bucket. If contributions come out of pay before it reaches you, decide whether to include them in both income and saving so the maths stays consistent."},
-{"q":"What if my needs are seventy percent of income?","a":"Trim wants, keep a small saving habit, and focus on structural changes over time, such as cheaper housing, lower transport costs or higher income. The framework still helps you see the trade-off clearly."}
-],
-"calculator":"budget",
-"image_query":"budget percentages chart",
-"image_alt":"A simple chart showing income split into needs, wants and savings portions"
-},
-{
-"slug":"zero-based-budgeting-for-beginners",
-"title":"Zero-Based Budgeting for Beginners",
-"category":"Budgeting",
-"summary":"Zero-based budgeting assigns every unit of income a purpose so income minus allocations equals zero. Learn the steps, benefits and common pitfalls.",
-"keyword":"zero-based budgeting",
-"intro":"Zero-based budgeting sounds severe, but the name describes arithmetic, not deprivation. You plan where every unit of income will go, including saving and investing, until income minus allocations equals zero. Nothing is left to drift, and nothing is spent by accident.\n\nFor people who reach month end wondering where the money went, this method is clarifying. It forces choices in advance, while you are calm, rather than at the checkout. The trade-off is effort: it needs more detail than a percentage rule, especially in the first few months. No specialist software is required to begin.",
-"sections":[
-{"h2":"List income and every planned outflow","body":"Start with the income you expect this month, using take-home figures and realistic estimates for variable pay. Then list all outflows: fixed bills, variable spending such as groceries and fuel, debt payments, saving, investing, giving and irregular costs you are setting money aside for.\n\nIrregular costs are where beginners stumble. Annual insurance, car servicing, birthdays and holidays should appear as monthly allocations, even though the bill lands later. Dividing a known yearly cost by twelve turns a nasty surprise into a manageable line item."},
-{"h2":"Assign until the remainder is zero","body":"Subtract allocations from income. If money remains, give it a deliberate job: extra debt payment, a savings goal, or a larger personal allowance. If the result is negative, you have planned to spend more than you earn, and something must shrink before the month begins.\n\nThis moment of truth is the method's real value. Overspending is confronted on paper, where adjusting is painless, instead of on a credit card statement. Prioritise essentials and minimum payments first, then fund goals, then wants with whatever is genuinely left."},
-{"h2":"Track and move money during the month","body":"A zero-based plan is not frozen. When one category overspends, you move money from another category to cover it, keeping the overall total at zero. Overspent on groceries? Reduce eating out. This keeps small slips from becoming new debt.\n\nTracking can be simple: a notes app, a spreadsheet, or budgeting software linked to your accounts. Record spending at least weekly. The more often you look, the smaller the corrections needed, and the less the plan feels like a restriction imposed from outside."},
-{"h2":"Rebuild the budget each month","body":"Unlike a fixed template, zero-based budgeting starts fresh monthly, because no two months are identical. December has gifts, summer has travel, some months carry annual bills. Building each month around its real events keeps the plan believable.\n\nKeep a template of regular items to copy across, then adjust amounts and add one-offs. After a few cycles you will know your true grocery figure, your real transport cost, and which categories always need more room. Accuracy compounds quickly."}
-],
-"example":{"title":"Zeroing out a 2,750 month","body":"Take-home pay is 2,750. Allocations: rent 950, utilities 150, groceries 380, transport 120, insurance 90, phone 35, minimum card payment 60, eating out 140, personal spending 150, subscriptions 30, gifts sinking fund 45, emergency saving 300 and extra debt payment 300. Adding them: 950 + 150 + 380 + 120 + 90 + 35 + 60 + 140 + 150 + 30 + 45 + 300 + 300 = 2,750. Income minus allocations equals zero, and saving is inside the plan, not an afterthought."},
-"mistakes":["Forgetting irregular bills, so the plan breaks when they arrive.","Allocating money you hope to earn rather than income you expect.","Refusing to move money between categories when life changes.","Making the plan so tight that one surprise destroys motivation."],
-"takeaways":["Assign every unit of income, including saving, until the remainder is zero.","Spread annual and irregular costs across twelve monthly allocations.","Cover overspends by moving money from another category, not by borrowing.","Rebuild the plan monthly around that month's real events."],
-"faqs":[
-{"q":"Does zero-based mean spending everything?","a":"No. Saving, investing and extra debt payments are allocations, so a zero remainder simply means every unit has a planned purpose, not that it was consumed."},
-{"q":"How is this different from the 50/30/20 rule?","a":"The percentage rule gives broad buckets, while zero-based budgeting plans each category in detail. Many people start with percentages, then move to zero-based planning for tighter control."},
-{"q":"What if my income is irregular?","a":"Budget essentials from a cautious base figure, then assign extra income when it arrives, following a priority list you set in advance, such as topping up savings before extra spending."}
-],
-"calculator":"budget",
-"image_query":"planning budget spreadsheet",
-"image_alt":"A spreadsheet on a laptop allocating monthly income across spending categories"
-},
-{
-"slug":"how-to-track-daily-expenses-without-burning-out",
-"title":"How to Track Daily Expenses Without Burning Out",
-"category":"Budgeting",
-"summary":"Track daily expenses in minutes a day: pick one capture method, use few categories, review weekly, and stop chasing perfection that kills the habit.",
-"keyword":"how to track daily expenses",
-"intro":"Expense tracking fails when it becomes a second job. Recording every coffee in a complex app, reconciling receipts nightly and agonising over miscategorised purchases is a recipe for quitting within weeks, usually just before the data would have become useful.\n\nA lighter system works better: capture spending quickly, use a handful of categories, and review patterns weekly rather than judging each purchase. The aim is awareness that changes behaviour, not accounting perfection. This guide shows how to build that sustainable version. Small habits, repeated daily, beat occasional heroic efforts every time.",
-"sections":[
-{"h2":"Choose one capture method and stick to it","body":"Pick the method with the least friction for you: your banking app's transaction list, a simple notes file, a spreadsheet, or a budgeting app. One method, used consistently, beats three half-used systems. If your bank already categorises spending, you may only need to review and correct labels.\n\nCash is the usual blind spot. Either note cash purchases the same day, or give yourself a fixed cash allowance and record the withdrawal as personal spending. Both approaches keep the totals honest without tracking every coin."},
-{"h2":"Use few, meaningful categories","body":"Eight to twelve categories are plenty for most households: housing, utilities, groceries, eating out, transport, health, personal, entertainment, subscriptions, debt, saving and other. Too many categories slow down recording and split spending into fragments too small to act on.\n\nCategories should match decisions you can actually make. If you never plan to change your utilities, one combined line is fine. If eating out is the leak, give it its own category so the weekly total is impossible to ignore."},
-{"h2":"Make it a two-minute daily habit","body":"Attach tracking to an existing routine: after dinner, on the commute, or with morning coffee. Glance at the day's transactions, fix any wrong categories, and note anything unusual. Two minutes daily prevents the dreaded Sunday catch-up session with forty mystery transactions.\n\nMissed a day or a week? Just resume from today. Reconstructing old spending from memory produces fiction and frustration. A small gap in the data matters far less than keeping the habit alive for months."},
-{"h2":"Review weekly for patterns, not blame","body":"Once a week, look at category totals against your budget. Ask three questions: where did money go that surprised me, which spending gave real value, and what one change would help next week? Small, specific adjustments beat grand resolutions.\n\nWatch for subscriptions and small recurring charges during this review. They are easy to forget and add up quietly. Cancelling one unused service is a permanent saving that requires no ongoing willpower, which makes it the best kind of cut."}
-],
-"example":{"title":"What a week of tracking reveals","body":"Suppose your eating-out budget is 160 a month, roughly 40 a week. Tracking shows Monday lunch 12, Wednesday coffee and pastry 7, Thursday takeaway 18 and Saturday brunch 24, totalling 61 for the week. That pace means about 244 a month, which is 84 over budget. The fix need not be total abstinence: packing lunch twice a week might save 24 weekly, bringing spending near 37 a week and back inside the limit, while keeping the Saturday brunch you actually enjoy."},
-"mistakes":["Creating dozens of categories that make recording slow and tedious.","Trying to reconstruct weeks of missed spending from memory.","Tracking only card payments while cash spending stays invisible.","Reviewing purchases to feel guilty rather than to spot patterns."],
-"takeaways":["One low-friction capture method, used daily, beats a complex system.","Keep categories few and tied to decisions you can change.","Two minutes a day prevents overwhelming catch-up sessions.","Weekly reviews should produce one small, specific adjustment."],
-"faqs":[
-{"q":"Do I need to track every small purchase?","a":"Small purchases matter in aggregate, which is exactly why quick capture helps. Let your bank feed record them automatically and spend your effort on weekly pattern review instead."},
-{"q":"How long should I track before it becomes useful?","a":"Even two to four weeks reveals your main leaks and realistic category amounts. Many people track closely for a few months, then relax to weekly reviews once spending stabilises."},
-{"q":"What if tracking makes me anxious about money?","a":"Focus reviews on totals and trends rather than individual purchases, and set a fixed short time for it. If anxiety is severe, consider speaking with a qualified financial counsellor or adviser in your country."}
-],
-"calculator":"budget",
-"image_query":"tracking expenses phone",
-"image_alt":"A person checking daily spending transactions on a phone at a kitchen table"
-}
-,
-{
-"slug":"how-to-start-saving-money-on-any-income",
-"title":"How to Start Saving Money on Any Income",
-"category":"Saving",
-"summary":"Start saving on any income: open a separate account, automate a small payday transfer, plug one spending leak, and raise the amount as habits form.",
-"keyword":"how to start saving money",
-"intro":"Saving rarely begins with a large sum. It begins with a system that moves a small amount out of reach before everyday spending absorbs it. People on modest incomes often assume saving is for later, when pay rises, yet expenses tend to rise alongside income unless a saving habit already exists.\n\nThis guide focuses on the first steps that work at almost any income level: separating savings from spending money, automating the transfer, finding one leak to redirect, and increasing the amount gradually. The early goal is consistency, because consistency is what turns small deposits into a real cushion.",
-"sections":[
-{"h2":"Open a separate place for savings","body":"Money sitting in your everyday account gets spent, because it looks available. A separate savings account, ideally one you do not check daily, creates a useful pause before you dip in. Many banks let you open one in minutes and label it with a goal, which makes the purpose visible.\n\nCheck the basics before choosing: any fees, withdrawal limits, and whether the interest rate is variable. For a starter emergency fund, easy access and no fees matter more than squeezing out a slightly higher rate with restrictive conditions."},
-{"h2":"Automate a small payday transfer","body":"Set an automatic transfer for the day after payday, starting with an amount so small it feels almost trivial. A modest fixed sum that always succeeds builds confidence and a balance. Waiting to save what is left at month end usually means saving nothing, because spending expands to fill the account.\n\nIf income varies, automate a small base amount and add manual top-ups in good months. The automation is the floor that protects the habit when motivation dips or the month gets busy."},
-{"h2":"Find one leak and redirect it","body":"Review recent statements for spending you barely value: unused subscriptions, duplicate services, convenience purchases that became daily habits. Pick one leak and redirect exactly that amount into savings. Framing it as a swap, rather than a sacrifice, makes the change stick.\n\nAvoid cutting everything at once. Austerity drives usually collapse and trigger rebound spending. One leak this month, another next month, produces a growing saving rate that feels manageable because each step was chosen deliberately."},
-{"h2":"Raise the amount on a schedule","body":"Every few months, or whenever income rises, increase the automatic transfer by a small step. Directing part of any pay rise straight to savings means your lifestyle improves while your saving rate improves faster, a combination that prevents the common trap of earning more but saving the same.\n\nCelebrate milestones along the way: first hundred, first month of essentials, first thousand. Visible progress is motivating, and naming the next target keeps the system pointed at something concrete rather than saving for its own sake."}
-],
-"example":{"title":"From small transfers to a starter cushion","body":"Suppose you automate 40 every payday, paid twice a month, which is 80 a month. You also cancel two unused subscriptions costing 12 and 9, redirecting 21 a month, for a total of 101 a month. After six months you have saved 101 x 6 = 606, before any interest. If you then raise the payday transfer from 40 to 55, monthly saving becomes 110 + 21 = 131. The next six months add 786, taking the balance to 1,392 within a year, from amounts that once felt too small to matter."},
-"mistakes":["Waiting for a pay rise before starting, while expenses rise with income.","Keeping savings in the everyday account where it looks spendable.","Saving only what is left at month end, which is usually nothing.","Cutting all enjoyment at once and rebounding within weeks."],
-"takeaways":["Separate savings from spending money to reduce casual dipping.","Automate a small payday transfer and treat it as a floor.","Redirect one spending leak at a time into savings.","Increase the transfer whenever income rises."],
-"faqs":[
-{"q":"How much should a beginner save each month?","a":"Start with an amount you can sustain every month without fail, even if it is small. Consistency first, then raise the amount gradually as the habit and your income allow."},
-{"q":"Should I save or pay off debt first?","a":"Many people build a small starter emergency cushion first, then focus extra money on expensive debt, so an unexpected bill does not push them back onto a credit card. The right balance depends on your debts and job security."},
-{"q":"Where should I keep starter savings?","a":"An accessible savings account with no fees suits an emergency fund. Keep it separate from daily spending, and check withdrawal conditions before opening."}
-],
-"calculator":"savings",
-"image_query":"saving money jar",
-"image_alt":"Coins being added to a savings jar on a desk at home"
-},
-{
-"slug":"how-much-should-you-keep-in-an-emergency-fund",
-"title":"How Much Should You Keep in an Emergency Fund",
-"category":"Saving",
-"summary":"Work out your emergency fund target from essential monthly costs, job stability and dependants, then build it in stages you can actually sustain.",
-"keyword":"how much emergency fund",
-"intro":"An emergency fund is money set aside for genuine shocks: job loss, urgent repairs, a broken appliance, or a medical bill. Its job is to stop a bad week becoming expensive debt. The right size depends on your essential spending, how secure your income is, and who relies on you.\n\nGeneric advice often quotes a range of months of expenses, which is a reasonable starting point but not a personal answer. This guide shows how to calculate your own target from essential costs, then build towards it in stages so the goal feels achievable rather than overwhelming.",
-"sections":[
-{"h2":"Calculate one month of essentials","body":"Add up only the costs you must cover even with no income: housing, basic food, utilities, transport, insurance, minimum debt payments and essential childcare. Leave out holidays, eating out and subscriptions you could pause. This lean monthly figure is the unit your fund is built from.\n\nBe realistic rather than heroic. If cutting to the bone would be miserable and unsustainable for months, include a modest amount for basic comforts. A fund sized for a life you could actually live during a crisis is more protective than a theoretical minimum."},
-{"h2":"Choose how many months to cover","body":"A common framework is three to six months of essentials, adjusted for your situation. A single earner with dependants, variable income or a specialised job that takes time to replace leans towards the higher end or beyond. Two stable incomes in different industries can justify the lower end.\n\nAlso consider other safety nets and risks: notice periods, sick pay, insurance cover, an ageing car, or a home that may need repairs. The fund covers gaps those protections miss, so weaker cover elsewhere argues for a larger cushion."},
-{"h2":"Build in stages","body":"A full target can look daunting, so stage it. First aim for a starter cushion that covers a typical surprise bill, then one month of essentials, then your full target. Each stage reduces the chance of borrowing, so progress helps long before the final number is reached.\n\nAutomate transfers on payday and send windfalls, such as refunds or bonuses, partly to the fund. If you dip into it for a real emergency, rebuild it as the next priority before resuming other goals. Using the fund for its purpose is success, not failure."},
-{"h2":"Keep it accessible but separate","body":"Emergency money should be reachable within a day or two, without penalties or market risk. That points to an instant-access savings account rather than investments, whose value can fall exactly when you need to sell. Accept that this money prioritises safety and access over growth.\n\nKeep it separate from everyday spending so it is not quietly absorbed, and review the target once a year or after major life changes. A new child, a move, or a change from employment to self-employment all alter the right number."}
-],
-"example":{"title":"Sizing a fund from essential costs","body":"Suppose essential monthly costs are: rent 950, food 350, utilities 160, transport 110, insurance 80 and minimum debt payments 70. The total is 950 + 350 + 160 + 110 + 80 + 70 = 1,720 a month. A three-month fund is 1,720 x 3 = 5,160, while six months is 10,320. If this household has one variable income, aiming first for a 1,000 starter cushion, then 1,720, then building towards 5,160 and beyond gives clear stages. Saving 215 a month reaches 5,160 in 24 months, ignoring interest."},
-"mistakes":["Sizing the fund from total spending including luxuries, making the target feel impossible.","Investing emergency money where its value can fall when it is needed.","Treating the fund as a holiday or sale-shopping pot.","Never reviewing the target after income or family changes."],
-"takeaways":["Base the target on essential monthly costs, not total spending.","Adjust months of cover for job security, dependants and other safety nets.","Build in stages: starter cushion, one month, then full target.","Keep the fund accessible, separate and reviewed yearly."],
-"faqs":[
-{"q":"Is three months of expenses enough?","a":"It can be, for households with stable dual incomes and good insurance. Single earners, variable incomes or specialised roles often need more. Use your circumstances, not a slogan, to decide."},
-{"q":"Should I clear debt before building an emergency fund?","a":"A small starter cushion usually comes first, so surprises do not create new card debt. After that, many people prioritise expensive debt while keeping the cushion intact, then complete the fund."},
-{"q":"What counts as an emergency?","a":"Unexpected, necessary and urgent costs: job loss, essential repairs, urgent medical or vet bills. Planned expenses like holidays or annual insurance belong in separate savings pots."}
-],
-"calculator":"emergency",
-"image_query":"emergency fund savings",
-"image_alt":"A labelled savings envelope and calculator representing an emergency fund"
-},
-{
-"slug":"how-to-save-for-a-house-deposit-step-by-step",
-"title":"How to Save for a House Deposit Step by Step",
-"category":"Saving",
-"summary":"Save for a house deposit step by step: estimate the full upfront cost, set a monthly target, cut with purpose, and protect the fund until purchase.",
-"keyword":"how to save for a house deposit",
-"intro":"Saving a house deposit is usually the largest savings goal people set before buying, and it can feel abstract until it becomes a monthly number with a date attached. The deposit is also only part of the upfront cost, so planning for the full amount prevents a painful shortfall near the finish line.\n\nRules, taxes, lender requirements and any government schemes differ by country and change over time, so check current local rules before relying on them. The saving method itself is universal: define the target, work backwards to a monthly amount, and protect the fund while you build it.",
-"sections":[
-{"h2":"Estimate the full upfront cost","body":"Start with the deposit itself, which is a percentage of the property price, with the percentage affecting the mortgage deals available to you. Then add the other upfront costs that apply where you live, such as legal fees, valuation or survey costs, moving expenses and any purchase taxes.\n\nResearch typical prices for the type of home and area you want, using current listings rather than memory. A target based on real prices, plus a buffer for costs rising while you save, keeps the plan honest. Update the estimate yearly as prices and rules change."},
-{"h2":"Work backwards to a monthly amount","body":"Subtract what you have already saved from the target, then divide by the number of months until you hope to buy. That monthly figure tells you whether the timeline is realistic. If it is not, you have three levers: save more per month, extend the timeline, or adjust the property target.\n\nAutomate the transfer on payday into a dedicated account so the deposit is funded before spending begins. Treat it like rent you pay to your future home. If income is variable, automate a base amount and add top-ups in stronger months."},
-{"h2":"Find the money with targeted cuts","body":"Large goals justify looking at large costs: housing, transport and food usually dominate spending. A cheaper rental for a defined period, selling a car you rarely use, or cooking more at home can free far more than skipping small treats, though small leaks are worth plugging too.\n\nTemporary income boosts help as well: overtime, freelance work, selling unused items, or directing bonuses and refunds straight to the deposit. Give the sacrifice an end date and a purpose, because saving with a visible reason is easier to sustain than saving from vague guilt."},
-{"h2":"Protect the fund and prepare for lenders","body":"Deposit money needed within a few years generally belongs in accessible savings rather than volatile investments, because a market fall just before buying could shrink the deposit at the worst moment. Compare accounts on access, fees and any conditions, and check local deposit protection rules.\n\nLenders also look beyond the deposit: stable income, manageable debts and a record of paying bills on time all matter, and requirements vary by country and lender. Keeping clean bank statements, avoiding new debt before applying, and holding some emergency savings after purchase all strengthen your position."}
-],
-"example":{"title":"Turning a deposit target into monthly saving","body":"Suppose you aim for a home priced at 250,000 and want a 10 percent deposit, which is 25,000. Add an estimated 5,000 for legal, survey, moving and other upfront costs, giving a target of 30,000. You already have 6,000 saved, leaving 24,000. Over 36 months that is 24,000 / 36 = about 667 a month. If you can save 500 a month instead, the same gap takes 24,000 / 500 = 48 months. Seeing both timelines clearly lets you choose between saving harder, waiting longer or adjusting the target property."},
-"mistakes":["Saving for the deposit only and forgetting legal, survey and moving costs.","Keeping short-term deposit money in volatile investments.","Taking on new debt shortly before a mortgage application.","Setting a monthly amount from hope instead of dividing the gap by the timeline."],
-"takeaways":["Estimate deposit plus all upfront costs, with a buffer.","Divide the remaining gap by months to get a real monthly target.","Automate payday transfers into a dedicated account.","Protect the fund and keep finances lender-ready."],
-"faqs":[
-{"q":"How much deposit do I need?","a":"It depends on the property price, lender rules and schemes in your country, which change over time. Research current local requirements and remember that a larger deposit usually means borrowing less."},
-{"q":"Should I invest my deposit savings?","a":"Money needed within a few years is generally kept in accessible savings, because investments can fall in value just before you buy. Longer timelines involve different trade-offs and may warrant regulated advice."},
-{"q":"What if house prices rise while I save?","a":"Review your target yearly against real listings, keep a buffer in the plan, and adjust the monthly amount, timeline or property expectations as needed rather than abandoning the goal."}
-],
-"calculator":"savings",
-"image_query":"saving house deposit",
-"image_alt":"A model house beside stacked coins representing saving for a deposit"
-},
-{
-"slug":"automated-saving-pay-yourself-first-explained",
-"title":"Automated Saving: Pay Yourself First Explained",
-"category":"Saving",
-"summary":"Pay yourself first means automating savings on payday before spending starts. Learn how to set the amount, split goals, and avoid overdraft traps.",
-"keyword":"pay yourself first",
-"intro":"Pay yourself first flips the usual order of money management. Instead of spending through the month and saving whatever survives, you move money to savings as soon as income arrives, then live on the rest. The phrase treats your future self as a bill that gets paid before optional spending.\n\nAutomation is what makes the idea reliable. A scheduled transfer does not depend on motivation, memory or a good month. Set it up once, choose an amount that is sustainable, and the system quietly builds balances while your attention stays on daily life.",
-"sections":[
-{"h2":"Why the order matters","body":"Spending tends to expand to match the money visible in an account. When savings leave first, the remaining balance becomes the natural limit for the month, and choices adjust almost automatically. When saving is last, every purchase competes with an abstract future goal, and the purchase usually wins.\n\nThis is not about willpower or virtue. It is about designing the default so the helpful action happens without a fresh decision each payday. Defaults are powerful precisely because busy people follow them."},
-{"h2":"Set the amount and timing","body":"Schedule the transfer for payday or the day after, once income has cleared. Start with an amount you can maintain in an ordinary month, not your best month. A transfer that repeatedly triggers overdraft fees or gets reversed teaches you to distrust the system.\n\nIf income arrives in several payments, match smaller transfers to each one. If it varies, automate a safe base amount and add manual top-ups when a strong month lands. Review the amount every few months and nudge it upward as income or confidence grows."},
-{"h2":"Split savings by purpose","body":"Separate pots or accounts for emergency savings, planned bills, holidays and long-term goals make balances meaningful. A single lump invites double-counting, where the same money is mentally promised to three purposes. Labels turn saving into progress towards named outcomes.\n\nPrioritise in order: a starter emergency cushion, then expensive debt if you have it, then completing the emergency fund, then other goals. Splitting a small amount across too many pots at once can feel like no progress anywhere, so sequence the goals."},
-{"h2":"Avoid the common traps","body":"Keep a buffer in your everyday account so automated transfers and bill payments do not collide. Check that direct debits and the savings transfer are timed around actual pay dates, especially after bank holidays or pay schedule changes. A small buffer prevents fees that erase the benefit.\n\nAlso guard against the quiet reversal: transferring money back for routine spending. Occasional genuine emergencies are what the fund is for, but regular dipping means the amount is too high or spending needs attention. Reduce the transfer to a sustainable level rather than abandoning automation altogether."}
-],
-"example":{"title":"Paying yourself first on a monthly salary","body":"Suppose take-home pay is 2,800, arriving on the last working day of the month. You schedule transfers for the next day: 250 to emergency savings, 100 to a planned-bills pot and 150 as an extra debt payment, totalling 500 paid to your future self first. That leaves 2,300 for housing, bills and spending. Over twelve months the emergency pot alone grows by 250 x 12 = 3,000, before interest, without a single month-end decision. If a pay rise adds 120 a month, raising the emergency transfer to 320 keeps lifestyle and saving growing together."},
-"mistakes":["Scheduling transfers before income actually clears.","Choosing an amount that causes overdrafts or constant reversals.","Keeping one unlabelled pot promised to several goals at once.","Abandoning automation after one tight month instead of reducing the amount."],
-"takeaways":["Move savings on payday, then spend from what remains.","Start sustainable and raise the amount on a schedule.","Label pots by purpose and fund goals in priority order.","Keep a buffer so automation never triggers fees."],
-"faqs":[
-{"q":"How much should I pay myself first?","a":"An amount you can sustain in a normal month. Many people start small and increase gradually, directing part of every pay rise to savings before lifestyle absorbs it."},
-{"q":"What if I am paid irregularly?","a":"Automate a safe base transfer and top up manually in stronger months, or transfer a set percentage each time income arrives if your bank supports it."},
-{"q":"Is paying yourself first the same as budgeting?","a":"It is one part of a budget: the decision to fund savings before optional spending. You still need to cover essentials and keep spending within the remainder."}
-],
-"calculator":"savings",
-"image_query":"automatic savings transfer",
-"image_alt":"A phone showing a scheduled savings transfer on payday"
-}
-,
-{
-"slug":"debt-snowball-vs-debt-avalanche-which-saves-more",
-"title":"Debt Snowball vs Debt Avalanche: Which Saves More",
-"category":"Debt",
-"summary":"Debt snowball clears smallest balances first for momentum; avalanche targets highest interest to save money. Compare both with a worked example.",
-"keyword":"debt snowball vs avalanche",
-"intro":"When you owe money in several places, the order you attack the debts changes both the cost and the experience. The debt snowball clears the smallest balance first for quick wins. The debt avalanche targets the highest interest rate first to minimise total interest paid.\n\nBoth methods share the same foundation: pay at least the minimum on every debt, then throw every spare unit at one target debt at a time. They differ only in how that target is chosen, and the best choice depends on whether motivation or pure maths is your bigger risk.",
-"sections":[
-{"h2":"How the snowball method works","body":"List debts from smallest balance to largest, ignoring interest rates. Pay minimums on all, then put extra money towards the smallest until it is gone. The payment freed by clearing it rolls into the next smallest, so the amount aimed at each debt grows like a snowball.\n\nThe appeal is psychological and practical. Early victories arrive quickly, the number of bills shrinks, and cash flow improves sooner. For people who have repeatedly started and stopped repayment plans, visible progress can be the difference between finishing and quitting."},
-{"h2":"How the avalanche method works","body":"List debts from highest interest rate to lowest, ignoring balance size. Pay minimums on all, then direct extra money at the most expensive debt first. Once it is cleared, roll its payment into the next highest rate, and continue down the list.\n\nMathematically, this is the cheapest route, because every extra unit removes balance that would have generated the most interest. The drawback is that the first debt cleared may take a long time if the highest-rate balance is also large, so encouragement arrives slowly."},
-{"h2":"Comparing cost and motivation","body":"The avalanche always costs the same or less in interest than the snowball, assuming the same total payments. How much less depends on the rates and balances involved. When rates are similar, the difference may be small, and the snowball's momentum can be worth more than the modest extra interest.\n\nWhen one debt carries a far higher rate than the others, the avalanche advantage grows and deserves serious weight. A hybrid is also possible: clear one tiny balance for momentum, then switch to highest-rate order for the rest."},
-{"h2":"Choosing and sticking to a method","body":"Be honest about your history. If past plans died from discouragement, choose the snowball and protect the streak. If you are motivated by efficiency and can wait for the first win, choose the avalanche and bank the interest saving. Either method beats spreading extra payments thinly across every debt.\n\nWhichever you pick, automate minimums so nothing is missed, keep a small emergency cushion so surprises do not add new debt, and avoid using cleared cards again. The method matters less than sustained extra payments month after month."}
-],
-"example":{"title":"Same debts, two different orders","body":"Suppose you owe: a store card balance of 400 at 24 percent annual interest, a credit card balance of 2,000 at 19 percent, and a personal loan of 3,500 at 9 percent. The snowball order is store card, credit card, loan, clearing the first debt quickly. The avalanche order is also store card first here, because it has both the smallest balance and highest rate, then credit card, then loan. Now change the store card rate to 12 percent: snowball still clears it first for momentum, while avalanche targets the 19 percent credit card first and saves more interest, because extra payments remove the most expensive balance sooner."},
-"mistakes":["Spreading extra payments evenly so no debt clears for a long time.","Missing minimums on non-target debts and incurring fees.","Using a cleared card again and rebuilding the balance.","Choosing a method on maths alone when motivation is the real risk."],
-"takeaways":["Both methods pay minimums on everything and focus extra money on one debt.","Snowball clears smallest balances first for momentum and simpler cash flow.","Avalanche clears highest rates first and minimises interest cost.","The best method is the one you will sustain to the end."],
-"faqs":[
-{"q":"Which method saves more money?","a":"The avalanche, because extra payments attack the highest interest rate first. The size of the saving depends on your rates and balances, and is small when rates are similar."},
-{"q":"Can I combine the two methods?","a":"Yes. Many people clear one small balance first for encouragement, then switch to highest-rate order. What matters is focusing extra payments rather than scattering them."},
-{"q":"Should I save while repaying debt?","a":"A small emergency cushion helps prevent new borrowing when surprises hit. After that, expensive debt usually deserves priority because its interest cost is certain, unlike investment returns."}
-],
-"calculator":"debt",
-"image_query":"paying off debt",
-"image_alt":"A person reviewing credit card statements and a debt repayment plan"
-},
-{
-"slug":"how-to-pay-off-credit-card-debt-faster",
-"title":"How to Pay Off Credit Card Debt Faster",
-"category":"Debt",
-"summary":"Pay off credit card debt faster: stop new charges, pay more than the minimum, target the costliest balance, and automate payments to avoid fees.",
-"keyword":"how to pay off credit card debt",
-"intro":"Credit card debt is expensive because interest compounds on a balance that minimum payments shrink only slowly. Paying just the minimum can stretch repayment over many years, with a large share of each payment swallowed by interest rather than reducing what you owe.\n\nPaying it off faster is mostly about redirecting money and stopping the balance growing again. This guide covers the practical steps: halting new charges, finding extra payment room, choosing which card to target, and using automation and lender conversations carefully. None of this requires a windfall, only a plan you repeat monthly.",
-"sections":[
-{"h2":"Stop the balance growing","body":"Pause new spending on the cards you are repaying. Remove stored card details from online shops, and consider leaving physical cards at home. Every new purchase adds to a balance that is already accruing interest, undermining the extra payments you are making.\n\nSwitch everyday spending to a debit card or cash allowance tied to your budget. This also reveals whether your income truly covers your lifestyle. If it does not, the budget itself needs work, or the card balance will rebuild as soon as it clears."},
-{"h2":"Pay more than the minimum, on time","body":"The minimum payment is designed to keep the account in good standing, not to clear it quickly. Set a fixed monthly payment above the minimum and keep it at that level as the balance falls, rather than letting the payment shrink with the minimum. A fixed amount accelerates payoff noticeably.\n\nAutomate at least the minimum, ideally your full fixed amount, so a forgotten due date never triggers late fees or penalty rates where they apply. Paying earlier in the cycle can also reduce the balance on which interest is calculated, depending on how your issuer computes it."},
-{"h2":"Target the most expensive balance","body":"If you have several cards, list balances and interest rates. Direct extra money to the highest-rate card first to cut interest fastest, or to the smallest balance if quick wins keep you going. Pay minimums on the rest either way, and roll freed payments into the next target.\n\nCheck statements for fees and charges you can eliminate, and review whether any promotional rate is about to expire. Knowing expiry dates prevents a sudden jump in interest on a balance you thought was cheap."},
-{"h2":"Find extra money and consider your options","body":"Look for payment fuel in your budget: cancelled subscriptions, reduced flexible spending, selling unused items, or temporary extra income. Even modest additions, sustained monthly, shorten the payoff timeline and reduce total interest because the balance falls sooner.\n\nSome people consider balance transfer offers or consolidation loans. These can help if the new rate is genuinely lower after fees, the term is sensible, and spending habits have changed. Read terms carefully, note when promotional rates end, and be wary of turning unsecured debt into debt secured on your home."}
-],
-"example":{"title":"Why a fixed payment beats the minimum","body":"Suppose a card balance is 3,000 with interest charged at 2 percent of the balance each month for illustration. In the first month interest is about 60. A minimum payment of 75 would reduce the balance by only about 15 after interest, so progress is painfully slow. A fixed payment of 200 reduces the balance by about 140 in that first month, and as the balance falls, more of each 200 goes to principal and less to interest. Keeping the payment fixed, rather than letting it shrink, is what pulls the payoff date dramatically closer."},
-"mistakes":["Continuing to spend on the card while trying to repay it.","Paying only the minimum and letting the payment shrink each month.","Missing due dates and adding late fees to the balance.","Transferring balances without checking fees and promotional end dates."],
-"takeaways":["Stop new charges so extra payments actually reduce the balance.","Set a fixed payment above the minimum and automate it.","Target the highest-rate or smallest balance, with minimums on the rest.","Treat transfers and consolidation as tools that need careful terms checking."],
-"faqs":[
-{"q":"How much extra should I pay each month?","a":"As much as your budget can sustain without missing essentials or other minimums. Even a modest fixed increase, kept constant as the balance falls, shortens repayment significantly."},
-{"q":"Should I close cards once they are cleared?","a":"That depends on your habits and how credit scoring works in your country. If a card tempts you back into debt, removing access matters more than any scoring consideration."},
-{"q":"What if I cannot afford the minimums?","a":"Contact your lenders promptly and seek free, reputable debt advice in your country. Options may exist, and early contact usually gives you more of them than silence does."}
-],
-"calculator":"debt",
-"image_query":"credit card debt",
-"image_alt":"Credit cards and a calculator on a table with a repayment notebook"
-},
-{
-"slug":"what-is-debt-to-income-ratio-and-why-lenders-care",
-"title":"What Is Debt-to-Income Ratio and Why Lenders Care",
-"category":"Debt",
-"summary":"Debt-to-income ratio compares monthly debt payments with gross income. Learn how to calculate yours, what lenders infer, and how to improve it.",
-"keyword":"debt-to-income ratio",
-"intro":"Your debt-to-income ratio, often shortened to DTI, compares your monthly debt payments with your gross monthly income. Lenders use it as a quick gauge of how much of your income is already committed, and therefore how much room you have to take on another payment safely.\n\nIt is not the only factor in a lending decision, and acceptable levels vary by lender, product and country. Still, understanding your own ratio helps you predict how an application may look and where improving it would help most. Knowing the number before you apply puts you in control.",
-"sections":[
-{"h2":"How the ratio is calculated","body":"Add up your required monthly debt payments: mortgage or rent in some calculations, car loans, personal loans, student loans, minimum credit card payments and similar obligations. Divide that total by your gross monthly income, meaning income before tax, then multiply by one hundred to get a percentage.\n\nDefinitions vary. Some lenders include housing costs in the numerator and some look at housing separately, and treatment of irregular income differs. When comparing your figure with a lender's guidance, check which payments they count so you are comparing like with like."},
-{"h2":"What lenders infer from it","body":"A lower ratio suggests spare capacity: income comfortably covers existing commitments, leaving room for a new payment and for life's surprises. A higher ratio suggests strain, where one income dip or rate rise could make payments unmanageable, so lenders may decline, offer less, or charge more.\n\nDTI sits alongside credit history, employment stability, deposit size and the property or asset involved. A strong record elsewhere can offset a borderline ratio, and a low ratio does not guarantee approval if other factors raise concerns."},
-{"h2":"Front-end and back-end ratios","body":"In mortgage lending, two versions often appear. The front-end ratio looks at housing costs alone against income. The back-end ratio includes housing plus all other recurring debts, giving the fuller picture of total commitments.\n\nKnowing both helps you see whether housing itself is the pressure point or whether other debts are crowding the budget. That distinction tells you whether clearing a loan or choosing a cheaper property is the more effective lever before applying."},
-{"h2":"How to improve your ratio","body":"You can move the ratio from either side: reduce monthly debt payments or increase documented income. Clearing a small loan entirely removes its whole payment from the calculation, which can help more than partially reducing a larger balance whose payment stays the same.\n\nAvoid taking new finance shortly before a major application, since a new payment raises the ratio immediately. If income has risen, make sure it is documented in the way the lender requires. Give changes time to appear on statements and credit records before applying."}
-],
-"example":{"title":"Calculating a debt-to-income ratio","body":"Suppose gross monthly income is 4,000. Monthly debt payments are: housing 1,200, car loan 280, personal loan 150 and minimum card payments 90. Total payments are 1,200 + 280 + 150 + 90 = 1,720. The ratio is 1,720 / 4,000 = 0.43, or 43 percent. If the personal loan is cleared, payments fall to 1,570 and the ratio becomes 1,570 / 4,000 = about 39 percent. Clearing one modest loan moved the ratio by roughly four percentage points, because its entire payment left the calculation."},
-"mistakes":["Using take-home pay when the lender uses gross income, or the reverse.","Forgetting minimum card payments and small loans in the total.","Taking new finance just before a mortgage application.","Assuming a good ratio alone guarantees approval."],
-"takeaways":["DTI is monthly debt payments divided by gross monthly income.","Lenders read it as a measure of spare repayment capacity.","Housing-only and all-debt versions answer different questions.","Clearing a whole small loan can improve the ratio efficiently."],
-"faqs":[
-{"q":"What is a good debt-to-income ratio?","a":"Lower is generally stronger, but thresholds vary by lender, product and country. Check the specific lender's criteria rather than relying on a universal number."},
-{"q":"Does rent count in debt-to-income ratio?","a":"It depends on the lender and product. Some calculations include housing costs, others focus on debts. Confirm which payments are counted before comparing figures."},
-{"q":"How quickly can I improve my ratio?","a":"Clearing a loan removes its payment once records update, while income changes need documentation. Allow time for statements and credit records to reflect changes before applying."}
-],
-"calculator":"dti",
-"image_query":"loan application calculator",
-"image_alt":"A calculator and loan documents used to work out debt-to-income ratio"
-},
-{
-"slug":"how-to-manage-multiple-loans-without-missing-payments",
-"title":"How to Manage Multiple Loans Without Missing Payments",
-"category":"Debt",
-"summary":"Manage multiple loans without missing payments: list every debt, align due dates with payday, automate minimums, and keep a small buffer for surprises.",
-"keyword":"manage multiple loans",
-"intro":"Juggling several loans is less about complex finance and more about organisation. Missed payments usually happen because due dates scatter across the month, balances live in different apps, and no single view shows what is owed when. Fees and credit record damage follow small administrative slips.\n\nA simple system fixes most of this: one list of every debt, due dates aligned where possible, automated minimums, and a buffer so timing gaps do not cause failures. This guide sets out that system step by step. The system below takes under an hour to set up.",
-"sections":[
-{"h2":"Build one master list of debts","body":"Write down every loan and card: lender, balance, interest rate, minimum or fixed payment, due date and how it is paid. Include buy-now-pay-later plans and any informal debts you are committed to repaying. The list is your single source of truth, reviewed monthly.\n\nSeeing totals together often changes behaviour. Five manageable payments may add up to a large share of income, which clarifies why saving feels impossible and where extra repayment effort should go first."},
-{"h2":"Align due dates with your pay cycle","body":"Payments due just before payday are the ones that bounce. Many lenders will move a due date on request, sometimes once, so ask to shift payments to shortly after income arrives. Spreading a few payments across the month can also smooth cash flow if you are paid more than once.\n\nBuild a simple monthly calendar of outflows against pay dates. If a cluster of payments lands in one week, that week needs a higher account balance, and your budget should plan for it explicitly rather than hoping the money stretches."},
-{"h2":"Automate minimums, then add extra deliberately","body":"Set automatic payments for at least the minimum or fixed amount on every debt. Automation removes memory from the equation and protects your payment record during busy or difficult months. Keep enough buffer in the account so automated payments never fail for timing reasons.\n\nExtra repayments should be deliberate and targeted, usually at the highest-rate debt, rather than scattered. Check each loan's terms for early repayment charges before overpaying, since some products penalise paying ahead of schedule."},
-{"h2":"Review monthly and plan for changes","body":"Once a month, update balances, confirm every payment left the account, and note any rate changes or promotional periods ending. When a loan finishes, redirect its payment immediately to the next target or to savings, before lifestyle spending absorbs it.\n\nIf income drops or a payment becomes unaffordable, contact lenders early rather than missing payments silently. Many have hardship processes, and options are usually better before arrears accumulate. Free debt advice organisations in many countries can help you prioritise."}
-],
-"example":{"title":"Organising four payments around payday","body":"Suppose you are paid 2,600 on the last day of the month, and loan payments are: car loan 240 due on the 3rd, personal loan 160 due on the 12th, card minimum 70 due on the 20th and a second card minimum 45 due on the 27th. Total required payments are 240 + 160 + 70 + 45 = 515 a month. Automating all four minimums and keeping a 200 buffer in the account means a delayed payment or bank holiday does not cause a miss. When the 45 card clears, that 45 rolls into extra payment on the highest-rate remaining debt, keeping total outflow at 515 while debt falls faster."},
-"mistakes":["Relying on memory for scattered due dates.","Automating payments without a buffer, so timing gaps cause failures.","Overpaying a loan without checking early repayment charges.","Staying silent when a payment becomes unaffordable."],
-"takeaways":["One master list shows every balance, rate, payment and due date.","Align due dates with payday where lenders allow it.","Automate minimums and keep a cash buffer for timing gaps.","Redirect finished loan payments before spending absorbs them."],
-"faqs":[
-{"q":"Should I consolidate multiple loans into one?","a":"Consolidation can simplify payments and sometimes lower the rate, but check fees, total cost over the term and whether habits have changed. One payment is easier to manage only if the debt does not rebuild."},
-{"q":"What if two payments clash in the same week?","a":"Ask lenders about moving due dates, or hold a larger buffer for that week in your budget. A calendar view of outflows against pay dates makes clashes visible in advance."},
-{"q":"How do I prioritise extra repayments?","a":"Usually towards the highest interest rate to cut cost fastest, after checking early repayment charges. Smallest-balance-first is an alternative if quick wins keep you motivated."}
-],
-"calculator":"loan",
-"image_query":"loan payments calendar",
-"image_alt":"A calendar marked with loan payment due dates beside a calculator"
-}
-,
-{
-"slug":"what-is-a-credit-score-and-how-does-it-work",
-"title":"What Is a Credit Score and How Does It Work",
-"category":"Credit",
-"summary":"A credit score summarises how you have handled borrowing. Learn what influences it, why systems differ by country, and which habits matter most.",
-"keyword":"what is a credit score",
-"intro":"A credit score is a number that summarises information in your credit history to help lenders estimate how likely you are to repay borrowing on time. It is generated from records of accounts, payments, balances and applications, using models that differ between countries and between scoring companies.\n\nBecause systems differ by country, score ranges and labels are not comparable across borders, and a lender may use its own assessment alongside any score you see. What travels well everywhere is the underlying behaviour: borrow manageably, pay on time, and keep records accurate.",
-"sections":[
-{"h2":"Where the score comes from","body":"Credit reference agencies collect data reported by lenders and other organisations: accounts you hold, credit limits, balances, whether payments were on time, and formal records such as court judgments or insolvency where applicable. Scoring models turn that history into a number or band.\n\nYou may have different scores with different agencies, because they hold different data and use different models. Lenders also run their own checks, including affordability, so the score you see is an indicator rather than a verdict on any specific application."},
-{"h2":"What generally influences it","body":"Payment history is typically central: paying at least the minimum on time, every time, builds a reliable record, while missed or late payments weigh against you. How much of your available revolving credit you use, known as utilisation, also commonly matters.\n\nLength of credit history, the mix of account types, and how often you apply for new credit can all play a part, with weightings that vary by model and country. No single action transforms a score overnight; patterns over months are what models reward."},
-{"h2":"What a score does and does not do","body":"A stronger score can improve your chances of approval and access to better-priced borrowing, while a weaker one may mean declines, smaller limits or higher interest. Landlords, insurers and some employers may check credit information in certain countries, within local rules.\n\nA score does not measure income, savings or overall financial health. Someone can have a good score and still be overcommitted, which is why lenders also assess affordability. Treat the score as one signal among several, not a grade of your worth."},
-{"h2":"Habits that support a healthier score","body":"Pay every bill and minimum on time, ideally by automation. Keep card balances well below limits, avoid applying for several products in a short burst, and think carefully before closing long-held accounts, since history length can matter in some systems.\n\nCheck your credit reports for errors and dispute inaccuracies through the agency's process. Correcting a wrong missed payment or an account that is not yours can matter more than any clever trick, and checking is usually free or low cost depending on where you live."}
-],
-"example":{"title":"How everyday habits show up in a record","body":"Consider two borrowers with the same income. Borrower A pays every card minimum on time by direct debit, keeps balances around 300 on a combined limit of 3,000, which is 10 percent utilisation, and applies for credit rarely. Borrower B misses two payments in a year, keeps balances around 2,700 on the same 3,000 limit, which is 90 percent utilisation, and applies for three new cards in two months. Whatever the country or model, Borrower A's record signals lower risk, so lenders are likely to view applications more favourably and may offer better terms."},
-"mistakes":["Assuming a score from one country or agency applies everywhere.","Missing minimum payments while focusing on clearing balances.","Applying for several credit products in a short period.","Never checking reports, so errors go uncorrected."],
-"takeaways":["A credit score summarises borrowing history for lenders.","Systems, ranges and weightings differ by country and agency.","On-time payments and modest utilisation are core healthy habits.","Check reports and dispute errors through official channels."],
-"faqs":[
-{"q":"What is a good credit score?","a":"It depends on the country, agency and scale, so compare your score with the bands that agency publishes rather than numbers from another system. Lenders also apply their own criteria."},
-{"q":"Does checking my own score harm it?","a":"Checking your own report or score through an agency is generally not treated like a lender application. Rules vary, so use the agency's own service and read its guidance."},
-{"q":"How fast can a score improve?","a":"Gradually, as on-time payments accumulate and balances fall. Correcting errors can help sooner. Beware anyone promising a quick fix for a fee; the underlying record is what matters."}
-],
-"calculator":"dti",
-"image_query":"credit score report",
-"image_alt":"A credit report document with a score gauge on a desk"
-},
-{
-"slug":"credit-utilization-explained-the-30-percent-guideline",
-"title":"Credit Utilization Explained: The 30 Percent Guideline",
-"category":"Credit",
-"summary":"Credit utilization is the share of your card limits you use. Learn how it is calculated, why keeping it low helps, and how to reduce it in practice.",
-"keyword":"credit utilization",
-"intro":"Credit utilization measures how much of your available revolving credit, mainly credit cards, you are currently using. If your combined limits are 5,000 and your balances total 1,500, your utilization is thirty percent. Scoring models in many countries consider this ratio when assessing risk.\n\nThe thirty percent figure is a widely quoted guideline, not a magic threshold, and lower is generally viewed more favourably. Understanding how utilization is calculated, and when balances are reported, helps you manage it without gaming the system or paying unnecessary interest. A few habits keep the ratio comfortably low without much effort.",
-"sections":[
-{"h2":"How utilization is calculated","body":"For each card, divide the balance by its limit. Agencies and lenders may also look at overall utilization across all revolving accounts: total balances divided by total limits. Both views can matter, so one maxed-out card can look risky even if other cards sit empty.\n\nBalances are typically reported at a point in the billing cycle, often around the statement date, which may differ from your payment due date. That timing explains why paying in full by the due date can still leave a reported balance from the statement."},
-{"h2":"Why lenders and models care","body":"High utilization can signal reliance on credit to cover everyday spending, leaving little headroom if income drops or an emergency hits. Low utilization suggests you borrow within your means and could absorb a surprise without maxing out.\n\nIt is one factor among several, alongside payment history and other records, and weightings differ by country and model. Keeping utilization modest is best understood as part of generally manageable borrowing, not a trick to perform before an application."},
-{"h2":"Practical ways to lower it","body":"The straightforward route is paying balances down, which also saves interest. Focus extra payments on the highest-rate card, or on a card that is close to its limit if bringing every card down matters for an upcoming application.\n\nPaying before the statement date, or making a mid-cycle payment, can reduce the balance that gets reported. Asking for a higher limit lowers the ratio arithmetically, but only request one if you will not spend the extra room, and note that some lenders record a credit check for limit increases."},
-{"h2":"What not to do","body":"Do not carry a balance and pay interest in the belief that it helps your score. Paying in full where possible avoids interest, and reported utilization comes from statement balances, not from interest paid. Debt is not a requirement for a healthy record.\n\nClosing cards can raise overall utilization by shrinking total limits, and may shorten your visible history in some systems. If a card tempts you into debt, that risk outweighs scoring subtleties, but close accounts thoughtfully rather than in a purge before applying for major credit."}
-],
-"example":{"title":"Calculating and reducing utilization","body":"Suppose you have two cards: one with a limit of 2,000 and a balance of 1,200, and another with a limit of 3,000 and a balance of 300. Card-level utilization is 60 percent on the first card and 10 percent on the second. Overall utilization is (1,200 + 300) / (2,000 + 3,000) = 1,500 / 5,000 = 30 percent. Paying 600 off the first card brings its balance to 600, which is 30 percent of its limit, and overall utilization falls to 900 / 5,000 = 18 percent, while also reducing interest charged."},
-"mistakes":["Maxing one card while others sit empty and assuming only the overall ratio counts.","Carrying a balance and paying interest to try to help a score.","Closing cards before a major application without considering total limits.","Requesting higher limits and then spending the extra room."],
-"takeaways":["Utilization is balances divided by limits, per card and overall.","Lower utilization generally signals borrowing within your means.","Paying balances down is the healthiest way to reduce it.","Statement timing affects the balance that gets reported."],
-"faqs":[
-{"q":"Is thirty percent a strict cutoff?","a":"No. It is a common guideline, and lower is generally better. Models and countries differ, so treat thirty percent as a ceiling to stay well under where possible, not a target."},
-{"q":"Does paying in full make utilization zero?","a":"Not necessarily, because the reported balance often comes from the statement date, before your payment. Paying before the statement is generated can lower the reported figure."},
-{"q":"Will a higher credit limit help?","a":"Arithmetically it lowers utilization if balances stay the same. It only helps if spending does not rise, and some lenders run a credit check when you ask."}
-],
-"calculator":"debt",
-"image_query":"credit card limit",
-"image_alt":"A credit card beside a bar showing balance against its limit"
-},
-{
-"slug":"how-to-build-credit-history-from-zero",
-"title":"How to Build Credit History From Zero",
-"category":"Credit",
-"summary":"Build credit history from zero: get on the electoral roll where relevant, use a starter product carefully, pay in full, and let time do the heavy lifting.",
-"keyword":"how to build credit history",
-"intro":"Having no credit history is not the same as having a bad one, but lenders struggle to assess you without evidence of how you handle borrowing. Building a record from zero is a slow, deliberate process: create small, manageable obligations and meet them perfectly, month after month.\n\nProducts and registration systems differ by country, so local details matter. The universal principles are to be findable and consistent in official records, borrow only what you can repay in full, automate payments, and avoid a flurry of applications while your file is thin.",
-"sections":[
-{"h2":"Make yourself visible in official records","body":"In many countries, being registered to vote at your current address, where you are eligible, helps agencies confirm identity and address. Keeping your address consistent across bank accounts, official documents and applications also reduces mismatches that can stall approvals.\n\nA basic bank account in good standing, with regular income paid in and bills paid on time, forms part of the picture lenders see, even where it does not directly feed a score. Stability and consistency are quiet strengths in a thin file."},
-{"h2":"Start with a manageable credit product","body":"Options vary by country and may include starter or secured credit cards, credit-builder products, or being an authorised user on someone else's account where that is reported. Compare fees and interest carefully; building history should not require expensive borrowing.\n\nUse a starter card for one small, budgeted purchase each month, such as a subscription or fuel, then pay the statement balance in full by the due date. The goal is a record of on-time payments, not spending power. Interest paid is a cost, never a requirement."},
-{"h2":"Automate and keep balances low","body":"Set an automatic payment for the full statement balance if your budget allows, or at least the minimum with a manual top-up, so a forgotten date never creates a late mark. In a thin file, one missed payment looms large because there is little positive history to balance it.\n\nKeep balances small relative to the limit. On a starter limit, even modest spending can produce high utilization, so small planned purchases protect both the ratio and your budget while the record grows."},
-{"h2":"Let time work and apply sparingly","body":"History length builds only with time, so patience is part of the strategy. Apply for new credit sparingly, since several applications in a short period can look like financial pressure and each may leave a record, depending on local rules.\n\nCheck your credit reports periodically to confirm accounts are reporting correctly and no errors or unfamiliar accounts appear. After a year or more of clean payments, options usually widen, and you can consider whether a better product is worth an application."}
-],
-"example":{"title":"A first year of building history","body":"Suppose you open a starter card with a limit of 500. Each month you charge a 40 subscription to it and pay the statement in full by automatic payment. Utilization at statement time is 40 / 500 = 8 percent, comfortably low. Over twelve months you create twelve on-time payments, pay no interest if the card offers an interest-free period on purchases paid in full, and spend nothing extra beyond a bill you already had. That quiet record is exactly the evidence lenders want to see, achieved without borrowing for consumption."},
-"mistakes":["Applying for many products at once while your file is thin.","Spending up to a starter limit and creating high utilization.","Paying interest in the belief that carrying a balance helps.","Using inconsistent addresses across accounts and applications."],
-"takeaways":["Be visible and consistent in official and banking records.","Use a starter product for small planned purchases only.","Automate full payment and keep utilization low.","Apply sparingly and let time build history length."],
-"faqs":[
-{"q":"How long does building credit history take?","a":"Expect gradual progress over months, with a more useful record after a year of on-time payments. Timelines vary by country, product and lender criteria."},
-{"q":"Do I need a credit card to build history?","a":"Not always. Some countries report other accounts or offer credit-builder products. Research local options and compare costs before choosing."},
-{"q":"Can someone else's account help me?","a":"In some systems, being an authorised user on a well-managed account may be reported. Rules differ by country and issuer, and the account holder's habits would affect the record, so proceed carefully."}
-],
-"calculator":"savings",
-"image_query":"building credit history",
-"image_alt":"A starter credit card and calendar showing monthly on-time payments"
-},
-{
-"slug":"how-to-read-your-credit-report-line-by-line",
-"title":"How to Read Your Credit Report Line by Line",
-"category":"Credit",
-"summary":"Read your credit report line by line: check identity details, accounts, payment markers, searches and public records, then dispute anything wrong.",
-"keyword":"how to read credit report",
-"intro":"Your credit report is the detailed record behind any credit score: who you are, where you have lived, which accounts you hold, how you have paid them, and who has checked your file. Reading it line by line is how you spot errors that could cost you approvals or better rates.\n\nReports look different across countries and agencies, and you may have files with several agencies. The sections below follow the common structure. Work through each one slowly, comparing entries with your own records, and note anything unfamiliar for investigation.",
-"sections":[
-{"h2":"Identity, addresses and linked names","body":"Start with the basics: full name, date of birth, current and previous addresses, and any name variations. Errors here can cause accounts to be missed or someone else's data to be attached to your file. Financial associations, such as joint account holders, may also be listed where relevant.\n\nCheck that old addresses are accurate and that no address you do not recognise appears. An unfamiliar address can be an early sign of identity fraud and deserves prompt attention through the agency's process."},
-{"h2":"Accounts and payment history","body":"Each account entry typically shows the lender, account type, opening date, credit limit, current balance and a month-by-month payment record. Markers indicate on-time payments, late payments, defaults or arrangements, with symbols explained in the report's key.\n\nVerify that balances and limits are roughly current, closed accounts show as closed, and every account is genuinely yours. A late marker you do not recognise, or a balance far above what you owe, should be raised with the lender and agency with evidence."},
-{"h2":"Searches, applications and public records","body":"This section lists credit checks made when you applied for products, and sometimes identity or quotation checks that are treated differently. Confirm each application search matches something you actually applied for, since unfamiliar searches can indicate fraud or mistaken identity.\n\nPublic records, where applicable in your country, may include court judgments, insolvency or electoral roll information. Check dates and statuses carefully; settled or expired items should be recorded correctly, and local rules govern how long entries remain."},
-{"h2":"Disputing errors and protecting your file","body":"If something is wrong, contact the credit agency and the organisation that supplied the data, explain the error clearly, and provide supporting documents. Agencies have formal dispute processes, and timelines vary by country. Keep copies of everything you send and note reference numbers.\n\nWhile a dispute runs, some systems let you add a short explanatory note to your file. Afterwards, re-check the report to confirm the correction landed with every agency that held the error, and consider fraud alerts or freezes where your country offers them if identity theft is suspected."}
-],
-"example":{"title":"Spotting problems in a sample report","body":"Imagine reviewing your report and finding three issues. First, a card you closed last year still shows as open with a balance of 0 and a limit of 2,000, which affects your total available credit. Second, a loan account shows a late payment marker for a month when your bank statement proves the direct debit left on time. Third, an application search appears from a lender you never approached. Each needs a different response: ask the card issuer to update the closure, dispute the late marker with statement evidence, and contact the agency urgently about the unfamiliar search in case of fraud."},
-"mistakes":["Checking only the score and never the underlying report.","Assuming an unfamiliar account or search is harmless.","Disputing with one agency while the error sits on others too.","Sending disputes without keeping copies and reference numbers."],
-"takeaways":["Verify identity details and addresses first.","Check every account, balance, limit and payment marker.","Confirm searches and public records match your real history.","Dispute errors with evidence and re-check every agency."],
-"faqs":[
-{"q":"How often should I check my credit report?","a":"At least yearly, and before major applications such as a mortgage. Checking more often is wise if you suspect fraud or have recently corrected an error."},
-{"q":"Why do agencies show different information?","a":"Lenders may report to some agencies and not others, and update timing varies. That is why checking each major agency in your country gives the fullest picture."},
-{"q":"What if I find an account I never opened?","a":"Treat it as possible identity fraud. Contact the agency and the lender promptly, follow their fraud processes, and consider protective measures available in your country."}
-],
-"calculator":"networth",
-"image_query":"reading credit report",
-"image_alt":"A person reading a detailed credit report with a pen in hand"
-}
+ {
+  "slug": "how-to-create-a-monthly-budget-that-actually-sticks",
+  "title": "How to Create a Monthly Budget That Actually Sticks",
+  "category": "Budgeting",
+  "summary": "Build a monthly budget you can keep: list real income, sort spending into needs and wants, set limits you can live with, and review it weekly.",
+  "keyword": "how to create a monthly budget",
+  "intro": "Most budgets fail in the first fortnight, not because the maths is hard, but because the plan ignores how a household really spends. A budget that sticks starts with honest numbers, leaves room for ordinary life, and gets checked before small overspends turn into a bad month.\n\nThis guide walks through a simple monthly method you can set up in one sitting. You will use your actual take-home pay, group expenses in a way that makes choices clear, and build in a short weekly review so the budget bends instead of breaking.",
+  "sections": [
+   {
+    "h2": "Start with take-home pay, not salary",
+    "body": "Use the amount that actually lands in your account after tax and payroll deductions. If your income varies, base the budget on a cautious month rather than your best one, and treat any extra as money to assign when it arrives. List every regular source, including part-time work or benefits, with the date each payment normally clears.\n\nTiming matters as much as totals. A bill due on the third cannot be paid from wages arriving on the twenty-fifth unless you already hold a buffer. Writing pay dates beside due dates shows where you may need to shift a payment date or build a small cushion first."
+   },
+   {
+    "h2": "Sort spending into needs, wants and future goals",
+    "body": "Needs are the costs you must cover to live and work: housing, basic food, utilities, transport, insurance and minimum debt payments. Wants are the flexible choices, such as eating out, subscriptions, holidays and upgrades. Future goals include saving, extra debt payments and planned one-off costs like car repairs or annual bills.\n\nPull the last two or three months of bank and card statements to see real figures instead of guessing. Highlight the categories that surprise you. Those surprises usually explain why earlier budgets felt impossible: the plan was built on hoped-for spending, not actual spending."
+   },
+   {
+    "h2": "Give every unit of income a job",
+    "body": "Assign your income across the three groups until nothing is left unplanned. That does not mean spending it all; saving and debt repayment are jobs too. If needs alone swallow the whole income, the honest answer is to renegotiate, reduce or rethink a major cost, because no tracking app can fix a structural gap.\n\nKeep some personal spending money, even if it is modest. A budget with zero room for enjoyment invites secret spending and then abandonment. A small, guilt-free allowance protects the rest of the plan far better than strict rules that collapse by week two."
+   },
+   {
+    "h2": "Review weekly and adjust without drama",
+    "body": "Once a week, spend ten minutes comparing what you planned with what you spent. Move money between flexible categories when life changes: less on eating out can cover a higher grocery bill. The goal is to stay inside the overall total, not to hit every line perfectly.\n\nAt month end, note which limits were realistic and which were fantasy. Raise the fantasy ones slightly and find the offset elsewhere, or cut a lower-value category. A budget is a living estimate that improves with each month of real data, not a test you pass or fail."
+   }
+  ],
+  "example": {
+   "title": "A worked monthly budget",
+   "body": "Suppose take-home pay is 2,400 a month. Needs come to 1,440: rent 900, utilities 140, groceries 300, transport 100. Wants are capped at 560: eating out 160, subscriptions 40, personal spending 200, entertainment 160. Future goals get 400: emergency saving 250 and extra card payment 150. The total is 1,440 + 560 + 400 = 2,400, so every unit is assigned. If groceries run 40 over, eating out drops to 120 that month and the total still balances."
+  },
+  "mistakes": [
+   "Budgeting from gross salary instead of the amount that reaches your account.",
+   "Setting category limits from hope rather than from recent statements.",
+   "Forgetting irregular costs such as annual insurance, gifts and repairs.",
+   "Checking the budget only at month end, when overspending is already done."
+  ],
+  "takeaways": [
+   "Base the plan on take-home pay and real statement figures.",
+   "Separate needs, wants and future goals so trade-offs are visible.",
+   "Keep a modest personal allowance to protect the plan.",
+   "Review weekly and rebalance flexible categories instead of quitting."
+  ],
+  "faqs": [
+   {
+    "q": "How long does it take to set up a first budget?",
+    "a": "Gathering statements and listing income and bills usually takes under an hour. The first version will be rough, and that is fine, because each weekly review makes the next month more accurate."
+   },
+   {
+    "q": "What if my income changes every month?",
+    "a": "Budget essentials from a cautious, low month. When extra income arrives, assign it deliberately to savings, debt or a planned purchase rather than letting it drift into everyday spending."
+   },
+   {
+    "q": "Should I use an app or a spreadsheet?",
+    "a": "Use whichever you will actually open each week. The tool matters far less than honest figures, clear categories and a regular review habit."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "monthly budget notebook",
+  "image_alt": "A person writing a monthly budget in a notebook beside a calculator and bank statements"
+ },
+ {
+  "slug": "the-50-30-20-budget-rule-explained-with-examples",
+  "title": "The 50/30/20 Budget Rule Explained With Examples",
+  "category": "Budgeting",
+  "summary": "The 50/30/20 rule splits take-home pay into needs, wants and savings. See how the percentages work, where they strain, and how to adapt them.",
+  "keyword": "50/30/20 budget rule",
+  "intro": "The 50/30/20 rule is a starting framework, not a law of personal finance. It suggests directing roughly half of take-home pay to needs, thirty percent to wants, and twenty percent to saving and extra debt repayment, giving beginners a quick way to judge whether spending is broadly balanced.\n\nIts strength is simplicity: three buckets, easy percentages, no detailed tracking required. Its weakness is that housing costs and incomes vary enormously, so the split may be unrealistic in an expensive city or unnecessarily loose for a high earner. Treat it as a diagnostic, then adjust.",
+  "sections": [
+   {
+    "h2": "What counts as a need",
+    "body": "Needs are expenses you cannot easily avoid: rent or mortgage, basic groceries, utilities, essential transport, insurance, childcare needed for work, and minimum payments on debts. The test is whether cutting the cost would affect your ability to live, work or meet legal obligations.\n\nBorderline items need honest labelling. A basic phone plan is a need; the premium handset upgrade is a want. Groceries are a need; the expensive ready meals inside the trolley are partly a want. Splitting items this way keeps the percentages meaningful instead of flattering."
+   },
+   {
+    "h2": "What counts as a want",
+    "body": "Wants cover the choices that make life enjoyable: restaurants, streaming services, holidays, hobbies, new clothes beyond basics, and upgrades of any kind. Putting a ceiling on this bucket is what stops lifestyle spending from quietly consuming money meant for the future.\n\nThirty percent is a generous allowance for many households, and that is deliberate. A framework that bans enjoyment tends to be abandoned. If your wants sit well below the ceiling, the spare room can move to savings rather than being spent just because the rule permits it."
+   },
+   {
+    "h2": "The twenty percent for future you",
+    "body": "The final bucket combines saving and debt repayment above the minimums. Emergency funds, retirement contributions, house deposits and extra payments on expensive debt all live here. Minimum debt payments belong in needs, because they are obligations; anything extra is a choice to improve your future position.\n\nIf twenty percent is impossible right now, start with what is possible and grow it. Moving from two percent to five, then ten, builds the habit and the balance. A smaller percentage sustained for years beats an ambitious one abandoned by February."
+   },
+   {
+    "h2": "When the percentages do not fit",
+    "body": "In high-rent areas, needs may take sixty or seventy percent of income through no fault of budgeting. The useful response is to protect some saving, trim wants to fit what remains, and look at the big structural costs over time, such as housing, transport or income itself.\n\nOn a high income, the opposite applies: needs might be thirty percent, and spending a full thirty on wants could be wasteful. Adapt the ratio to your circumstances, for example 40/20/40, while keeping the core idea: essentials controlled, enjoyment capped, future funded first."
+   }
+  ],
+  "example": {
+   "title": "Applying the rule to 3,000 a month",
+   "body": "With take-home pay of 3,000, the rule suggests 1,500 for needs (50 percent), 900 for wants (30 percent) and 600 for saving and extra debt payments (20 percent). Suppose actual needs are 1,800, which is 60 percent. That leaves 1,200 for the other two buckets. A realistic adaptation might be wants 600 (20 percent) and saving 600 (20 percent), keeping the future bucket intact while acknowledging higher housing costs. The percentages reveal the pressure point instead of hiding it."
+  },
+  "mistakes": [
+   "Applying percentages to gross pay instead of take-home pay.",
+   "Labelling every regular expense a need to make the ratio look fine.",
+   "Treating the wants ceiling as a target to spend up to.",
+   "Giving up entirely when housing costs push needs above fifty percent."
+  ],
+  "takeaways": [
+   "Split take-home pay into needs, wants and future goals as a first check.",
+   "Label borderline spending honestly or the percentages mislead.",
+   "Protect some saving even when the ideal split is out of reach.",
+   "Adapt the ratio to your housing costs and income level."
+  ],
+  "faqs": [
+   {
+    "q": "Is the 50/30/20 rule suitable for everyone?",
+    "a": "It is a useful starting point, but housing costs, family size and income level can make the exact split unrealistic. Use it to spot imbalance, then set percentages that fit your situation."
+   },
+   {
+    "q": "Do pension contributions count in the twenty percent?",
+    "a": "Yes, retirement saving is part of the future bucket. If contributions come out of pay before it reaches you, decide whether to include them in both income and saving so the maths stays consistent."
+   },
+   {
+    "q": "What if my needs are seventy percent of income?",
+    "a": "Trim wants, keep a small saving habit, and focus on structural changes over time, such as cheaper housing, lower transport costs or higher income. The framework still helps you see the trade-off clearly."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "budget percentages chart",
+  "image_alt": "A simple chart showing income split into needs, wants and savings portions"
+ },
+ {
+  "slug": "zero-based-budgeting-for-beginners",
+  "title": "Zero-Based Budgeting for Beginners",
+  "category": "Budgeting",
+  "summary": "Zero-based budgeting assigns every unit of income a purpose so income minus allocations equals zero. Learn the steps, benefits and common pitfalls.",
+  "keyword": "zero-based budgeting",
+  "intro": "Zero-based budgeting sounds severe, but the name describes arithmetic, not deprivation. You plan where every unit of income will go, including saving and investing, until income minus allocations equals zero. Nothing is left to drift, and nothing is spent by accident.\n\nFor people who reach month end wondering where the money went, this method is clarifying. It forces choices in advance, while you are calm, rather than at the checkout. The trade-off is effort: it needs more detail than a percentage rule, especially in the first few months. No specialist software is required to begin.",
+  "sections": [
+   {
+    "h2": "List income and every planned outflow",
+    "body": "Start with the income you expect this month, using take-home figures and realistic estimates for variable pay. Then list all outflows: fixed bills, variable spending such as groceries and fuel, debt payments, saving, investing, giving and irregular costs you are setting money aside for.\n\nIrregular costs are where beginners stumble. Annual insurance, car servicing, birthdays and holidays should appear as monthly allocations, even though the bill lands later. Dividing a known yearly cost by twelve turns a nasty surprise into a manageable line item."
+   },
+   {
+    "h2": "Assign until the remainder is zero",
+    "body": "Subtract allocations from income. If money remains, give it a deliberate job: extra debt payment, a savings goal, or a larger personal allowance. If the result is negative, you have planned to spend more than you earn, and something must shrink before the month begins.\n\nThis moment of truth is the method's real value. Overspending is confronted on paper, where adjusting is painless, instead of on a credit card statement. Prioritise essentials and minimum payments first, then fund goals, then wants with whatever is genuinely left."
+   },
+   {
+    "h2": "Track and move money during the month",
+    "body": "A zero-based plan is not frozen. When one category overspends, you move money from another category to cover it, keeping the overall total at zero. Overspent on groceries? Reduce eating out. This keeps small slips from becoming new debt.\n\nTracking can be simple: a notes app, a spreadsheet, or budgeting software linked to your accounts. Record spending at least weekly. The more often you look, the smaller the corrections needed, and the less the plan feels like a restriction imposed from outside."
+   },
+   {
+    "h2": "Rebuild the budget each month",
+    "body": "Unlike a fixed template, zero-based budgeting starts fresh monthly, because no two months are identical. December has gifts, summer has travel, some months carry annual bills. Building each month around its real events keeps the plan believable.\n\nKeep a template of regular items to copy across, then adjust amounts and add one-offs. After a few cycles you will know your true grocery figure, your real transport cost, and which categories always need more room. Accuracy compounds quickly."
+   },
+   {
+    "h2": "A worked month where every unit has a job",
+    "body": "Zero based budgeting assigns every unit of income a job until income minus assignments equals zero. Zero does not mean spending everything; savings, debt payments and buffers are assignments too. The method suits people who want full control, and it fails when categories are so detailed that maintaining them becomes a second job.\n\nWorked example, illustrative, in any currency: income 3,000. Housing 1,100, food 450, transport 250, bills and insurance 300, debt payment 250, savings 350, fun 200, buffer 100. The assignments sum to 3,000, so the budget is zero based. If income varies, budget from a low month and assign windfalls when they arrive, in a written priority order.\n\nReview weekly for ten minutes and move money between categories openly when life changes; the rule is that the total stays assigned, not that the first guess was perfect. Tax, benefit and pension deductions differ by country, so budget from take-home pay as it lands in your account where you live, not from a gross salary figure."
+   }
+  ],
+  "example": {
+   "title": "Zeroing out a 2,750 month",
+   "body": "Take-home pay is 2,750. Allocations: rent 950, utilities 150, groceries 380, transport 120, insurance 90, phone 35, minimum card payment 60, eating out 140, personal spending 150, subscriptions 30, gifts sinking fund 45, emergency saving 300 and extra debt payment 300. Adding them: 950 + 150 + 380 + 120 + 90 + 35 + 60 + 140 + 150 + 30 + 45 + 300 + 300 = 2,750. Income minus allocations equals zero, and saving is inside the plan, not an afterthought."
+  },
+  "mistakes": [
+   "Forgetting irregular bills, so the plan breaks when they arrive.",
+   "Allocating money you hope to earn rather than income you expect.",
+   "Refusing to move money between categories when life changes.",
+   "Making the plan so tight that one surprise destroys motivation."
+  ],
+  "takeaways": [
+   "Assign every unit of income, including saving, until the remainder is zero.",
+   "Spread annual and irregular costs across twelve monthly allocations.",
+   "Cover overspends by moving money from another category, not by borrowing.",
+   "Rebuild the plan monthly around that month's real events."
+  ],
+  "faqs": [
+   {
+    "q": "Does zero-based mean spending everything?",
+    "a": "No. Saving, investing and extra debt payments are allocations, so a zero remainder simply means every unit has a planned purpose, not that it was consumed."
+   },
+   {
+    "q": "How is this different from the 50/30/20 rule?",
+    "a": "The percentage rule gives broad buckets, while zero-based budgeting plans each category in detail. Many people start with percentages, then move to zero-based planning for tighter control."
+   },
+   {
+    "q": "What if my income is irregular?",
+    "a": "Budget essentials from a cautious base figure, then assign extra income when it arrives, following a priority list you set in advance, such as topping up savings before extra spending."
+   },
+   {
+    "q": "Does zero based budgeting mean spending all my money?",
+    "a": "No. Savings, investing, debt payments and buffers are assignments. Zero means every unit of income has a named job, not that the account ends empty."
+   },
+   {
+    "q": "How do I zero base a budget on irregular income?",
+    "a": "Budget essentials from a low month, keep a buffer category, and assign extra income by a written priority list when it arrives."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "planning budget spreadsheet",
+  "image_alt": "A spreadsheet on a laptop allocating monthly income across spending categories"
+ },
+ {
+  "slug": "how-to-track-daily-expenses-without-burning-out",
+  "title": "How to Track Daily Expenses Without Burning Out",
+  "category": "Budgeting",
+  "summary": "Track daily expenses in minutes a day: pick one capture method, use few categories, review weekly, and stop chasing perfection that kills the habit.",
+  "keyword": "how to track daily expenses",
+  "intro": "Expense tracking fails when it becomes a second job. Recording every coffee in a complex app, reconciling receipts nightly and agonising over miscategorised purchases is a recipe for quitting within weeks, usually just before the data would have become useful.\n\nA lighter system works better: capture spending quickly, use a handful of categories, and review patterns weekly rather than judging each purchase. The aim is awareness that changes behaviour, not accounting perfection. This guide shows how to build that sustainable version. Small habits, repeated daily, beat occasional heroic efforts every time.",
+  "sections": [
+   {
+    "h2": "Choose one capture method and stick to it",
+    "body": "Pick the method with the least friction for you: your banking app's transaction list, a simple notes file, a spreadsheet, or a budgeting app. One method, used consistently, beats three half-used systems. If your bank already categorises spending, you may only need to review and correct labels.\n\nCash is the usual blind spot. Either note cash purchases the same day, or give yourself a fixed cash allowance and record the withdrawal as personal spending. Both approaches keep the totals honest without tracking every coin."
+   },
+   {
+    "h2": "Use few, meaningful categories",
+    "body": "Eight to twelve categories are plenty for most households: housing, utilities, groceries, eating out, transport, health, personal, entertainment, subscriptions, debt, saving and other. Too many categories slow down recording and split spending into fragments too small to act on.\n\nCategories should match decisions you can actually make. If you never plan to change your utilities, one combined line is fine. If eating out is the leak, give it its own category so the weekly total is impossible to ignore."
+   },
+   {
+    "h2": "Make it a two-minute daily habit",
+    "body": "Attach tracking to an existing routine: after dinner, on the commute, or with morning coffee. Glance at the day's transactions, fix any wrong categories, and note anything unusual. Two minutes daily prevents the dreaded Sunday catch-up session with forty mystery transactions.\n\nMissed a day or a week? Just resume from today. Reconstructing old spending from memory produces fiction and frustration. A small gap in the data matters far less than keeping the habit alive for months."
+   },
+   {
+    "h2": "Review weekly for patterns, not blame",
+    "body": "Once a week, look at category totals against your budget. Ask three questions: where did money go that surprised me, which spending gave real value, and what one change would help next week? Small, specific adjustments beat grand resolutions.\n\nWatch for subscriptions and small recurring charges during this review. They are easy to forget and add up quietly. Cancelling one unused service is a permanent saving that requires no ongoing willpower, which makes it the best kind of cut."
+   },
+   {
+    "h2": "A weekly system that survives busy weeks",
+    "body": "Daily tracking fails when it demands perfection. Use a weekly rhythm instead: capture spending automatically where your bank app allows categories, keep cash spending in one phone note, then spend fifteen minutes once a week sorting what the app missed. The goal is a true monthly picture, not a perfect diary.\n\nSort into three buckets only: needs, wants, and savings or debt payments. Fine categories come later, if ever. If a week is missed, mark it as untracked and move on; a gap you admit beats numbers you invent. Review the month against your budget once, pick one leak to fix, and stop there.\n\nWorked example, illustrative: income 3,000 a month. Tracked needs 1,650, wants 780, savings 420, untracked 150. The untracked share is 5 percent, small enough to trust the picture. If untracked spending passes about a tenth of income, shorten the review gap to twice a week until it falls. Currency and bank app features vary by country; the habit transfers, the tools may not."
+   }
+  ],
+  "example": {
+   "title": "What a week of tracking reveals",
+   "body": "Suppose your eating-out budget is 160 a month, roughly 40 a week. Tracking shows Monday lunch 12, Wednesday coffee and pastry 7, Thursday takeaway 18 and Saturday brunch 24, totalling 61 for the week. That pace means about 244 a month, which is 84 over budget. The fix need not be total abstinence: packing lunch twice a week might save 24 weekly, bringing spending near 37 a week and back inside the limit, while keeping the Saturday brunch you actually enjoy."
+  },
+  "mistakes": [
+   "Creating dozens of categories that make recording slow and tedious.",
+   "Trying to reconstruct weeks of missed spending from memory.",
+   "Tracking only card payments while cash spending stays invisible.",
+   "Reviewing purchases to feel guilty rather than to spot patterns."
+  ],
+  "takeaways": [
+   "One low-friction capture method, used daily, beats a complex system.",
+   "Keep categories few and tied to decisions you can change.",
+   "Two minutes a day prevents overwhelming catch-up sessions.",
+   "Weekly reviews should produce one small, specific adjustment."
+  ],
+  "faqs": [
+   {
+    "q": "Do I need to track every small purchase?",
+    "a": "Small purchases matter in aggregate, which is exactly why quick capture helps. Let your bank feed record them automatically and spend your effort on weekly pattern review instead."
+   },
+   {
+    "q": "How long should I track before it becomes useful?",
+    "a": "Even two to four weeks reveals your main leaks and realistic category amounts. Many people track closely for a few months, then relax to weekly reviews once spending stabilises."
+   },
+   {
+    "q": "What if tracking makes me anxious about money?",
+    "a": "Focus reviews on totals and trends rather than individual purchases, and set a fixed short time for it. If anxiety is severe, consider speaking with a qualified financial counsellor or adviser in your country."
+   },
+   {
+    "q": "How often should I track expenses?",
+    "a": "Capture automatically or in one note daily, then sort for about fifteen minutes once a week. Weekly sorting is frequent enough to stay accurate without burning out."
+   },
+   {
+    "q": "What if I miss a week of tracking?",
+    "a": "Mark it untracked and continue. Admitted gaps keep the monthly picture honest; invented numbers destroy it. Fix one leak per month, not everything at once."
+   }
+  ],
+  "calculator": "budget",
+  "image_query": "tracking expenses phone",
+  "image_alt": "A person checking daily spending transactions on a phone at a kitchen table"
+ },
+ {
+  "slug": "how-to-start-saving-money-on-any-income",
+  "title": "How to Start Saving Money on Any Income",
+  "category": "Saving",
+  "summary": "Start saving on any income: open a separate account, automate a small payday transfer, plug one spending leak, and raise the amount as habits form.",
+  "keyword": "how to start saving money",
+  "intro": "Saving rarely begins with a large sum. It begins with a system that moves a small amount out of reach before everyday spending absorbs it. People on modest incomes often assume saving is for later, when pay rises, yet expenses tend to rise alongside income unless a saving habit already exists.\n\nThis guide focuses on the first steps that work at almost any income level: separating savings from spending money, automating the transfer, finding one leak to redirect, and increasing the amount gradually. The early goal is consistency, because consistency is what turns small deposits into a real cushion.",
+  "sections": [
+   {
+    "h2": "Open a separate place for savings",
+    "body": "Money sitting in your everyday account gets spent, because it looks available. A separate savings account, ideally one you do not check daily, creates a useful pause before you dip in. Many banks let you open one in minutes and label it with a goal, which makes the purpose visible.\n\nCheck the basics before choosing: any fees, withdrawal limits, and whether the interest rate is variable. For a starter emergency fund, easy access and no fees matter more than squeezing out a slightly higher rate with restrictive conditions."
+   },
+   {
+    "h2": "Automate a small payday transfer",
+    "body": "Set an automatic transfer for the day after payday, starting with an amount so small it feels almost trivial. A modest fixed sum that always succeeds builds confidence and a balance. Waiting to save what is left at month end usually means saving nothing, because spending expands to fill the account.\n\nIf income varies, automate a small base amount and add manual top-ups in good months. The automation is the floor that protects the habit when motivation dips or the month gets busy."
+   },
+   {
+    "h2": "Find one leak and redirect it",
+    "body": "Review recent statements for spending you barely value: unused subscriptions, duplicate services, convenience purchases that became daily habits. Pick one leak and redirect exactly that amount into savings. Framing it as a swap, rather than a sacrifice, makes the change stick.\n\nAvoid cutting everything at once. Austerity drives usually collapse and trigger rebound spending. One leak this month, another next month, produces a growing saving rate that feels manageable because each step was chosen deliberately."
+   },
+   {
+    "h2": "Raise the amount on a schedule",
+    "body": "Every few months, or whenever income rises, increase the automatic transfer by a small step. Directing part of any pay rise straight to savings means your lifestyle improves while your saving rate improves faster, a combination that prevents the common trap of earning more but saving the same.\n\nCelebrate milestones along the way: first hundred, first month of essentials, first thousand. Visible progress is motivating, and naming the next target keeps the system pointed at something concrete rather than saving for its own sake."
+   }
+  ],
+  "example": {
+   "title": "From small transfers to a starter cushion",
+   "body": "Suppose you automate 40 every payday, paid twice a month, which is 80 a month. You also cancel two unused subscriptions costing 12 and 9, redirecting 21 a month, for a total of 101 a month. After six months you have saved 101 x 6 = 606, before any interest. If you then raise the payday transfer from 40 to 55, monthly saving becomes 110 + 21 = 131. The next six months add 786, taking the balance to 1,392 within a year, from amounts that once felt too small to matter."
+  },
+  "mistakes": [
+   "Waiting for a pay rise before starting, while expenses rise with income.",
+   "Keeping savings in the everyday account where it looks spendable.",
+   "Saving only what is left at month end, which is usually nothing.",
+   "Cutting all enjoyment at once and rebounding within weeks."
+  ],
+  "takeaways": [
+   "Separate savings from spending money to reduce casual dipping.",
+   "Automate a small payday transfer and treat it as a floor.",
+   "Redirect one spending leak at a time into savings.",
+   "Increase the transfer whenever income rises."
+  ],
+  "faqs": [
+   {
+    "q": "How much should a beginner save each month?",
+    "a": "Start with an amount you can sustain every month without fail, even if it is small. Consistency first, then raise the amount gradually as the habit and your income allow."
+   },
+   {
+    "q": "Should I save or pay off debt first?",
+    "a": "Many people build a small starter emergency cushion first, then focus extra money on expensive debt, so an unexpected bill does not push them back onto a credit card. The right balance depends on your debts and job security."
+   },
+   {
+    "q": "Where should I keep starter savings?",
+    "a": "An accessible savings account with no fees suits an emergency fund. Keep it separate from daily spending, and check withdrawal conditions before opening."
+   }
+  ],
+  "calculator": "savings",
+  "image_query": "saving money jar",
+  "image_alt": "Coins being added to a savings jar on a desk at home"
+ },
+ {
+  "slug": "how-much-should-you-keep-in-an-emergency-fund",
+  "title": "How Much Should You Keep in an Emergency Fund",
+  "category": "Saving",
+  "summary": "Work out your emergency fund target from essential monthly costs, job stability and dependants, then build it in stages you can actually sustain.",
+  "keyword": "how much emergency fund",
+  "intro": "An emergency fund is money set aside for genuine shocks: job loss, urgent repairs, a broken appliance, or a medical bill. Its job is to stop a bad week becoming expensive debt. The right size depends on your essential spending, how secure your income is, and who relies on you.\n\nGeneric advice often quotes a range of months of expenses, which is a reasonable starting point but not a personal answer. This guide shows how to calculate your own target from essential costs, then build towards it in stages so the goal feels achievable rather than overwhelming.",
+  "sections": [
+   {
+    "h2": "Calculate one month of essentials",
+    "body": "Add up only the costs you must cover even with no income: housing, basic food, utilities, transport, insurance, minimum debt payments and essential childcare. Leave out holidays, eating out and subscriptions you could pause. This lean monthly figure is the unit your fund is built from.\n\nBe realistic rather than heroic. If cutting to the bone would be miserable and unsustainable for months, include a modest amount for basic comforts. A fund sized for a life you could actually live during a crisis is more protective than a theoretical minimum."
+   },
+   {
+    "h2": "Choose how many months to cover",
+    "body": "A common framework is three to six months of essentials, adjusted for your situation. A single earner with dependants, variable income or a specialised job that takes time to replace leans towards the higher end or beyond. Two stable incomes in different industries can justify the lower end.\n\nAlso consider other safety nets and risks: notice periods, sick pay, insurance cover, an ageing car, or a home that may need repairs. The fund covers gaps those protections miss, so weaker cover elsewhere argues for a larger cushion."
+   },
+   {
+    "h2": "Build in stages",
+    "body": "A full target can look daunting, so stage it. First aim for a starter cushion that covers a typical surprise bill, then one month of essentials, then your full target. Each stage reduces the chance of borrowing, so progress helps long before the final number is reached.\n\nAutomate transfers on payday and send windfalls, such as refunds or bonuses, partly to the fund. If you dip into it for a real emergency, rebuild it as the next priority before resuming other goals. Using the fund for its purpose is success, not failure."
+   },
+   {
+    "h2": "Keep it accessible but separate",
+    "body": "Emergency money should be reachable within a day or two, without penalties or market risk. That points to an instant-access savings account rather than investments, whose value can fall exactly when you need to sell. Accept that this money prioritises safety and access over growth.\n\nKeep it separate from everyday spending so it is not quietly absorbed, and review the target once a year or after major life changes. A new child, a move, or a change from employment to self-employment all alter the right number."
+   }
+  ],
+  "example": {
+   "title": "Sizing a fund from essential costs",
+   "body": "Suppose essential monthly costs are: rent 950, food 350, utilities 160, transport 110, insurance 80 and minimum debt payments 70. The total is 950 + 350 + 160 + 110 + 80 + 70 = 1,720 a month. A three-month fund is 1,720 x 3 = 5,160, while six months is 10,320. If this household has one variable income, aiming first for a 1,000 starter cushion, then 1,720, then building towards 5,160 and beyond gives clear stages. Saving 215 a month reaches 5,160 in 24 months, ignoring interest."
+  },
+  "mistakes": [
+   "Sizing the fund from total spending including luxuries, making the target feel impossible.",
+   "Investing emergency money where its value can fall when it is needed.",
+   "Treating the fund as a holiday or sale-shopping pot.",
+   "Never reviewing the target after income or family changes."
+  ],
+  "takeaways": [
+   "Base the target on essential monthly costs, not total spending.",
+   "Adjust months of cover for job security, dependants and other safety nets.",
+   "Build in stages: starter cushion, one month, then full target.",
+   "Keep the fund accessible, separate and reviewed yearly."
+  ],
+  "faqs": [
+   {
+    "q": "Is three months of expenses enough?",
+    "a": "It can be, for households with stable dual incomes and good insurance. Single earners, variable incomes or specialised roles often need more. Use your circumstances, not a slogan, to decide."
+   },
+   {
+    "q": "Should I clear debt before building an emergency fund?",
+    "a": "A small starter cushion usually comes first, so surprises do not create new card debt. After that, many people prioritise expensive debt while keeping the cushion intact, then complete the fund."
+   },
+   {
+    "q": "What counts as an emergency?",
+    "a": "Unexpected, necessary and urgent costs: job loss, essential repairs, urgent medical or vet bills. Planned expenses like holidays or annual insurance belong in separate savings pots."
+   }
+  ],
+  "calculator": "emergency",
+  "image_query": "emergency fund savings",
+  "image_alt": "A labelled savings envelope and calculator representing an emergency fund"
+ },
+ {
+  "slug": "how-to-save-for-a-house-deposit-step-by-step",
+  "title": "How to Save for a House Deposit Step by Step",
+  "category": "Saving",
+  "summary": "Save for a house deposit step by step: estimate the full upfront cost, set a monthly target, cut with purpose, and protect the fund until purchase.",
+  "keyword": "how to save for a house deposit",
+  "intro": "Saving a house deposit is usually the largest savings goal people set before buying, and it can feel abstract until it becomes a monthly number with a date attached. The deposit is also only part of the upfront cost, so planning for the full amount prevents a painful shortfall near the finish line.\n\nRules, taxes, lender requirements and any government schemes differ by country and change over time, so check current local rules before relying on them. The saving method itself is universal: define the target, work backwards to a monthly amount, and protect the fund while you build it.",
+  "sections": [
+   {
+    "h2": "Estimate the full upfront cost",
+    "body": "Start with the deposit itself, which is a percentage of the property price, with the percentage affecting the mortgage deals available to you. Then add the other upfront costs that apply where you live, such as legal fees, valuation or survey costs, moving expenses and any purchase taxes.\n\nResearch typical prices for the type of home and area you want, using current listings rather than memory. A target based on real prices, plus a buffer for costs rising while you save, keeps the plan honest. Update the estimate yearly as prices and rules change."
+   },
+   {
+    "h2": "Work backwards to a monthly amount",
+    "body": "Subtract what you have already saved from the target, then divide by the number of months until you hope to buy. That monthly figure tells you whether the timeline is realistic. If it is not, you have three levers: save more per month, extend the timeline, or adjust the property target.\n\nAutomate the transfer on payday into a dedicated account so the deposit is funded before spending begins. Treat it like rent you pay to your future home. If income is variable, automate a base amount and add top-ups in stronger months."
+   },
+   {
+    "h2": "Find the money with targeted cuts",
+    "body": "Large goals justify looking at large costs: housing, transport and food usually dominate spending. A cheaper rental for a defined period, selling a car you rarely use, or cooking more at home can free far more than skipping small treats, though small leaks are worth plugging too.\n\nTemporary income boosts help as well: overtime, freelance work, selling unused items, or directing bonuses and refunds straight to the deposit. Give the sacrifice an end date and a purpose, because saving with a visible reason is easier to sustain than saving from vague guilt."
+   },
+   {
+    "h2": "Protect the fund and prepare for lenders",
+    "body": "Deposit money needed within a few years generally belongs in accessible savings rather than volatile investments, because a market fall just before buying could shrink the deposit at the worst moment. Compare accounts on access, fees and any conditions, and check local deposit protection rules.\n\nLenders also look beyond the deposit: stable income, manageable debts and a record of paying bills on time all matter, and requirements vary by country and lender. Keeping clean bank statements, avoiding new debt before applying, and holding some emergency savings after purchase all strengthen your position."
+   }
+  ],
+  "example": {
+   "title": "Turning a deposit target into monthly saving",
+   "body": "Suppose you aim for a home priced at 250,000 and want a 10 percent deposit, which is 25,000. Add an estimated 5,000 for legal, survey, moving and other upfront costs, giving a target of 30,000. You already have 6,000 saved, leaving 24,000. Over 36 months that is 24,000 / 36 = about 667 a month. If you can save 500 a month instead, the same gap takes 24,000 / 500 = 48 months. Seeing both timelines clearly lets you choose between saving harder, waiting longer or adjusting the target property."
+  },
+  "mistakes": [
+   "Saving for the deposit only and forgetting legal, survey and moving costs.",
+   "Keeping short-term deposit money in volatile investments.",
+   "Taking on new debt shortly before a mortgage application.",
+   "Setting a monthly amount from hope instead of dividing the gap by the timeline."
+  ],
+  "takeaways": [
+   "Estimate deposit plus all upfront costs, with a buffer.",
+   "Divide the remaining gap by months to get a real monthly target.",
+   "Automate payday transfers into a dedicated account.",
+   "Protect the fund and keep finances lender-ready."
+  ],
+  "faqs": [
+   {
+    "q": "How much deposit do I need?",
+    "a": "It depends on the property price, lender rules and schemes in your country, which change over time. Research current local requirements and remember that a larger deposit usually means borrowing less."
+   },
+   {
+    "q": "Should I invest my deposit savings?",
+    "a": "Money needed within a few years is generally kept in accessible savings, because investments can fall in value just before you buy. Longer timelines involve different trade-offs and may warrant regulated advice."
+   },
+   {
+    "q": "What if house prices rise while I save?",
+    "a": "Review your target yearly against real listings, keep a buffer in the plan, and adjust the monthly amount, timeline or property expectations as needed rather than abandoning the goal."
+   }
+  ],
+  "calculator": "savings",
+  "image_query": "saving house deposit",
+  "image_alt": "A model house beside stacked coins representing saving for a deposit"
+ },
+ {
+  "slug": "automated-saving-pay-yourself-first-explained",
+  "title": "Automated Saving: Pay Yourself First Explained",
+  "category": "Saving",
+  "summary": "Pay yourself first means automating savings on payday before spending starts. Learn how to set the amount, split goals, and avoid overdraft traps.",
+  "keyword": "pay yourself first",
+  "intro": "Pay yourself first flips the usual order of money management. Instead of spending through the month and saving whatever survives, you move money to savings as soon as income arrives, then live on the rest. The phrase treats your future self as a bill that gets paid before optional spending.\n\nAutomation is what makes the idea reliable. A scheduled transfer does not depend on motivation, memory or a good month. Set it up once, choose an amount that is sustainable, and the system quietly builds balances while your attention stays on daily life.",
+  "sections": [
+   {
+    "h2": "Why the order matters",
+    "body": "Spending tends to expand to match the money visible in an account. When savings leave first, the remaining balance becomes the natural limit for the month, and choices adjust almost automatically. When saving is last, every purchase competes with an abstract future goal, and the purchase usually wins.\n\nThis is not about willpower or virtue. It is about designing the default so the helpful action happens without a fresh decision each payday. Defaults are powerful precisely because busy people follow them."
+   },
+   {
+    "h2": "Set the amount and timing",
+    "body": "Schedule the transfer for payday or the day after, once income has cleared. Start with an amount you can maintain in an ordinary month, not your best month. A transfer that repeatedly triggers overdraft fees or gets reversed teaches you to distrust the system.\n\nIf income arrives in several payments, match smaller transfers to each one. If it varies, automate a safe base amount and add manual top-ups when a strong month lands. Review the amount every few months and nudge it upward as income or confidence grows."
+   },
+   {
+    "h2": "Split savings by purpose",
+    "body": "Separate pots or accounts for emergency savings, planned bills, holidays and long-term goals make balances meaningful. A single lump invites double-counting, where the same money is mentally promised to three purposes. Labels turn saving into progress towards named outcomes.\n\nPrioritise in order: a starter emergency cushion, then expensive debt if you have it, then completing the emergency fund, then other goals. Splitting a small amount across too many pots at once can feel like no progress anywhere, so sequence the goals."
+   },
+   {
+    "h2": "Avoid the common traps",
+    "body": "Keep a buffer in your everyday account so automated transfers and bill payments do not collide. Check that direct debits and the savings transfer are timed around actual pay dates, especially after bank holidays or pay schedule changes. A small buffer prevents fees that erase the benefit.\n\nAlso guard against the quiet reversal: transferring money back for routine spending. Occasional genuine emergencies are what the fund is for, but regular dipping means the amount is too high or spending needs attention. Reduce the transfer to a sustainable level rather than abandoning automation altogether."
+   }
+  ],
+  "example": {
+   "title": "Paying yourself first on a monthly salary",
+   "body": "Suppose take-home pay is 2,800, arriving on the last working day of the month. You schedule transfers for the next day: 250 to emergency savings, 100 to a planned-bills pot and 150 as an extra debt payment, totalling 500 paid to your future self first. That leaves 2,300 for housing, bills and spending. Over twelve months the emergency pot alone grows by 250 x 12 = 3,000, before interest, without a single month-end decision. If a pay rise adds 120 a month, raising the emergency transfer to 320 keeps lifestyle and saving growing together."
+  },
+  "mistakes": [
+   "Scheduling transfers before income actually clears.",
+   "Choosing an amount that causes overdrafts or constant reversals.",
+   "Keeping one unlabelled pot promised to several goals at once.",
+   "Abandoning automation after one tight month instead of reducing the amount."
+  ],
+  "takeaways": [
+   "Move savings on payday, then spend from what remains.",
+   "Start sustainable and raise the amount on a schedule.",
+   "Label pots by purpose and fund goals in priority order.",
+   "Keep a buffer so automation never triggers fees."
+  ],
+  "faqs": [
+   {
+    "q": "How much should I pay myself first?",
+    "a": "An amount you can sustain in a normal month. Many people start small and increase gradually, directing part of every pay rise to savings before lifestyle absorbs it."
+   },
+   {
+    "q": "What if I am paid irregularly?",
+    "a": "Automate a safe base transfer and top up manually in stronger months, or transfer a set percentage each time income arrives if your bank supports it."
+   },
+   {
+    "q": "Is paying yourself first the same as budgeting?",
+    "a": "It is one part of a budget: the decision to fund savings before optional spending. You still need to cover essentials and keep spending within the remainder."
+   }
+  ],
+  "calculator": "savings",
+  "image_query": "automatic savings transfer",
+  "image_alt": "A phone showing a scheduled savings transfer on payday"
+ },
+ {
+  "slug": "debt-snowball-vs-debt-avalanche-which-saves-more",
+  "title": "Debt Snowball vs Debt Avalanche: Which Saves More",
+  "category": "Debt",
+  "summary": "Debt snowball clears smallest balances first for momentum; avalanche targets highest interest to save money. Compare both with a worked example.",
+  "keyword": "debt snowball vs avalanche",
+  "intro": "When you owe money in several places, the order you attack the debts changes both the cost and the experience. The debt snowball clears the smallest balance first for quick wins. The debt avalanche targets the highest interest rate first to minimise total interest paid.\n\nBoth methods share the same foundation: pay at least the minimum on every debt, then throw every spare unit at one target debt at a time. They differ only in how that target is chosen, and the best choice depends on whether motivation or pure maths is your bigger risk.",
+  "sections": [
+   {
+    "h2": "How the snowball method works",
+    "body": "List debts from smallest balance to largest, ignoring interest rates. Pay minimums on all, then put extra money towards the smallest until it is gone. The payment freed by clearing it rolls into the next smallest, so the amount aimed at each debt grows like a snowball.\n\nThe appeal is psychological and practical. Early victories arrive quickly, the number of bills shrinks, and cash flow improves sooner. For people who have repeatedly started and stopped repayment plans, visible progress can be the difference between finishing and quitting."
+   },
+   {
+    "h2": "How the avalanche method works",
+    "body": "List debts from highest interest rate to lowest, ignoring balance size. Pay minimums on all, then direct extra money at the most expensive debt first. Once it is cleared, roll its payment into the next highest rate, and continue down the list.\n\nMathematically, this is the cheapest route, because every extra unit removes balance that would have generated the most interest. The drawback is that the first debt cleared may take a long time if the highest-rate balance is also large, so encouragement arrives slowly."
+   },
+   {
+    "h2": "Comparing cost and motivation",
+    "body": "The avalanche always costs the same or less in interest than the snowball, assuming the same total payments. How much less depends on the rates and balances involved. When rates are similar, the difference may be small, and the snowball's momentum can be worth more than the modest extra interest.\n\nWhen one debt carries a far higher rate than the others, the avalanche advantage grows and deserves serious weight. A hybrid is also possible: clear one tiny balance for momentum, then switch to highest-rate order for the rest."
+   },
+   {
+    "h2": "Choosing and sticking to a method",
+    "body": "Be honest about your history. If past plans died from discouragement, choose the snowball and protect the streak. If you are motivated by efficiency and can wait for the first win, choose the avalanche and bank the interest saving. Either method beats spreading extra payments thinly across every debt.\n\nWhichever you pick, automate minimums so nothing is missed, keep a small emergency cushion so surprises do not add new debt, and avoid using cleared cards again. The method matters less than sustained extra payments month after month."
+   }
+  ],
+  "example": {
+   "title": "Same debts, two different orders",
+   "body": "Suppose you owe: a store card balance of 400 at 24 percent annual interest, a credit card balance of 2,000 at 19 percent, and a personal loan of 3,500 at 9 percent. The snowball order is store card, credit card, loan, clearing the first debt quickly. The avalanche order is also store card first here, because it has both the smallest balance and highest rate, then credit card, then loan. Now change the store card rate to 12 percent: snowball still clears it first for momentum, while avalanche targets the 19 percent credit card first and saves more interest, because extra payments remove the most expensive balance sooner."
+  },
+  "mistakes": [
+   "Spreading extra payments evenly so no debt clears for a long time.",
+   "Missing minimums on non-target debts and incurring fees.",
+   "Using a cleared card again and rebuilding the balance.",
+   "Choosing a method on maths alone when motivation is the real risk."
+  ],
+  "takeaways": [
+   "Both methods pay minimums on everything and focus extra money on one debt.",
+   "Snowball clears smallest balances first for momentum and simpler cash flow.",
+   "Avalanche clears highest rates first and minimises interest cost.",
+   "The best method is the one you will sustain to the end."
+  ],
+  "faqs": [
+   {
+    "q": "Which method saves more money?",
+    "a": "The avalanche, because extra payments attack the highest interest rate first. The size of the saving depends on your rates and balances, and is small when rates are similar."
+   },
+   {
+    "q": "Can I combine the two methods?",
+    "a": "Yes. Many people clear one small balance first for encouragement, then switch to highest-rate order. What matters is focusing extra payments rather than scattering them."
+   },
+   {
+    "q": "Should I save while repaying debt?",
+    "a": "A small emergency cushion helps prevent new borrowing when surprises hit. After that, expensive debt usually deserves priority because its interest cost is certain, unlike investment returns."
+   }
+  ],
+  "calculator": "debt",
+  "image_query": "paying off debt",
+  "image_alt": "A person reviewing credit card statements and a debt repayment plan"
+ },
+ {
+  "slug": "how-to-pay-off-credit-card-debt-faster",
+  "title": "How to Pay Off Credit Card Debt Faster",
+  "category": "Debt",
+  "summary": "Pay off credit card debt faster: stop new charges, pay more than the minimum, target the costliest balance, and automate payments to avoid fees.",
+  "keyword": "how to pay off credit card debt",
+  "intro": "Credit card debt is expensive because interest compounds on a balance that minimum payments shrink only slowly. Paying just the minimum can stretch repayment over many years, with a large share of each payment swallowed by interest rather than reducing what you owe.\n\nPaying it off faster is mostly about redirecting money and stopping the balance growing again. This guide covers the practical steps: halting new charges, finding extra payment room, choosing which card to target, and using automation and lender conversations carefully. None of this requires a windfall, only a plan you repeat monthly.",
+  "sections": [
+   {
+    "h2": "Stop the balance growing",
+    "body": "Pause new spending on the cards you are repaying. Remove stored card details from online shops, and consider leaving physical cards at home. Every new purchase adds to a balance that is already accruing interest, undermining the extra payments you are making.\n\nSwitch everyday spending to a debit card or cash allowance tied to your budget. This also reveals whether your income truly covers your lifestyle. If it does not, the budget itself needs work, or the card balance will rebuild as soon as it clears."
+   },
+   {
+    "h2": "Pay more than the minimum, on time",
+    "body": "The minimum payment is designed to keep the account in good standing, not to clear it quickly. Set a fixed monthly payment above the minimum and keep it at that level as the balance falls, rather than letting the payment shrink with the minimum. A fixed amount accelerates payoff noticeably.\n\nAutomate at least the minimum, ideally your full fixed amount, so a forgotten due date never triggers late fees or penalty rates where they apply. Paying earlier in the cycle can also reduce the balance on which interest is calculated, depending on how your issuer computes it."
+   },
+   {
+    "h2": "Target the most expensive balance",
+    "body": "If you have several cards, list balances and interest rates. Direct extra money to the highest-rate card first to cut interest fastest, or to the smallest balance if quick wins keep you going. Pay minimums on the rest either way, and roll freed payments into the next target.\n\nCheck statements for fees and charges you can eliminate, and review whether any promotional rate is about to expire. Knowing expiry dates prevents a sudden jump in interest on a balance you thought was cheap."
+   },
+   {
+    "h2": "Find extra money and consider your options",
+    "body": "Look for payment fuel in your budget: cancelled subscriptions, reduced flexible spending, selling unused items, or temporary extra income. Even modest additions, sustained monthly, shorten the payoff timeline and reduce total interest because the balance falls sooner.\n\nSome people consider balance transfer offers or consolidation loans. These can help if the new rate is genuinely lower after fees, the term is sensible, and spending habits have changed. Read terms carefully, note when promotional rates end, and be wary of turning unsecured debt into debt secured on your home."
+   }
+  ],
+  "example": {
+   "title": "Why a fixed payment beats the minimum",
+   "body": "Suppose a card balance is 3,000 with interest charged at 2 percent of the balance each month for illustration. In the first month interest is about 60. A minimum payment of 75 would reduce the balance by only about 15 after interest, so progress is painfully slow. A fixed payment of 200 reduces the balance by about 140 in that first month, and as the balance falls, more of each 200 goes to principal and less to interest. Keeping the payment fixed, rather than letting it shrink, is what pulls the payoff date dramatically closer."
+  },
+  "mistakes": [
+   "Continuing to spend on the card while trying to repay it.",
+   "Paying only the minimum and letting the payment shrink each month.",
+   "Missing due dates and adding late fees to the balance.",
+   "Transferring balances without checking fees and promotional end dates."
+  ],
+  "takeaways": [
+   "Stop new charges so extra payments actually reduce the balance.",
+   "Set a fixed payment above the minimum and automate it.",
+   "Target the highest-rate or smallest balance, with minimums on the rest.",
+   "Treat transfers and consolidation as tools that need careful terms checking."
+  ],
+  "faqs": [
+   {
+    "q": "How much extra should I pay each month?",
+    "a": "As much as your budget can sustain without missing essentials or other minimums. Even a modest fixed increase, kept constant as the balance falls, shortens repayment significantly."
+   },
+   {
+    "q": "Should I close cards once they are cleared?",
+    "a": "That depends on your habits and how credit scoring works in your country. If a card tempts you back into debt, removing access matters more than any scoring consideration."
+   },
+   {
+    "q": "What if I cannot afford the minimums?",
+    "a": "Contact your lenders promptly and seek free, reputable debt advice in your country. Options may exist, and early contact usually gives you more of them than silence does."
+   }
+  ],
+  "calculator": "debt",
+  "image_query": "credit card debt",
+  "image_alt": "Credit cards and a calculator on a table with a repayment notebook"
+ },
+ {
+  "slug": "what-is-debt-to-income-ratio-and-why-lenders-care",
+  "title": "What Is Debt-to-Income Ratio and Why Lenders Care",
+  "category": "Debt",
+  "summary": "Debt-to-income ratio compares monthly debt payments with gross income. Learn how to calculate yours, what lenders infer, and how to improve it.",
+  "keyword": "debt-to-income ratio",
+  "intro": "Your debt-to-income ratio, often shortened to DTI, compares your monthly debt payments with your gross monthly income. Lenders use it as a quick gauge of how much of your income is already committed, and therefore how much room you have to take on another payment safely.\n\nIt is not the only factor in a lending decision, and acceptable levels vary by lender, product and country. Still, understanding your own ratio helps you predict how an application may look and where improving it would help most. Knowing the number before you apply puts you in control.",
+  "sections": [
+   {
+    "h2": "How the ratio is calculated",
+    "body": "Add up your required monthly debt payments: mortgage or rent in some calculations, car loans, personal loans, student loans, minimum credit card payments and similar obligations. Divide that total by your gross monthly income, meaning income before tax, then multiply by one hundred to get a percentage.\n\nDefinitions vary. Some lenders include housing costs in the numerator and some look at housing separately, and treatment of irregular income differs. When comparing your figure with a lender's guidance, check which payments they count so you are comparing like with like."
+   },
+   {
+    "h2": "What lenders infer from it",
+    "body": "A lower ratio suggests spare capacity: income comfortably covers existing commitments, leaving room for a new payment and for life's surprises. A higher ratio suggests strain, where one income dip or rate rise could make payments unmanageable, so lenders may decline, offer less, or charge more.\n\nDTI sits alongside credit history, employment stability, deposit size and the property or asset involved. A strong record elsewhere can offset a borderline ratio, and a low ratio does not guarantee approval if other factors raise concerns."
+   },
+   {
+    "h2": "Front-end and back-end ratios",
+    "body": "In mortgage lending, two versions often appear. The front-end ratio looks at housing costs alone against income. The back-end ratio includes housing plus all other recurring debts, giving the fuller picture of total commitments.\n\nKnowing both helps you see whether housing itself is the pressure point or whether other debts are crowding the budget. That distinction tells you whether clearing a loan or choosing a cheaper property is the more effective lever before applying."
+   },
+   {
+    "h2": "How to improve your ratio",
+    "body": "You can move the ratio from either side: reduce monthly debt payments or increase documented income. Clearing a small loan entirely removes its whole payment from the calculation, which can help more than partially reducing a larger balance whose payment stays the same.\n\nAvoid taking new finance shortly before a major application, since a new payment raises the ratio immediately. If income has risen, make sure it is documented in the way the lender requires. Give changes time to appear on statements and credit records before applying."
+   },
+   {
+    "h2": "Front-end and back-end ratios, with the official example",
+    "body": "The Consumer Financial Protection Bureau (United States) defines debt-to-income ratio as all monthly debt payments divided by gross monthly income, before tax. Its own example uses 2,000 dollars of payments on 6,000 dollars of income, which is 33 percent. Lenders split this into a front-end ratio, housing payment only, and a back-end ratio, housing plus every other debt payment.\n\nThere is no single legal cutoff. The old 43 percent qualified mortgage cap in the United States was replaced by a price based test from 2021, and each loan programme sets its own limits. A common budgeting guideline is housing at or below 28 percent and all debts at or below 36 percent, but that is a rule of thumb, not a regulation.\n\nWorked check: payments of 1,500 plus 100 plus 400 equal 2,000; 2,000 divided by 6,000 is 0.333, or 33.3 percent. To reach 36 percent on the same income, payments could rise to 2,160, but qualifying for a loan and affording it comfortably are different tests. In the United Kingdom, lenders use affordability assessments under Financial Conduct Authority rules instead of a published DTI cap, so do not carry US ratios across borders."
+   }
+  ],
+  "example": {
+   "title": "Calculating a debt-to-income ratio",
+   "body": "Suppose gross monthly income is 4,000. Monthly debt payments are: housing 1,200, car loan 280, personal loan 150 and minimum card payments 90. Total payments are 1,200 + 280 + 150 + 90 = 1,720. The ratio is 1,720 / 4,000 = 0.43, or 43 percent. If the personal loan is cleared, payments fall to 1,570 and the ratio becomes 1,570 / 4,000 = about 39 percent. Clearing one modest loan moved the ratio by roughly four percentage points, because its entire payment left the calculation."
+  },
+  "mistakes": [
+   "Using take-home pay when the lender uses gross income, or the reverse.",
+   "Forgetting minimum card payments and small loans in the total.",
+   "Taking new finance just before a mortgage application.",
+   "Assuming a good ratio alone guarantees approval."
+  ],
+  "takeaways": [
+   "DTI is monthly debt payments divided by gross monthly income.",
+   "Lenders read it as a measure of spare repayment capacity.",
+   "Housing-only and all-debt versions answer different questions.",
+   "Clearing a whole small loan can improve the ratio efficiently."
+  ],
+  "faqs": [
+   {
+    "q": "What is a good debt-to-income ratio?",
+    "a": "Lower is generally stronger, but thresholds vary by lender, product and country. Check the specific lender's criteria rather than relying on a universal number."
+   },
+   {
+    "q": "Does rent count in debt-to-income ratio?",
+    "a": "It depends on the lender and product. Some calculations include housing costs, others focus on debts. Confirm which payments are counted before comparing figures."
+   },
+   {
+    "q": "How quickly can I improve my ratio?",
+    "a": "Clearing a loan removes its payment once records update, while income changes need documentation. Allow time for statements and credit records to reflect changes before applying."
+   },
+   {
+    "q": "Is 43 percent a legal debt-to-income limit?",
+    "a": "Not in the United States today. The qualified mortgage rule replaced the 43 percent cap with a price based test from 2021. Individual loan programmes and lenders set their own limits."
+   },
+   {
+    "q": "What is the difference between front-end and back-end DTI?",
+    "a": "Front-end counts only the housing payment against gross income. Back-end counts housing plus all other monthly debt payments. Lenders usually watch the back-end figure most."
+   }
+  ],
+  "calculator": "dti",
+  "image_query": "loan application calculator",
+  "image_alt": "A calculator and loan documents used to work out debt-to-income ratio"
+ },
+ {
+  "slug": "how-to-manage-multiple-loans-without-missing-payments",
+  "title": "How to Manage Multiple Loans Without Missing Payments",
+  "category": "Debt",
+  "summary": "Manage multiple loans without missing payments: list every debt, align due dates with payday, automate minimums, and keep a small buffer for surprises.",
+  "keyword": "manage multiple loans",
+  "intro": "Juggling several loans is less about complex finance and more about organisation. Missed payments usually happen because due dates scatter across the month, balances live in different apps, and no single view shows what is owed when. Fees and credit record damage follow small administrative slips.\n\nA simple system fixes most of this: one list of every debt, due dates aligned where possible, automated minimums, and a buffer so timing gaps do not cause failures. This guide sets out that system step by step. The system below takes under an hour to set up.",
+  "sections": [
+   {
+    "h2": "Build one master list of debts",
+    "body": "Write down every loan and card: lender, balance, interest rate, minimum or fixed payment, due date and how it is paid. Include buy-now-pay-later plans and any informal debts you are committed to repaying. The list is your single source of truth, reviewed monthly.\n\nSeeing totals together often changes behaviour. Five manageable payments may add up to a large share of income, which clarifies why saving feels impossible and where extra repayment effort should go first."
+   },
+   {
+    "h2": "Align due dates with your pay cycle",
+    "body": "Payments due just before payday are the ones that bounce. Many lenders will move a due date on request, sometimes once, so ask to shift payments to shortly after income arrives. Spreading a few payments across the month can also smooth cash flow if you are paid more than once.\n\nBuild a simple monthly calendar of outflows against pay dates. If a cluster of payments lands in one week, that week needs a higher account balance, and your budget should plan for it explicitly rather than hoping the money stretches."
+   },
+   {
+    "h2": "Automate minimums, then add extra deliberately",
+    "body": "Set automatic payments for at least the minimum or fixed amount on every debt. Automation removes memory from the equation and protects your payment record during busy or difficult months. Keep enough buffer in the account so automated payments never fail for timing reasons.\n\nExtra repayments should be deliberate and targeted, usually at the highest-rate debt, rather than scattered. Check each loan's terms for early repayment charges before overpaying, since some products penalise paying ahead of schedule."
+   },
+   {
+    "h2": "Review monthly and plan for changes",
+    "body": "Once a month, update balances, confirm every payment left the account, and note any rate changes or promotional periods ending. When a loan finishes, redirect its payment immediately to the next target or to savings, before lifestyle spending absorbs it.\n\nIf income drops or a payment becomes unaffordable, contact lenders early rather than missing payments silently. Many have hardship processes, and options are usually better before arrears accumulate. Free debt advice organisations in many countries can help you prioritise."
+   }
+  ],
+  "example": {
+   "title": "Organising four payments around payday",
+   "body": "Suppose you are paid 2,600 on the last day of the month, and loan payments are: car loan 240 due on the 3rd, personal loan 160 due on the 12th, card minimum 70 due on the 20th and a second card minimum 45 due on the 27th. Total required payments are 240 + 160 + 70 + 45 = 515 a month. Automating all four minimums and keeping a 200 buffer in the account means a delayed payment or bank holiday does not cause a miss. When the 45 card clears, that 45 rolls into extra payment on the highest-rate remaining debt, keeping total outflow at 515 while debt falls faster."
+  },
+  "mistakes": [
+   "Relying on memory for scattered due dates.",
+   "Automating payments without a buffer, so timing gaps cause failures.",
+   "Overpaying a loan without checking early repayment charges.",
+   "Staying silent when a payment becomes unaffordable."
+  ],
+  "takeaways": [
+   "One master list shows every balance, rate, payment and due date.",
+   "Align due dates with payday where lenders allow it.",
+   "Automate minimums and keep a cash buffer for timing gaps.",
+   "Redirect finished loan payments before spending absorbs them."
+  ],
+  "faqs": [
+   {
+    "q": "Should I consolidate multiple loans into one?",
+    "a": "Consolidation can simplify payments and sometimes lower the rate, but check fees, total cost over the term and whether habits have changed. One payment is easier to manage only if the debt does not rebuild."
+   },
+   {
+    "q": "What if two payments clash in the same week?",
+    "a": "Ask lenders about moving due dates, or hold a larger buffer for that week in your budget. A calendar view of outflows against pay dates makes clashes visible in advance."
+   },
+   {
+    "q": "How do I prioritise extra repayments?",
+    "a": "Usually towards the highest interest rate to cut cost fastest, after checking early repayment charges. Smallest-balance-first is an alternative if quick wins keep you motivated."
+   }
+  ],
+  "calculator": "loan",
+  "image_query": "loan payments calendar",
+  "image_alt": "A calendar marked with loan payment due dates beside a calculator"
+ },
+ {
+  "slug": "what-is-a-credit-score-and-how-does-it-work",
+  "title": "What Is a Credit Score and How Does It Work",
+  "category": "Credit",
+  "summary": "A credit score summarises how you have handled borrowing. Learn what influences it, why systems differ by country, and which habits matter most.",
+  "keyword": "what is a credit score",
+  "intro": "A credit score is a number that summarises information in your credit history to help lenders estimate how likely you are to repay borrowing on time. It is generated from records of accounts, payments, balances and applications, using models that differ between countries and between scoring companies.\n\nBecause systems differ by country, score ranges and labels are not comparable across borders, and a lender may use its own assessment alongside any score you see. What travels well everywhere is the underlying behaviour: borrow manageably, pay on time, and keep records accurate.",
+  "sections": [
+   {
+    "h2": "Where the score comes from",
+    "body": "Credit reference agencies collect data reported by lenders and other organisations: accounts you hold, credit limits, balances, whether payments were on time, and formal records such as court judgments or insolvency where applicable. Scoring models turn that history into a number or band.\n\nYou may have different scores with different agencies, because they hold different data and use different models. Lenders also run their own checks, including affordability, so the score you see is an indicator rather than a verdict on any specific application."
+   },
+   {
+    "h2": "What generally influences it",
+    "body": "Payment history is typically central: paying at least the minimum on time, every time, builds a reliable record, while missed or late payments weigh against you. How much of your available revolving credit you use, known as utilisation, also commonly matters.\n\nLength of credit history, the mix of account types, and how often you apply for new credit can all play a part, with weightings that vary by model and country. No single action transforms a score overnight; patterns over months are what models reward."
+   },
+   {
+    "h2": "What a score does and does not do",
+    "body": "A stronger score can improve your chances of approval and access to better-priced borrowing, while a weaker one may mean declines, smaller limits or higher interest. Landlords, insurers and some employers may check credit information in certain countries, within local rules.\n\nA score does not measure income, savings or overall financial health. Someone can have a good score and still be overcommitted, which is why lenders also assess affordability. Treat the score as one signal among several, not a grade of your worth."
+   },
+   {
+    "h2": "Habits that support a healthier score",
+    "body": "Pay every bill and minimum on time, ideally by automation. Keep card balances well below limits, avoid applying for several products in a short burst, and think carefully before closing long-held accounts, since history length can matter in some systems.\n\nCheck your credit reports for errors and dispute inaccuracies through the agency's process. Correcting a wrong missed payment or an account that is not yours can matter more than any clever trick, and checking is usually free or low cost depending on where you live."
+   },
+   {
+    "h2": "The five FICO categories, weighted",
+    "body": "In the United States, FICO scores run from 300 to 850 and group report data into five categories. Payment history carries 35 percent, amounts owed 30 percent, length of credit history 15 percent, new credit 10 percent and credit mix 10 percent. FICO states these weights are general and vary by person, so no single action has a guaranteed point value.\n\nTwo categories do most of the work. Paying on time protects the 35 percent slice. Keeping reported card balances low against limits protects the 30 percent slice: owing 300 on a 1,000 limit is 30 percent utilisation, while owing 100 is 10 percent. Length of history rewards patience, and new credit penalises bursts of applications.\n\nScores are national products. The United Kingdom uses different score ranges from Experian, Equifax and TransUnion UK, and lenders there read the underlying file, not only the number. A US FICO score does not travel with you. Wherever you live, the transferable habits are identical: pay on time, keep balances low, apply sparingly, and check your reports for errors."
+   }
+  ],
+  "example": {
+   "title": "How everyday habits show up in a record",
+   "body": "Consider two borrowers with the same income. Borrower A pays every card minimum on time by direct debit, keeps balances around 300 on a combined limit of 3,000, which is 10 percent utilisation, and applies for credit rarely. Borrower B misses two payments in a year, keeps balances around 2,700 on the same 3,000 limit, which is 90 percent utilisation, and applies for three new cards in two months. Whatever the country or model, Borrower A's record signals lower risk, so lenders are likely to view applications more favourably and may offer better terms."
+  },
+  "mistakes": [
+   "Assuming a score from one country or agency applies everywhere.",
+   "Missing minimum payments while focusing on clearing balances.",
+   "Applying for several credit products in a short period.",
+   "Never checking reports, so errors go uncorrected."
+  ],
+  "takeaways": [
+   "A credit score summarises borrowing history for lenders.",
+   "Systems, ranges and weightings differ by country and agency.",
+   "On-time payments and modest utilisation are core healthy habits.",
+   "Check reports and dispute errors through official channels."
+  ],
+  "faqs": [
+   {
+    "q": "What is a good credit score?",
+    "a": "It depends on the country, agency and scale, so compare your score with the bands that agency publishes rather than numbers from another system. Lenders also apply their own criteria."
+   },
+   {
+    "q": "Does checking my own score harm it?",
+    "a": "Checking your own report or score through an agency is generally not treated like a lender application. Rules vary, so use the agency's own service and read its guidance."
+   },
+   {
+    "q": "How fast can a score improve?",
+    "a": "Gradually, as on-time payments accumulate and balances fall. Correcting errors can help sooner. Beware anyone promising a quick fix for a fee; the underlying record is what matters."
+   },
+   {
+    "q": "What are the five FICO score categories?",
+    "a": "Payment history 35 percent, amounts owed 30 percent, length of history 15 percent, new credit 10 percent and credit mix 10 percent, with weights varying by person."
+   },
+   {
+    "q": "Does my credit score move countries with me?",
+    "a": "No. Scores and files are national. A US FICO score does not transfer to the United Kingdom, where agencies use different ranges and lenders read the file itself."
+   }
+  ],
+  "calculator": "dti",
+  "image_query": "credit score report",
+  "image_alt": "A credit report document with a score gauge on a desk"
+ },
+ {
+  "slug": "credit-utilization-explained-the-30-percent-guideline",
+  "title": "Credit Utilization Explained: The 30 Percent Guideline",
+  "category": "Credit",
+  "summary": "Credit utilization is the share of your card limits you use. Learn how it is calculated, why keeping it low helps, and how to reduce it in practice.",
+  "keyword": "credit utilization",
+  "intro": "Credit utilization measures how much of your available revolving credit, mainly credit cards, you are currently using. If your combined limits are 5,000 and your balances total 1,500, your utilization is thirty percent. Scoring models in many countries consider this ratio when assessing risk.\n\nThe thirty percent figure is a widely quoted guideline, not a magic threshold, and lower is generally viewed more favourably. Understanding how utilization is calculated, and when balances are reported, helps you manage it without gaming the system or paying unnecessary interest. A few habits keep the ratio comfortably low without much effort.",
+  "sections": [
+   {
+    "h2": "How utilization is calculated",
+    "body": "For each card, divide the balance by its limit. Agencies and lenders may also look at overall utilization across all revolving accounts: total balances divided by total limits. Both views can matter, so one maxed-out card can look risky even if other cards sit empty.\n\nBalances are typically reported at a point in the billing cycle, often around the statement date, which may differ from your payment due date. That timing explains why paying in full by the due date can still leave a reported balance from the statement."
+   },
+   {
+    "h2": "Why lenders and models care",
+    "body": "High utilization can signal reliance on credit to cover everyday spending, leaving little headroom if income drops or an emergency hits. Low utilization suggests you borrow within your means and could absorb a surprise without maxing out.\n\nIt is one factor among several, alongside payment history and other records, and weightings differ by country and model. Keeping utilization modest is best understood as part of generally manageable borrowing, not a trick to perform before an application."
+   },
+   {
+    "h2": "Practical ways to lower it",
+    "body": "The straightforward route is paying balances down, which also saves interest. Focus extra payments on the highest-rate card, or on a card that is close to its limit if bringing every card down matters for an upcoming application.\n\nPaying before the statement date, or making a mid-cycle payment, can reduce the balance that gets reported. Asking for a higher limit lowers the ratio arithmetically, but only request one if you will not spend the extra room, and note that some lenders record a credit check for limit increases."
+   },
+   {
+    "h2": "What not to do",
+    "body": "Do not carry a balance and pay interest in the belief that it helps your score. Paying in full where possible avoids interest, and reported utilization comes from statement balances, not from interest paid. Debt is not a requirement for a healthy record.\n\nClosing cards can raise overall utilization by shrinking total limits, and may shorten your visible history in some systems. If a card tempts you into debt, that risk outweighs scoring subtleties, but close accounts thoughtfully rather than in a purge before applying for major credit."
+   }
+  ],
+  "example": {
+   "title": "Calculating and reducing utilization",
+   "body": "Suppose you have two cards: one with a limit of 2,000 and a balance of 1,200, and another with a limit of 3,000 and a balance of 300. Card-level utilization is 60 percent on the first card and 10 percent on the second. Overall utilization is (1,200 + 300) / (2,000 + 3,000) = 1,500 / 5,000 = 30 percent. Paying 600 off the first card brings its balance to 600, which is 30 percent of its limit, and overall utilization falls to 900 / 5,000 = 18 percent, while also reducing interest charged."
+  },
+  "mistakes": [
+   "Maxing one card while others sit empty and assuming only the overall ratio counts.",
+   "Carrying a balance and paying interest to try to help a score.",
+   "Closing cards before a major application without considering total limits.",
+   "Requesting higher limits and then spending the extra room."
+  ],
+  "takeaways": [
+   "Utilization is balances divided by limits, per card and overall.",
+   "Lower utilization generally signals borrowing within your means.",
+   "Paying balances down is the healthiest way to reduce it.",
+   "Statement timing affects the balance that gets reported."
+  ],
+  "faqs": [
+   {
+    "q": "Is thirty percent a strict cutoff?",
+    "a": "No. It is a common guideline, and lower is generally better. Models and countries differ, so treat thirty percent as a ceiling to stay well under where possible, not a target."
+   },
+   {
+    "q": "Does paying in full make utilization zero?",
+    "a": "Not necessarily, because the reported balance often comes from the statement date, before your payment. Paying before the statement is generated can lower the reported figure."
+   },
+   {
+    "q": "Will a higher credit limit help?",
+    "a": "Arithmetically it lowers utilization if balances stay the same. It only helps if spending does not rise, and some lenders run a credit check when you ask."
+   }
+  ],
+  "calculator": "debt",
+  "image_query": "credit card limit",
+  "image_alt": "A credit card beside a bar showing balance against its limit"
+ },
+ {
+  "slug": "how-to-build-credit-history-from-zero",
+  "title": "How to Build Credit History From Zero",
+  "category": "Credit",
+  "summary": "Build credit history from zero: get on the electoral roll where relevant, use a starter product carefully, pay in full, and let time do the heavy lifting.",
+  "keyword": "how to build credit history",
+  "intro": "Having no credit history is not the same as having a bad one, but lenders struggle to assess you without evidence of how you handle borrowing. Building a record from zero is a slow, deliberate process: create small, manageable obligations and meet them perfectly, month after month.\n\nProducts and registration systems differ by country, so local details matter. The universal principles are to be findable and consistent in official records, borrow only what you can repay in full, automate payments, and avoid a flurry of applications while your file is thin.",
+  "sections": [
+   {
+    "h2": "Make yourself visible in official records",
+    "body": "In many countries, being registered to vote at your current address, where you are eligible, helps agencies confirm identity and address. Keeping your address consistent across bank accounts, official documents and applications also reduces mismatches that can stall approvals.\n\nA basic bank account in good standing, with regular income paid in and bills paid on time, forms part of the picture lenders see, even where it does not directly feed a score. Stability and consistency are quiet strengths in a thin file."
+   },
+   {
+    "h2": "Start with a manageable credit product",
+    "body": "Options vary by country and may include starter or secured credit cards, credit-builder products, or being an authorised user on someone else's account where that is reported. Compare fees and interest carefully; building history should not require expensive borrowing.\n\nUse a starter card for one small, budgeted purchase each month, such as a subscription or fuel, then pay the statement balance in full by the due date. The goal is a record of on-time payments, not spending power. Interest paid is a cost, never a requirement."
+   },
+   {
+    "h2": "Automate and keep balances low",
+    "body": "Set an automatic payment for the full statement balance if your budget allows, or at least the minimum with a manual top-up, so a forgotten date never creates a late mark. In a thin file, one missed payment looms large because there is little positive history to balance it.\n\nKeep balances small relative to the limit. On a starter limit, even modest spending can produce high utilization, so small planned purchases protect both the ratio and your budget while the record grows."
+   },
+   {
+    "h2": "Let time work and apply sparingly",
+    "body": "History length builds only with time, so patience is part of the strategy. Apply for new credit sparingly, since several applications in a short period can look like financial pressure and each may leave a record, depending on local rules.\n\nCheck your credit reports periodically to confirm accounts are reporting correctly and no errors or unfamiliar accounts appear. After a year or more of clean payments, options usually widen, and you can consider whether a better product is worth an application."
+   },
+   {
+    "h2": "The first year, step by step",
+    "body": "Building credit from zero is slow by design, because lenders want a track record. In the United States, common first steps are a secured credit card, where a cash deposit sets the limit, or becoming an authorised user on a trusted person's card. In the United Kingdom, credit builder cards and being on the electoral roll matter, and scores come from Experian, Equifax and TransUnion UK files.\n\nWhichever country you are in, the mechanics rhyme: use a small share of your limit, pay on time every month, and avoid a burst of applications. Payment history is the largest FICO category in the United States at 35 percent, and amounts owed follow at 30 percent, so boring consistency beats clever tricks.\n\nWorked example, illustrative: a 500 limit card with a 100 monthly bill paid in full uses 20 percent of the limit. The same bill on a 250 limit uses 40 percent, which reads as heavier use. Keeping reported balances low while never missing a payment is the whole first year plan. Never pay a company to build or repair credit for you; in both the US and UK, you can do every legitimate step yourself for free."
+   }
+  ],
+  "example": {
+   "title": "A first year of building history",
+   "body": "Suppose you open a starter card with a limit of 500. Each month you charge a 40 subscription to it and pay the statement in full by automatic payment. Utilization at statement time is 40 / 500 = 8 percent, comfortably low. Over twelve months you create twelve on-time payments, pay no interest if the card offers an interest-free period on purchases paid in full, and spend nothing extra beyond a bill you already had. That quiet record is exactly the evidence lenders want to see, achieved without borrowing for consumption."
+  },
+  "mistakes": [
+   "Applying for many products at once while your file is thin.",
+   "Spending up to a starter limit and creating high utilization.",
+   "Paying interest in the belief that carrying a balance helps.",
+   "Using inconsistent addresses across accounts and applications."
+  ],
+  "takeaways": [
+   "Be visible and consistent in official and banking records.",
+   "Use a starter product for small planned purchases only.",
+   "Automate full payment and keep utilization low.",
+   "Apply sparingly and let time build history length."
+  ],
+  "faqs": [
+   {
+    "q": "How long does building credit history take?",
+    "a": "Expect gradual progress over months, with a more useful record after a year of on-time payments. Timelines vary by country, product and lender criteria."
+   },
+   {
+    "q": "Do I need a credit card to build history?",
+    "a": "Not always. Some countries report other accounts or offer credit-builder products. Research local options and compare costs before choosing."
+   },
+   {
+    "q": "Can someone else's account help me?",
+    "a": "In some systems, being an authorised user on a well-managed account may be reported. Rules differ by country and issuer, and the account holder's habits would affect the record, so proceed carefully."
+   },
+   {
+    "q": "How long does it take to build credit from zero?",
+    "a": "Expect months, not days. A first account reported monthly builds a file over six to twelve months of on-time payments. Anyone promising instant results is selling something."
+   },
+   {
+    "q": "Does a secured card build credit like a normal card?",
+    "a": "Yes, if the issuer reports to the credit bureaus, which most do. Check reporting before you deposit, and confirm the deposit refund terms in your country."
+   }
+  ],
+  "calculator": "savings",
+  "image_query": "building credit history",
+  "image_alt": "A starter credit card and calendar showing monthly on-time payments"
+ },
+ {
+  "slug": "how-to-read-your-credit-report-line-by-line",
+  "title": "How to Read Your Credit Report Line by Line",
+  "category": "Credit",
+  "summary": "Read your credit report line by line: check identity details, accounts, payment markers, searches and public records, then dispute anything wrong.",
+  "keyword": "how to read credit report",
+  "intro": "Your credit report is the detailed record behind any credit score: who you are, where you have lived, which accounts you hold, how you have paid them, and who has checked your file. Reading it line by line is how you spot errors that could cost you approvals or better rates.\n\nReports look different across countries and agencies, and you may have files with several agencies. The sections below follow the common structure. Work through each one slowly, comparing entries with your own records, and note anything unfamiliar for investigation.",
+  "sections": [
+   {
+    "h2": "Identity, addresses and linked names",
+    "body": "Start with the basics: full name, date of birth, current and previous addresses, and any name variations. Errors here can cause accounts to be missed or someone else's data to be attached to your file. Financial associations, such as joint account holders, may also be listed where relevant.\n\nCheck that old addresses are accurate and that no address you do not recognise appears. An unfamiliar address can be an early sign of identity fraud and deserves prompt attention through the agency's process."
+   },
+   {
+    "h2": "Accounts and payment history",
+    "body": "Each account entry typically shows the lender, account type, opening date, credit limit, current balance and a month-by-month payment record. Markers indicate on-time payments, late payments, defaults or arrangements, with symbols explained in the report's key.\n\nVerify that balances and limits are roughly current, closed accounts show as closed, and every account is genuinely yours. A late marker you do not recognise, or a balance far above what you owe, should be raised with the lender and agency with evidence."
+   },
+   {
+    "h2": "Searches, applications and public records",
+    "body": "This section lists credit checks made when you applied for products, and sometimes identity or quotation checks that are treated differently. Confirm each application search matches something you actually applied for, since unfamiliar searches can indicate fraud or mistaken identity.\n\nPublic records, where applicable in your country, may include court judgments, insolvency or electoral roll information. Check dates and statuses carefully; settled or expired items should be recorded correctly, and local rules govern how long entries remain."
+   },
+   {
+    "h2": "Disputing errors and protecting your file",
+    "body": "If something is wrong, contact the credit agency and the organisation that supplied the data, explain the error clearly, and provide supporting documents. Agencies have formal dispute processes, and timelines vary by country. Keep copies of everything you send and note reference numbers.\n\nWhile a dispute runs, some systems let you add a short explanatory note to your file. Afterwards, re-check the report to confirm the correction landed with every agency that held the error, and consider fraud alerts or freezes where your country offers them if identity theft is suspected."
+   },
+   {
+    "h2": "Disputing an error, with deadlines",
+    "body": "Finding an error is half the job; removing it has a process. In the United States, the Federal Trade Commission directs consumers to AnnualCreditReport.com, the only site authorised for free reports from Equifax, Experian and TransUnion, now available weekly online. Dispute in writing with both the bureau showing the error and the business that supplied it, with copies, never originals, of your evidence.\n\nThe bureau generally has 30 days to investigate. It forwards your evidence to the furnisher, must give you results in writing, and must send a free corrected report if the dispute changes your file. If the furnisher finds an error, it must notify all three nationwide bureaus. Most negative information stays seven years; bankruptcy can stay ten.\n\nIn the United Kingdom the route differs: you can get your statutory credit report free from Experian, Equifax and TransUnion UK, and complain to the Financial Ombudsman Service if a firm will not correct data. Do not use US deadlines in the UK or UK routes in the US. Keep copies and dates of everything you send, in whichever system you are in."
+   }
+  ],
+  "example": {
+   "title": "Spotting problems in a sample report",
+   "body": "Imagine reviewing your report and finding three issues. First, a card you closed last year still shows as open with a balance of 0 and a limit of 2,000, which affects your total available credit. Second, a loan account shows a late payment marker for a month when your bank statement proves the direct debit left on time. Third, an application search appears from a lender you never approached. Each needs a different response: ask the card issuer to update the closure, dispute the late marker with statement evidence, and contact the agency urgently about the unfamiliar search in case of fraud."
+  },
+  "mistakes": [
+   "Checking only the score and never the underlying report.",
+   "Assuming an unfamiliar account or search is harmless.",
+   "Disputing with one agency while the error sits on others too.",
+   "Sending disputes without keeping copies and reference numbers."
+  ],
+  "takeaways": [
+   "Verify identity details and addresses first.",
+   "Check every account, balance, limit and payment marker.",
+   "Confirm searches and public records match your real history.",
+   "Dispute errors with evidence and re-check every agency."
+  ],
+  "faqs": [
+   {
+    "q": "How often should I check my credit report?",
+    "a": "At least yearly, and before major applications such as a mortgage. Checking more often is wise if you suspect fraud or have recently corrected an error."
+   },
+   {
+    "q": "Why do agencies show different information?",
+    "a": "Lenders may report to some agencies and not others, and update timing varies. That is why checking each major agency in your country gives the fullest picture."
+   },
+   {
+    "q": "What if I find an account I never opened?",
+    "a": "Treat it as possible identity fraud. Contact the agency and the lender promptly, follow their fraud processes, and consider protective measures available in your country."
+   },
+   {
+    "q": "Where do I get free credit reports in the United States?",
+    "a": "AnnualCreditReport.com, the only site the FTC authorises for free reports from Equifax, Experian and TransUnion, available weekly online."
+   },
+   {
+    "q": "How long does a credit bureau have to investigate a dispute?",
+    "a": "Generally 30 days in the United States. The bureau must report results in writing and send a free corrected report if your file changes."
+   }
+  ],
+  "calculator": "networth",
+  "image_query": "reading credit report",
+  "image_alt": "A person reading a detailed credit report with a pen in hand"
+ }
 ]
