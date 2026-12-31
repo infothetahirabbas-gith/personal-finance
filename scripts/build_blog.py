@@ -159,7 +159,7 @@ for a in articles:
 <div class="article-hero-body"><span class="chip gold">{esc(a["category"])}</span><h1>{esc(a["title"])}</h1><p>{esc(a["summary"])}</p>
 <p class="meta" style="color:#bcd2e6">By Personal Finance Editorial Team · Published {a["date"]} · Updated {a["date"]} · {a["read"]} min read</p></div></div>
 <p class="credit">{esc(a["credit"])}. Image for illustration.</p>
-<div class="article-layout"><aside class="toc"><details class="toc-details"><summary class="toc-summary" aria-label="Toggle Table of Contents"><strong>Table of Contents</strong><span class="toc-arrow" aria-hidden="true">&#9662;</span></summary><nav aria-label="Table of Contents">{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#takeaways">Key takeaways</a><a href="#faqs">FAQs</a><a href="#sources">Sources and further reading</a></nav></details></aside>
+<div class="article-layout"><aside class="toc"><details class="toc-details"><summary class="toc-summary" aria-label="Toggle Table of Contents"><strong>Table of Contents</strong><span class="toc-arrow" aria-hidden="true"></span></summary><nav aria-label="Table of Contents">{toc}<a href="#example">Worked example</a><a href="#mistakes">Common mistakes</a><a href="#takeaways">Key takeaways</a><a href="#faqs">FAQs</a><a href="#sources">Sources and further reading</a></nav></details></aside>
 <article class="article-body">{intro}{secs}{table_html(a)}
 <div class="example-box" id="example"><h2>{esc(a["example"]["title"])}</h2>{''.join(f"<p>{esc(p)}</p>" for p in a["example"]["body"].split(chr(10)+chr(10)) if p.strip())}</div>
 <h2 id="mistakes">Common mistakes to avoid</h2><ul>{''.join(f"<li>{esc(m)}</li>" for m in a["mistakes"])}</ul>
