@@ -103,7 +103,7 @@ TABLES.update({'what-is-debt-to-income-ratio-and-why-lenders-care': ('Debt-to-in
 OFFICIAL.update({k:[tuple(x) for x in v] for k,v in {'what-is-debt-to-income-ratio-and-why-lenders-care': [('USA.gov: money and consumer help (United States)', 'https://www.usa.gov/money')], 'how-to-track-daily-expenses-without-burning-out': [('Consumer Financial Protection Bureau: bank accounts (United States)', 'https://www.consumerfinance.gov/consumer-tools/bank-accounts/')], 'how-to-build-credit-history-from-zero': [('Consumer Financial Protection Bureau: credit cards (United States)', 'https://www.consumerfinance.gov/consumer-tools/credit-cards/')], 'how-to-read-your-credit-report-line-by-line': [('Consumer Financial Protection Bureau: credit cards (United States)', 'https://www.consumerfinance.gov/consumer-tools/credit-cards/')], 'retirement-planning-in-your-20s-30s-and-40s': [('GOV.UK: workplace pensions (United Kingdom)', 'https://www.gov.uk/workplace-pensions'), ('Investor.gov (US SEC): save and invest basics (United States)', 'https://www.investor.gov/introduction-investing/investing-basics/save-and-invest')], 'zero-based-budgeting-for-beginners': [('USA.gov: money and consumer help (United States)', 'https://www.usa.gov/money')], 'what-is-a-credit-score-and-how-does-it-work': [('Consumer Financial Protection Bureau: credit cards (United States)', 'https://www.consumerfinance.gov/consumer-tools/credit-cards/')], 'compound-growth-explained-why-time-in-the-market-matters': [('Investor.gov (US SEC): save and invest basics (United States)', 'https://www.investor.gov/introduction-investing/investing-basics/save-and-invest')]}.items()})
 
 # Day 2026-12-31 tables and official sources
-for _tf in ["tables-part1.json","tables-part2.json"]:
+for _tf in ["tables-part1.json","tables-part2.json","tables-part3.json"]:
     _tp=os.path.join(STAGE,_tf)
     if os.path.exists(_tp):
         TABLES.update({k:(v[0],v[1],v[2],v[3]) for k,v in json.load(open(_tp)).items()})
@@ -118,6 +118,21 @@ OFFICIAL.update({
 "how-to-ask-for-a-pay-rise-and-negotiate":[("MoneyHelper: work and money guidance (United Kingdom)","https://www.moneyhelper.org.uk/en"),("USA.gov: money and consumer help (United States)","https://www.usa.gov/money")],
 "grocery-budget-how-to-cut-food-shopping-costs":[("MoneyHelper: budgeting guidance (United Kingdom)","https://www.moneyhelper.org.uk/en"),("MoneySmart: budgeting (Australia)","https://moneysmart.gov.au/budgeting")],
 "how-to-save-for-a-holiday-without-debt":[("Consumer Financial Protection Bureau: bank accounts (United States)","https://www.consumerfinance.gov/consumer-tools/bank-accounts/"),("FDIC: Understanding Deposit Insurance (United States)","https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance")],
+})
+
+
+# Day 2027-01-01 official sources
+OFFICIAL.update({
+"monthly-money-review-30-minutes-checklist":[("Consumer Financial Protection Bureau: budgeting guidance (United States)","https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/")],
+"cash-isa-vs-savings-account-uk":[("GOV.UK: Individual Savings Accounts (United Kingdom)","https://www.gov.uk/individual-savings-accounts/print")],
+"balance-transfer-credit-cards-explained":[("Consumer Financial Protection Bureau: credit cards (United States)","https://www.consumerfinance.gov/consumer-tools/credit-cards/")],
+"credit-freeze-vs-credit-lock-us":[("Consumer Financial Protection Bureau: identity theft guidance (United States)","https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/")],
+"overdraft-fees-explained-us-opt-in":[("Consumer Financial Protection Bureau: overdraft fee guidance (United States)","https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-my-bank-charged-me-a-fee-for-overdrawing-my-account-en-1037/")],
+"dollar-cost-averaging-vs-lump-sum":[("Investor.gov: dollar cost averaging (United States)","https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging")],
+"roth-ira-vs-traditional-ira-us":[("IRS: traditional and Roth IRAs (United States)","https://www.irs.gov/retirement-plans/traditional-and-roth-iras"),("IRS Topic No. 451: Individual retirement arrangements (United States)","https://www.irs.gov/taxtopics/tc451")],
+"form-w4-withholding-explained-us":[("IRS: Tax Withholding Estimator FAQs (United States)","https://www.irs.gov/individuals/tax-withholding-estimator-faqs")],
+"health-insurance-terms-premium-deductible-copay-us":[("HealthCare.gov: glossary of health coverage terms (United States)","https://www.healthcare.gov/sbc-glossary/")],
+"subscription-audit-cancel-unused-subscriptions":[("FTC: free trials, auto-renewals and negative option subscriptions (United States)","https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions")],
 })
 
 def table_html(a):

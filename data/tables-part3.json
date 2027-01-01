@@ -1,0 +1,363 @@
+{
+ "monthly-money-review-30-minutes-checklist": [
+  "30-minute monthly money review at a glance",
+  [
+   "Minutes",
+   "Job",
+   "Output"
+  ],
+  [
+   [
+    "0 to 5",
+    "Gather statements and real totals",
+    "Income, spending, closing balance"
+   ],
+   [
+    "5 to 12",
+    "Compare plan with reality",
+    "Three largest gaps, typed"
+   ],
+   [
+    "12 to 18",
+    "Check bills, debt and savings",
+    "Next 30 days of due dates"
+   ],
+   [
+    "18 to 24",
+    "Fix one leak",
+    "One dated action"
+   ],
+   [
+    "24 to 30",
+    "Set next month",
+    "Category amounts and next review date"
+   ]
+  ],
+  "General method, checked 1 January 2027 against CFPB budgeting guidance (United States). Tax, benefits and fees are local; check rules where you live."
+ ],
+ "cash-isa-vs-savings-account-uk": [
+  "Cash ISA vs normal savings account, United Kingdom",
+  [
+   "Feature",
+   "Cash ISA",
+   "Normal savings account"
+  ],
+  [
+   [
+    "Tax on interest",
+    "None",
+    "Taxable above your allowances"
+   ],
+   [
+    "Pay-in limit",
+    "20,000 pounds across ISAs in 2026 to 2027",
+    "No general limit"
+   ],
+   [
+    "Who can open",
+    "Aged 18 or over, per GOV.UK",
+    "Varies by provider"
+   ],
+   [
+    "Access types",
+    "Easy access, notice, fixed, flexible variants",
+    "Easy access, notice, fixed"
+   ],
+   [
+    "Moving money",
+    "Use provider transfer to keep wrapper",
+    "Withdraw and deposit freely"
+   ]
+  ],
+  "Checked 1 January 2027 against GOV.UK ISA guidance (United Kingdom). No live rate quoted; compare after-tax rates for the same access type."
+ ],
+ "balance-transfer-credit-cards-explained": [
+  "Balance transfer decision checks, United States",
+  [
+   "Check",
+   "Question to answer",
+   "Why it matters"
+  ],
+  [
+   [
+    "Transfer fee",
+    "What percentage, added to balance",
+    "Sets the true starting debt"
+   ],
+   [
+    "Promotion",
+    "Rate, length and end date",
+    "Defines your payment deadline"
+   ],
+   [
+    "Standard rate",
+    "Rate on any remainder",
+    "Punishes slow repayment"
+   ],
+   [
+    "Monthly payment",
+    "Balance plus fee divided by months",
+    "Must fit your budget"
+   ],
+   [
+    "New purchases",
+    "Do they get the promotional rate",
+    "Spending can accrue interest"
+   ]
+  ],
+  "Checked 1 January 2027 against CFPB credit card guidance (United States). No live offer quoted; read the card agreement before applying."
+ ],
+ "credit-freeze-vs-credit-lock-us": [
+  "Credit freeze vs credit lock vs fraud alert, United States",
+  [
+   "Feature",
+   "Freeze",
+   "Lock",
+   "Fraud alert"
+  ],
+  [
+   [
+    "Legal basis",
+    "Federal law",
+    "Bureau contract",
+    "Federal law"
+   ],
+   [
+    "Cost",
+    "Free",
+    "May carry fees",
+    "Free"
+   ],
+   [
+    "Blocks file access",
+    "Yes",
+    "Yes",
+    "No, warns lenders"
+   ],
+   [
+    "Coverage",
+    "Each bureau separately",
+    "Each bureau separately",
+    "One bureau notifies others"
+   ],
+   [
+    "Lift timing",
+    "Within one hour online or phone",
+    "App dependent",
+    "Not applicable"
+   ]
+  ],
+  "Checked 1 January 2027 against CFPB guidance (United States). Other countries run different credit systems."
+ ],
+ "overdraft-fees-explained-us-opt-in": [
+  "Overdraft fee exposure by transaction type, United States",
+  [
+   "Transaction",
+   "Fee without opt-in",
+   "Notes"
+  ],
+  [
+   [
+    "ATM withdrawal",
+    "No overdraft fee",
+    "Generally declined if funds short"
+   ],
+   [
+    "One-time debit purchase",
+    "No overdraft fee",
+    "Generally declined if funds short"
+   ],
+   [
+    "Check",
+    "Fee possible",
+    "Paid or returned, NSF fee possible"
+   ],
+   [
+    "Recurring ACH payment",
+    "Fee possible",
+    "Rent, utilities, subscriptions"
+   ]
+  ],
+  "Checked 1 January 2027 against CFPB overdraft guidance (United States). Your account terms set actual fees; no bank fee quoted as current."
+ ],
+ "dollar-cost-averaging-vs-lump-sum": [
+  "Staged investing vs lump sum compared",
+  [
+   "Factor",
+   "Dollar-cost averaging",
+   "Lump sum"
+  ],
+  [
+   [
+    "Entry timing",
+    "Spread across dates",
+    "Single date"
+   ],
+   [
+    "Cash held back",
+    "Yes, during staging",
+    "No"
+   ],
+   [
+    "Regret profile",
+    "Lower entry regret",
+    "Higher entry regret"
+   ],
+   [
+    "Market exposure",
+    "Builds gradually",
+    "Full from day one"
+   ],
+   [
+    "Best fit",
+    "Monthly income, cautious entry",
+    "Long horizon, steady behaviour"
+   ]
+  ],
+  "Checked 1 January 2027 against Investor.gov (United States SEC). Illustrative comparison only; neither method guarantees returns."
+ ],
+ "roth-ira-vs-traditional-ira-us": [
+  "Roth IRA vs traditional IRA, United States",
+  [
+   "Feature",
+   "Roth IRA",
+   "Traditional IRA"
+  ],
+  [
+   [
+    "Contribution tax",
+    "No deduction",
+    "May be deductible"
+   ],
+   [
+    "Qualified withdrawals",
+    "Tax-free",
+    "Taxable"
+   ],
+   [
+    "Income limits",
+    "Contributions phase out",
+    "Deduction can phase out"
+   ],
+   [
+    "Required distributions",
+    "None for original owner",
+    "Required in later life"
+   ],
+   [
+    "Combined limit",
+    "Shared across both types",
+    "Shared across both types"
+   ]
+  ],
+  "Checked 1 January 2027 against IRS IRA guidance (United States). Dollar limits change yearly; verify current figures with the IRS."
+ ],
+ "form-w4-withholding-explained-us": [
+  "Form W-4 steps at a glance, United States",
+  [
+   "Step",
+   "Covers",
+   "Who completes it"
+  ],
+  [
+   [
+    "Step 1",
+    "Personal information, filing status",
+    "Everyone"
+   ],
+   [
+    "Step 2",
+    "Multiple jobs, working spouse",
+    "If it applies"
+   ],
+   [
+    "Step 3",
+    "Dependents and credits",
+    "If it applies"
+   ],
+   [
+    "Step 4",
+    "Other income, deductions, extra withholding",
+    "If it applies"
+   ],
+   [
+    "Step 5",
+    "Signature",
+    "Everyone"
+   ]
+  ],
+  "Checked 1 January 2027 against IRS Form W-4 guidance (United States). State withholding uses separate state forms."
+ ],
+ "health-insurance-terms-premium-deductible-copay-us": [
+  "United States health plan cost layers",
+  [
+   "Term",
+   "Meaning",
+   "Counts to out-of-pocket limit"
+  ],
+  [
+   [
+    "Premium",
+    "Monthly price of cover",
+    "Never"
+   ],
+   [
+    "Deductible",
+    "You pay before plan shares",
+    "Usually, for covered services"
+   ],
+   [
+    "Copayment",
+    "Fixed amount per service",
+    "Plan dependent"
+   ],
+   [
+    "Coinsurance",
+    "Percentage of allowed amount",
+    "Usually, for covered services"
+   ],
+   [
+    "Out-of-pocket limit",
+    "Cap on your share",
+    "The ceiling itself"
+   ]
+  ],
+  "Checked 1 January 2027 against HealthCare.gov glossary definitions (United States). Plan documents decide exact counting rules."
+ ],
+ "subscription-audit-cancel-unused-subscriptions": [
+  "Subscription audit steps and outputs",
+  [
+   "Step",
+   "Action",
+   "Output"
+  ],
+  [
+   [
+    "Find",
+    "Statements, app stores, receipts",
+    "Full recurring list"
+   ],
+   [
+    "Annualise",
+    "Monthly price times twelve",
+    "Yearly cost ranking"
+   ],
+   [
+    "Decide",
+    "Keep, cancel, downgrade",
+    "Use-based verdicts"
+   ],
+   [
+    "Cancel",
+    "Billing route, keep proof",
+    "Dated confirmations"
+   ],
+   [
+    "Verify",
+    "Watch next statements",
+    "Charges stopped"
+   ]
+  ],
+  "Checked 1 January 2027 against FTC consumer guidance (United States). Cancellation law differs by country."
+ ]
+}
