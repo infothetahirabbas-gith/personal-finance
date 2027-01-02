@@ -82,3 +82,12 @@ No dead buttons, no empty categories, no thin pages, no fake reviews, prices,
 returns, statistics or news, no invented tax or legal specifics, no fake
 accounts or integrations, em dash count zero, plain-URL live verification
 before anything is called done.
+
+- Daily 10, 1 Jan 2027: dedupe first (0/10 today, 69 articles, sitemap 88),
+  published 10 new (79 articles total, sitemap 98 URLs), commit e3affc1,
+  single push/deploy, plain-verified 10/10 HTTP 200, em dash 0, FAQ schema
+  equals visible 6/6, table and TOC on each. Research sheets:
+  docs/research-sheets-2027-01-01.md. Honest quality 89/100 (deductions:
+  body 604-725 words vs longer competitor guides, 3 thumbnails generic
+  finance scenes, no GSC/GA4/Trends data). Log updated locally after deploy
+  to keep single-deploy limit; rides next push.
